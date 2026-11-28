@@ -1,0 +1,270 @@
+{
+ "soort": "pinterest",
+ "pin": {
+  "id": "475200198206210331",
+  "link": "https://www.hellofresh.be/recipes/penne-met-kipgehaktballetjes-in-romige-kaassaus-5e393f9bf9ba193a8146ed4a?q=Penne+met+kipgehaktballetjes+in+romige+kaassaus&amp;utm_source=pinterest&amp;utm_medium=social&amp;utm_campaign=BE-daily&amp;utm_content=pin-boxrecipe",
+  "beschrijving": "Recept voor penne met gehaktballetjes van kip in romige kaassaus / comfortfood / cheesy / pasta / makkelijk / snel klaar #hellofresh #maaltijdbox #recept #recepten #avondmaal #lekker #tasty #best #recipe #pasta #cheesy",
+  "titel": "",
+  "foto": "https://i.pinimg.com/564x/36/a5/2a/36a52a8b262d6ce0ced2faab44328943.jpg",
+  "rich": {
+   "type": "richpindataview",
+   "favicon_link": "https://s.pinimg.com/images/default_rich_pin_favicon.png",
+   "link_status": 0,
+   "is_accessible_for_free": null,
+   "site_name": "HelloFresh",
+   "url": "https://www.hellofresh.be/recipes/penne-met-kipgehaktballetjes-in-romige-kaassaus-5e393f9bf9ba193a8146ed4a?q=Penne+met+kipgehaktballetjes+in+romige+kaassaus&amp;utm_source=pinterest&amp;utm_medium=social&amp;utm_campaign=BE-daily&amp;utm_content=pin-boxrecipe",
+   "description": "Al dente tip! Kook ruim water en zorg dat het goed aan de kook is - dan blijft het koken wanneer je de pasta toevoegt en kun je nauwkeuriger timen.",
+   "apple_touch_icon_link": null,
+   "has_price_drop": false,
+   "id": "620ca9cba47849a78a2f415da7bf6e63",
+   "apple_touch_icon_images": null,
+   "locale": "nl_BE",
+   "tracker": null,
+   "recipe": {
+    "type": "recipemetadata",
+    "display_cook_time": 1800,
+    "cook_times": {
+     "total": {
+      "m": 30
+     }
+    },
+    "id": "248361069968032",
+    "categorized_ingredients": [
+     {
+      "category": "Pasta en granen",
+      "id": "248365855942144",
+      "type": "categorizedingredientsmetadata",
+      "ingredients": [
+       {
+        "type": "parsedingredientmetadata",
+        "id": "248365855940608",
+        "quantity": 180.0,
+        "unit": "g",
+        "name": "Penne",
+        "amt": "180 g"
+       }
+      ]
+     },
+     {
+      "category": "Anders",
+      "id": "248365855941232",
+      "type": "categorizedingredientsmetadata",
+      "ingredients": [
+       {
+        "type": "parsedingredientmetadata",
+        "id": "248365855948480",
+        "quantity": 2.0,
+        "unit": null,
+        "name": "El olijfolie",
+        "amt": "2"
+       },
+       {
+        "type": "parsedingredientmetadata",
+        "id": "248365855943296",
+        "quantity": 50.0,
+        "unit": "g",
+        "name": "Geraspte oude goudse kaa",
+        "amt": "50 g"
+       },
+       {
+        "type": "parsedingredientmetadata",
+        "id": "248361069967648",
+        "quantity": 1.0,
+        "unit": null,
+        "name": "Naar smaak peper en zout",
+        "amt": "1"
+       },
+       {
+        "type": "parsedingredientmetadata",
+        "id": "248361069963184",
+        "quantity": 100.0,
+        "unit": "ml",
+        "name": "Room",
+        "amt": "100 ml"
+       },
+       {
+        "type": "parsedingredientmetadata",
+        "id": "248361069959344",
+        "quantity": 35.0,
+        "unit": "g",
+        "name": "Semi gedroogde tomaten",
+        "amt": "35 g"
+       },
+       {
+        "type": "parsedingredientmetadata",
+        "id": "248361069967312",
+        "quantity": 2.0,
+        "unit": null,
+        "name": "Snufje nootmuskaat",
+        "amt": "2"
+       },
+       {
+        "type": "parsedingredientmetadata",
+        "id": "248361069958480",
+        "quantity": 6.0,
+        "unit": null,
+        "name": "Stuk kipgehaktballetje met italiaanse kruiden",
+        "amt": "6"
+       },
+       {
+        "type": "parsedingredientmetadata",
+        "id": "248361069959584",
+        "quantity": 1.0,
+        "unit": null,
+        "name": "Stuk knoflookteen",
+        "amt": "1"
+       },
+       {
+        "type": "parsedingredientmetadata",
+        "id": "248361069959872",
+        "quantity": 1.0,
+        "unit": null,
+        "name": "Stuk prei",
+        "amt": "1"
+       },
+       {
+        "type": "parsedingredientmetadata",
+        "id": "248361069963568",
+        "quantity": 1.0,
+        "unit": null,
+        "name": "Stuk ui",
+        "amt": "1"
+       },
+       {
+        "type": "parsedingredientmetadata",
+        "id": "248361069958288",
+        "quantity": 10.0,
+        "unit": "g",
+        "name": "Verse bieslook",
+        "amt": "10 g"
+       }
+      ]
+     }
+    ],
+    "steps": [],
+    "additional_data": {},
+    "instructions": [],
+    "from_aggregated_data": false,
+    "servings_summary": {
+     "serves": "2",
+     "summary": "Voor 2 personen"
+    },
+    "diets": [],
+    "name": "Penne met kipgehaktballetjes in romige kaassaus met verse bieslook en semi-gedroogde tomaatjes",
+    "aggregate_rating": {
+     "type": "aggregateratingmetadata",
+     "rating_value": "4.3",
+     "review_count": 10666,
+     "id": "248363019392432",
+     "best_rating": "5",
+     "rating_distribution": [],
+     "rating_count": 10666,
+     "name": null
+    }
+   },
+   "title": "Penne met kipgehaktballetjes in romige kaassaus Recept | HelloFresh",
+   "amp_url": null,
+   "amp_valid": false,
+   "canonical_url": null,
+   "favicon_images": {
+    "orig": "https://s.pinimg.com/images/default_rich_pin_favicon.png"
+   },
+   "aggregate_rating": {
+    "type": "aggregateratingmetadata",
+    "rating_value": "4.3",
+    "review_count": 10666,
+    "id": "248363019392432",
+    "best_rating": "5",
+    "rating_distribution": [],
+    "rating_count": 10666,
+    "name": null
+   }
+  },
+  "domein": "hellofresh.be"
+ },
+ "bron": {
+  "url": "https://www.hellofresh.be/recipes/penne-met-kipgehaktballetjes-in-romige-kaassaus-60112a37c1f4d863f73ee8df?amp%3Butm_campaign=BE-daily&amp%3Butm_content=pin-boxrecipe&amp%3Butm_medium=social&amp%3Butm_source=pinterest&q=Penne+met+kipgehaktballetjes+in+romige+kaassaus",
+  "titel": "Penne met kipgehaktballetjes in romige kaassaus",
+  "foto": "https://img.hellofresh.com/hellofresh_s3/image/HF200121_R23_W09_NL_R1919-1_Main_low-7125f0f4.jpg",
+  "recept": {
+   "@context": "http://schema.org/",
+   "@type": "Recipe",
+   "@id": "https://www.hellofresh.be/recipes/penne-met-kipgehaktballetjes-in-romige-kaassaus-60112a37c1f4d863f73ee8df#recipe",
+   "name": "Penne met kipgehaktballetjes in romige kaassaus met verse bieslook en semi-gedroogde tomaatjes",
+   "author": "HelloFresh",
+   "image": "https://img.hellofresh.com/f_auto,fl_lossy,h_640,q_auto,w_1200/hellofresh_s3/image/HF200121_R23_W09_NL_R1919-1_Main_low-7125f0f4.jpg",
+   "thumbnailUrl": "https://img.hellofresh.com/f_auto,fl_lossy,h_300,q_auto,w_450/hellofresh_s3/image/HF200121_R23_W09_NL_R1919-1_Main_low-7125f0f4.jpg",
+   "description": "Al dente tip! Kook ruim water en zorg dat het goed aan de kook is - dan blijft het koken wanneer je de pasta toevoegt en kun je nauwkeuriger timen.",
+   "datePublished": "2021-01-27T08:54:16.000Z",
+   "totalTime": "PT30M",
+   "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "580 kcal",
+    "fatContent": "43.7 g",
+    "saturatedFatContent": "18.8 g",
+    "carbohydrateContent": "14 g",
+    "sugarContent": "8.7 g",
+    "proteinContent": "29.3 g",
+    "fiberContent": "7.1 g",
+    "cholesterolContent": null,
+    "sodiumContent": "2.2 g",
+    "servingSize": "372"
+   },
+   "recipeInstructions": [
+    {
+     "@type": "HowToStep",
+     "text": "<p><span>Breng ruim water aan de kook in een pan met deksel voor de penne. </span>Snijd de prei in dunne ringen en de ui in dunne halve maantjes. Pers de knoflook of snijd fijn.</p>"
+    },
+    {
+     "@type": "HowToStep",
+     "text": "<p><span>Kook de penne, afgedekt, in 14 - 16 minuten gaar. Giet daarna af en laat zonder deksel uitstomen.</span></p><p>Tip: Dit gerecht bevat veel calorieën. Let jij op je calorie-inname? Gebruik dan 60 gram penne per persoon en de helft van de kaas. Beide kunnen met rauwe groenten, olie en azijn in een snelle lunchsalade.</p>"
+    },
+    {
+     "@type": "HowToStep",
+     "text": "<p>Halveer de kipgehaktballetjes, zodat je 6 balletjes per persoon hebt. Rol ze tot ze rond worden. Verhit 1/2 el olijfolie per persoon in een koekenpan op middelhoog vuur en bak de kipgehaktballetjes in 8 - 10 minuten goudbruin. Haal daarna uit de pan. Bewaar het bakvocht.</p>"
+    },
+    {
+     "@type": "HowToStep",
+     "text": "<p>Verhit ondertussen 1/2 el olijfolie in een hapjespan met deksel op middelhoog vuur. Voeg de knoflook, ui, prei en 2 el water per persoon toe. Laat, afgedekt, 8 - 10 minuten zachtjes stoven. Snijd ondertussen de bieslook en de semi-gedroogde tomaten fijn. Rasp een mestpuntje nootmuskaat per persoon. </p>"
+    },
+    {
+     "@type": "HowToStep",
+     "text": "<p>Voeg de slagroom, oude kaas, semi-gedroogde tomaten toe aan de prei. Voeg naar smaak nootmuskaat toe. Voeg tenslotte ook de kipgehakballetjes, inclusief bakvocht, bij de prei in de pan, meng alles goed en verwarm nog 2 - 3 minuten. Breng op smaak met peper en zout.</p>"
+    },
+    {
+     "@type": "HowToStep",
+     "text": "<p>Meng de penne door de saus in de pan en verdeel vervolgens over de borden. Garneer met de bieslook.</p>"
+    }
+   ],
+   "recipeIngredient": [
+    "1 stuk(s) Prei",
+    "1 stuk(s) Ui",
+    "1 stuk(s) Knoflookteen",
+    "180 gram Penne",
+    "6 stuk(s) Kipgehaktballetjes met Italiaanse kruiden",
+    "10 gram Verse bieslook",
+    "35 gram Semi-gedroogde tomaten",
+    "2 snufje Nootmuskaat",
+    "100 ml Room",
+    "50 gram Geraspte oude Goudse kaas",
+    "naar smaak Peper en zout",
+    "2 el Olijfolie"
+   ],
+   "recipeYield": 2,
+   "recipeCategory": "Hoofdgerecht",
+   "recipeCuisine": "Italiaans",
+   "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.3182776309123705",
+    "ratingCount": "10666",
+    "bestRating": "5",
+    "worstRating": "1"
+   },
+   "review": []
+  },
+  "tekst": "Penne met kipgehaktballetjes in romige kaassaus Recept | HelloFresh\nSkip to main content\nPenne met kipgehaktballetjes in romige kaassausmet verse bieslook en semi-gedroogde tomaatjes\n4.5(10,7K)\nRecipe Development TeamUpdate op August 18, 2026\nOpslaan\nKrijg tot € 70 korting*\nOpslaan\nKrijg tot € 70 korting*\nCalorieën\n: 580 kcal\nEiwitten\n: 29.3g eiwitten\nTotaalbedrag\n: 30 minuten\nDifficulty\n: Gemiddeld\nFamilie\nFamilie\nAllergenen:\nMelk (inclusief lactose)\nAl dente tip! Kook ruim water en zorg dat het goed aan de kook is - dan blijft het koken wanneer je de pasta toevoegt en kun je nauwkeuriger timen.\nGemaakt in een fabriek waar eieren, melk, vis, pinda's, sesam, schaaldieren, soja, noten en tarwe worden verwerkt.\nIngrediënten\nHoeveelheden\n123456\n½ stuk(s)\nPrei\n½ stuk(s)\nUi\n1 stuk(s)\nKnoflookteen\n90 gram\nPenne\n3 stuk(s)\nKipgehaktballetjes met Italiaanse kruiden\n5 gram\nVerse bieslook\n20 gram\nSemi-gedroogde tomaten\n1 snufje\nNootmuskaat\n50 ml\nRoom\n(Bevat: Melk (inclusief lactose))\n25 gram\nGeraspte oude Goudse kaas\n(Bevat: Melk (inclusief lactose))\nNiet inbegrepen in jouw box\nnaar smaak\nPeper en zout\n1 el\nOlijfolie\nVoedingswaarden\nper portieper 100g\nEnergie (kcal)580 kcal\nEnergie (kJ)2427 kJ\nVetten43.7 g\nwaarvan verzadigd18.8 g\nKoolhydraten14 g\nwaarvan suikers8.7 g\nVezels7.1 g\nEiwitten29.3 g\nZout2.2 g\nBenodigdheden\n•Pan met deksel\n•Koekenpan\n•Rasp\n•Hapjespan met deksel\nInstructies\n1\nBreng ruim water aan de kook in een pan met deksel voor de penne. Snijd de prei in dunne ringen en de ui in dunne halve maantjes. Pers de knoflook of snijd fijn.\n2\nKook de penne, afgedekt, in 14 - 16 minuten gaar. Giet daarna af en laat zonder deksel uitstomen.\nTip: Dit gerecht bevat veel calorieën. Let jij op je calorie-inname? Gebruik dan 60 gram penne per persoon en de helft van de kaas. Beide kunnen met rauwe groenten, olie en azijn in een snelle lunchsalade.\n3\nHalveer de kipgehaktballetjes, zodat je 6 balletjes per persoon hebt. Rol ze tot ze rond worden. Verhit 1/2 el olijfolie per persoon in een koekenpan op middelhoog vuur en bak de kipgehaktballetjes in 8 - 10 minuten goudbruin. Haal daarna uit de pan. Bewaar het bakvocht.\n4\nVerhit ondertussen 1/2 el olijfolie in een hapjespan met deksel op middelhoog vuur. Voeg de knoflook, ui, prei en 2 el water per persoon toe. Laat, afgedekt, 8 - 10 minuten zachtjes stoven. Snijd ondertussen de bieslook en de semi-gedroogde tomaten fijn. Rasp een mestpuntje nootmuskaat per persoon. \n5\nVoeg de slagroom, oude kaas, semi-gedroogde tomaten toe aan de prei. Voeg naar smaak nootmuskaat toe. Voeg tenslotte ook de kipgehakballetjes, inclusief bakvocht, bij de prei in de pan, meng alles goed en verwarm nog 2 - 3 minuten. Breng op smaak met peper en zout.\n6\nMeng de penne door de saus in de pan en verdeel vervolgens over de borden. Garneer met de bieslook.\nKnoflook Recepten\nTomaten Recepten\nUi Recepten\nMeer heerlijke recepten met vergelijkbare ingrediënten\nKlassieke scampi diabolique in currysausmet gebakken courgette en tomatenketchup\n35 minuten\nPikante curry met kip en rijstmet paprika en verse koriander\n15 minuten\nGerookte-paprikarisotto met gegratineerde geitenkaasmet honing, walnootstukjes en tomaat-basilicumsalsa\n35 minuten\nSnelle linguine met kipgehaktmet spinazie en tomaatjes in rode-pestosaus\n20 minuten\nOrzo met courgette en kerstomatenmet geraspte gruyère en rozemarijn\n35 minuten\nPasta met geroosterde-paprikasaus en geitenkaasmet courgette en vers basilicum\n50 minuten\nVegetarische lasagne met courgette en spinaziemet zelfgemaakte roomsaus \n55 minuten\nRomige spaghetti met broccoli en courgettemet geitenkaas, walnoot en semi-gedroogde tomaten\n25 minuten\nSnelle pasta met kabeljauw in roomsausmet courgette, citroen en munt\n15 minuten\nOvenschotel met gehaktmet wortel, doperwten en aardappelen\n50 minuten\nSpaghetti alla puttanesca met ansjovis en kappertjesmet een frisse salade\n30 minuten\nPenne met zelfgemaakte basilicumcrème en pistachenoten met zachte aubergine en courgette\n25 minuten\nBiefstuk met gebakken witte aspergesmet krieltjes en mosterdroomsaus\n30 minuten\nOrzo op Siciliaanse wijze met kipgehakt en rozijnenmet walnoot, broccoli en pecorino\n25 minuten\nGevuld bladerdeeg met kipgehakt en broccolimet kruidenroomkaas en een tomatensalade\n35 minuten\nPittige risotto met bleekselderij en courgettemet buffelmozzarella en basilicum\n40 minuten\nPastaschotel met kip uit de ovenin ricottasaus met zomergroenten \n35 minuten\nQuiche met broccoli, cherrytomaten en oude kaasmet tijm en oregano\n50 minuten\nMexicaanse taco's met kipgehaktmet pittige groene peper en cheddar\n25 minuten\nSnelle rijstschotel met kip en groentenmet spekjes en verse krulpeterselie\n25 minuten\nHoogst beoordeelde recepten voor avondeten\nOvenschotel met gehaktmet wortel, doperwten en aardappelen\n50 minuten\nOrzo met spinazie en cherrytomatenmet grana padano en pijnboompitten\n30 minuten\nSnelle linguine met kipgehaktmet spinazie en tomaatjes in rode-pestosaus\n20 minuten\nMaaltijdsoep met zoete aardappel en paprikamet een kurkumabroodje en crème fraîche\n35 minuten\nMexicaanse taco's met kipgehaktmet pittige groene peper en cheddar\n25 minuten\nKipcurry met ananasmet rijst en paprika\n35 minuten\nGevuld bladerdeeg met kipgehakt en broccolimet kruidenroomkaas en een tomatensalade\n35 minuten\nVegetarische lasagne met courgette en spinaziemet zelfgemaakte roomsaus \n55 minuten\nRomige spaghetti met broccoli en courgettemet geitenkaas, walnoot en semi-gedroogde tomaten\n25 minuten\nEnchilada's met kipgehaktmet zure room en frisse salade\n25 minuten\nGerookte-paprikarisotto met gegratineerde geitenkaasmet honing, walnootstukjes en tomaat-basilicumsalsa\n35 minuten\nSnelle pasta met kabeljauw in roomsausmet courgette, citroen en munt\n15 minuten\nPastasalade met groene pesto, tomaten en fetaSmaakvolle ingrediënten zijn samengevoegd in een supersnel gerecht\n20 minuten\nShakshuka met geitenkaas en eiMet krulpeterselie en speltbaguette\n35 minuten\nPenne met zelfgemaakte basilicumcrème en pistachenoten met zachte aubergine en courgette\n25 minuten\nKlassieke scampi diabolique in currysausmet gebakken courgette en tomatenketchup\n35 minuten\nKipfilet in mosterd-roomsausmet gebakken aardappelen, kastanjechampignons en broccoli\n25 minuten\nPasta met geroosterde-paprikasaus en geitenkaasmet courgette en vers basilicum\n50 minuten\nParelcouscoussalade met avocado en fetamet tomaat, limoen en koriander\n20 minuten\nPittige risotto met bleekselderij en courgettemet buffelmozzarella en basilicum\n40 minuten\nOntdek recente recepten\nBio zalm | met harissa en yoghurtsausjeop bulgur met courgette en geroosterde tomaten\n25 minuten\nZelfgemaakte lasagne en salade met pijnboompittenmet kipgehakt, bechamelsaus, prei en Gouda\n55 minuten\nCrostini met gekonfijte eend, pijnboompitten en Parmigiano Reggianomet cranberry-sjalotten, basilicum, citroen en balsamicocrème\n20 minuten\nLuxe Franse kaasplank met gekaramelliseerde peerom te delen | selectie van 4 kazen, met 2 chutneys en geroosterde pecannoten\n5 minuten\nEntrecote met rodewijnjus en spruitjes met spekmet pastinaak-aardappelpuree, bieslook en pecannoten\n25 minuten\nGezouten chocolademousse met frisse appelsiensiroopmet pistachenoten en rozemarijnkerstboompjes\n2 uur\nKnolselderijsteaks in kappertjes-roomsausmet feta, broccolini, aardappelpuree en cranberry's\n45 minuten\nZachte pompoensoep met feta en hazelnotenmet ciabatta-croutons, verse kruiden en een vleugje appelsien\n30 minuten\nBio zalm | met aioli, flespompoen en pankomet Provençaalse kruiden, geroosterde knoflook en wortel\n40 minuten\nSWICY SMAAKEXPLOSIE! Kimchisaus, abrikozen, hoisinsaus en rode peperproef de combi van zoet en pikant in deze steak en smashed-komkommersalade\n30 minuten\nKip met champignonroomsaus en conchigliemet rucola en rozemarijn\n40 minuten\nFilet mignon met kruidige yoghurtsausmet bulgur, aubergine en verse dille\n25 minuten\nFilet mignon met Italiaanse stijl salademet zelfgemaakte croutons en gekaramelliseerde rode ui\n30 minuten\nFilet mignon met pikante zoete-aardappelpureemet knoflooksperziebonen en pompoenpitten\n25 minuten\nTofu als extra180 g | 2 porties\nVegetarische picadillo met linzen en witte kaasmet olijven, peterselie en rozijnen\n25 minuten\nBBQ-kipfilet met smokey chipotlemayonaisemet BBQ-minipatatjes, mais en regenboogkoolsla\n15 minuten\nKipburger met smokey tomatenketchup en puntpaprikamet patatjes en tomatensalade\n15 minuten\nNoedels met sticky kip, pinda's en verse kruidenVietnamees geïnspireerd, met sojascheuten, limoen en lente-ui\n15 minuten\nGevulde paprika's | met bio rundergehaktmet kruidenkaasblokjes en parelcouscous\n25 minuten\nOntdek meer recepten"
+ },
+ "id": "3F2xsEM6dUHNkmaSqKHq",
+ "url": "https://pin.it/1KHWmFuvS",
+ "opgehaald": "2026-11-28T11:37:07+00:00"
+}

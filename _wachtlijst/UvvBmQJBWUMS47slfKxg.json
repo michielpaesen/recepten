@@ -1,0 +1,175 @@
+{
+ "soort": "pinterest",
+ "pin": {
+  "id": "475200198206210320",
+  "link": "https://15gram.be/recepten/griekse-gevulde-puntpaprika-met-orzo-getakaas-olijf-en-kerstomaat?ssp_iabi=1682925969875",
+  "beschrijving": "Griekse gevulde puntpaprika met orzo, getakaas, olijf en kerstomaat",
+  "titel": "",
+  "foto": "https://i.pinimg.com/564x/00/0a/6a/000a6aaef1d871463348712c2495eb6f.jpg",
+  "rich": {
+   "url": "https://15gram.be/recepten/griekse-gevulde-puntpaprika-met-orzo-getakaas-olijf-en-kerstomaat?ssp_iabi=1682925969875",
+   "description": "Groenten opvullen, we zijn er dol op. Je kan er zoveel in kwijt: graantjes, kaas of - in dit geval - n&#243;g meer groenten. Bijna ongemerkt speel je een heleboel vitaminen naar binnen. Lekker en best handig!",
+   "has_price_drop": false,
+   "tracker": null,
+   "canonical_url": null,
+   "apple_touch_icon_link": null,
+   "title": "Griekse gevulde puntpaprika met orzo, getakaas, olijf en kerstomaat",
+   "locale": "nl_BE",
+   "apple_touch_icon_images": null,
+   "amp_url": "",
+   "type": "richpindataview",
+   "site_name": "15gram",
+   "is_accessible_for_free": null,
+   "link_status": 0,
+   "amp_valid": false,
+   "favicon_images": {
+    "orig": "https://s.pinimg.com/images/default_rich_pin_favicon.png"
+   },
+   "recipe": {
+    "cook_times": {
+     "cook": {
+      "m": 45
+     }
+    },
+    "display_cook_time": 2700,
+    "diets": [],
+    "from_aggregated_data": false,
+    "id": "268265252997792",
+    "instructions": [],
+    "additional_data": {},
+    "aggregate_rating": null,
+    "name": "Griekse gevulde puntpaprika met orzo, getakaas, olijf en kerstomaat",
+    "steps": [],
+    "servings_summary": {
+     "yields": "2",
+     "summary": "2 porties"
+    },
+    "categorized_ingredients": [
+     {
+      "id": "268260557191888",
+      "category": "Groenten",
+      "type": "categorizedingredientsmetadata",
+      "ingredients": [
+       {
+        "quantity": 5.0,
+        "id": "268260557182288",
+        "unit": "g",
+        "name": "Verse oregano",
+        "type": "parsedingredientmetadata",
+        "amt": "5 g"
+       }
+      ]
+     },
+     {
+      "id": "268265249922160",
+      "category": "Pasta en granen",
+      "type": "categorizedingredientsmetadata",
+      "ingredients": [
+       {
+        "quantity": 125.0,
+        "id": "268260557182816",
+        "unit": "g",
+        "name": "Orzo",
+        "type": "parsedingredientmetadata",
+        "amt": "125 g"
+       }
+      ]
+     },
+     {
+      "id": "268265245332768",
+      "category": "Anders",
+      "type": "categorizedingredientsmetadata",
+      "ingredients": [
+       {
+        "quantity": 5.0,
+        "id": "268260557177872",
+        "unit": "g",
+        "name": "R (citroen)tijm",
+        "type": "parsedingredientmetadata",
+        "amt": "5 g"
+       },
+       {
+        "quantity": 50.0,
+        "id": "268265226536720",
+        "unit": "g",
+        "name": "R gemengde olijven",
+        "type": "parsedingredientmetadata",
+        "amt": "50 g"
+       },
+       {
+        "quantity": 100.0,
+        "id": "268265226535184",
+        "unit": "g",
+        "name": "R getakaas (of feta)",
+        "type": "parsedingredientmetadata",
+        "amt": "100 g"
+       },
+       {
+        "quantity": 200.0,
+        "id": "268265226537440",
+        "unit": "g",
+        "name": "R kerstomaten",
+        "type": "parsedingredientmetadata",
+        "amt": "200 g"
+       },
+       {
+        "quantity": 1.0,
+        "id": "268265226537200",
+        "unit": null,
+        "name": "olijfolie",
+        "type": "parsedingredientmetadata",
+        "amt": null
+       },
+       {
+        "quantity": 3.0,
+        "id": "268265226541088",
+        "unit": null,
+        "name": "Rode puntpaprika's",
+        "type": "parsedingredientmetadata",
+        "amt": "3"
+       },
+       {
+        "quantity": 1.0,
+        "id": "268265226543152",
+        "unit": null,
+        "name": "Teentje knoflook",
+        "type": "parsedingredientmetadata",
+        "amt": "1"
+       },
+       {
+        "quantity": 1.0,
+        "id": "268265226536240",
+        "unit": null,
+        "name": "zout",
+        "type": "parsedingredientmetadata",
+        "amt": null
+       },
+       {
+        "quantity": 1.0,
+        "id": "268265226538736",
+        "unit": null,
+        "name": "zwarte peper",
+        "type": "parsedingredientmetadata",
+        "amt": null
+       }
+      ]
+     }
+    ],
+    "type": "recipemetadata"
+   },
+   "id": "d9570e824504c267e05feeecc91337d4",
+   "favicon_link": "https://s.pinimg.com/images/default_rich_pin_favicon.png"
+  },
+  "domein": "15gram.be"
+ },
+ "bron": {
+  "url": "https://15gram.be/recepten/griekse-gevulde-puntpaprika-met-orzo-getakaas-olijf-en-kerstomaat?ssp_iabi=1682925969875",
+  "titel": "Griekse gevulde puntpaprika met orzo, getakaas, olijf en kerstomaat",
+  "foto": "https://image.15gram.be/uploads/recipes/4615_1661168273-1920x1280.jpg",
+  "recept": null,
+  "tekst": "Griekse gevulde puntpaprika met orzo, getakaas, olijf&hellip; | Recepten | 15gram\nHome\n Foodbox\nRecepten\nKeukenpraat\n Voor elke dag\n Zoet\n Feest\n Gezond\n Werelds\n Keukenwijsheden\n 24\n BEWAAR\nGriekse gevulde puntpaprika met orzo, getakaas, olijf en kerstomaat\n 45 MIN\n 2 personen\n Groenten opvullen, we zijn er dol op. Je kan er zoveel in kwijt: graantjes, kaas of - in dit geval - nóg meer groenten. Bijna ongemerkt speel je een heleboel vitaminen naar binnen. Lekker en best handig!\nIngrediënten\n125 gr orzo\n3 rode puntpaprika's\n1 teentje knoflook\n5 gr verse oregano\n5 gr (citroen)tijm\n200 gr kerstomaten\n50 gr gemengde olijven\n100 gr getakaas (of feta)\nolijfolie\nzwarte peper\nzout\nBestel deze producten online\nBEREIDING\nVerwarm de oven voor op 180°C en bekleed een bakplaat met bakpapier. Breng een ruime pot gezouten water aan de kook voor de pasta. Kook de pasta in zo'n 8 min. al dente.\nHalveer de puntpaprika en verwijder de zaadlijsten. Leg op de bakplaat, besprenkel met olijfolie en kruid met zout en zwarte peper. Rooster in de oven gedurende 15 min.\nHak de knoflook, oregano en citroentijm fijn. Verhit een scheutje olijfolie in een kookpot op middelhoog vuur en stoof de knoflook samen met de kerstomaten tot ze openbarsten (zie tip). Voeg de citroentijm en oregano toe. Roer goed om, proef en kruid met zout en zwarte peper.\nHak de olijven fijn. Meng ze samen met de orzo onder de groenten. Verbrokkel er de getakaas over en meng goed.\nVul de halve puntpaprika met de orzo en groenten. Er zal te veel vulling zijn voor de paprika's, maar schep dit gewoon bij op de bakplaat. Besprenkel met olijfolie en schuif nog zo'n 10 min. in de oven, tot de kaas lichtjes bruin kleurt. Smakelijk!\nTIP: Wees niet te zuinig met de olijfolie. Het sap van de tomaten en de olijfolie zullen zich vermengen tot een lekker sausje.\n Deel op Facebook\n BEWAAR\n Print\n ﻿ \nTags\n Vegetarisch\n gevulde paprika\n orzo\n pasta\n feta\n getakaas\n Foodbag\n Grieks\nGerelateerde keukenpraat\n Terug naar school, terug aan de kook!\n 8x Grieks comfort food\n Nazomeren doe je zo: 7 gerechten voor je weekmenu\nMeer recepten\n Griekse pasta met getakaas, tomatensaus en kalamata olijven\n Zoete aardappel met gekaramelliseerd witloof, couscous en feta\n Orzo met burrata en courgette met venkel en tomatensaus\n Griekse winterschotel met savooi, feta en rozijnen\nBlijf op de hoogte\n Ontvang wekelijks de nieuwste 15gram recepten en keukenpraat\n ×\n Log in of registreer om dit recept toe te voegen aan je favorieten.\n Log in of registreer om dit recept te bewaren.\n Log in\n Registreer"
+ },
+ "id": "UvvBmQJBWUMS47slfKxg",
+ "url": "https://pin.it/6UqxAs6rQ",
+ "opgehaald": "2026-11-28T11:37:07+00:00"
+}

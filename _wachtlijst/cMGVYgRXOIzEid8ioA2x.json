@@ -1,0 +1,296 @@
+{
+ "soort": "pinterest",
+ "pin": {
+  "id": "475200198206210322",
+  "link": "https://www.lekkerensimpel.com/griekse-bakplaat-met-kip-en-feta/",
+  "beschrijving": "Griekse bakplaat met kip en feta | Lekker en Simpel",
+  "titel": "",
+  "foto": "https://i.pinimg.com/564x/c6/9b/08/c69b08ce8c971052442e7693b4489760.jpg",
+  "rich": {
+   "site_name": "Lekker en Simpel",
+   "apple_touch_icon_images": null,
+   "favicon_link": "https://s.pinimg.com/images/default_rich_pin_favicon.png",
+   "apple_touch_icon_link": null,
+   "amp_valid": false,
+   "title": "Griekse bakplaat met kip en feta",
+   "tracker": null,
+   "link_status": 0,
+   "recipe": {
+    "from_aggregated_data": false,
+    "id": "255626989375504",
+    "type": "recipemetadata",
+    "instructions": [],
+    "steps": [],
+    "diets": [],
+    "servings_summary": {
+     "serves": "2",
+     "summary": "Voor 2 personen"
+    },
+    "cook_times": {
+     "cook": {
+      "m": 5
+     },
+     "total": {
+      "m": 45
+     }
+    },
+    "categorized_ingredients": [
+     {
+      "ingredients": [
+       {
+        "id": "255626989380976",
+        "type": "parsedingredientmetadata",
+        "amt": "1",
+        "quantity": 1.0,
+        "unit": null,
+        "name": "Courgette"
+       },
+       {
+        "id": "255626989386496",
+        "type": "parsedingredientmetadata",
+        "amt": "2",
+        "quantity": 2.0,
+        "unit": null,
+        "name": "Tl oregano"
+       },
+       {
+        "id": "255626986663824",
+        "type": "parsedingredientmetadata",
+        "amt": "1",
+        "quantity": 1.0,
+        "unit": null,
+        "name": "Verse oregano/tijm"
+       }
+      ],
+      "id": "255626989381216",
+      "type": "categorizedingredientsmetadata",
+      "category": "Groenten"
+     },
+     {
+      "ingredients": [
+       {
+        "id": "255626986665792",
+        "type": "parsedingredientmetadata",
+        "amt": "2",
+        "quantity": 2.0,
+        "unit": null,
+        "name": "Paprika's"
+       }
+      ],
+      "id": "255626989386976",
+      "type": "categorizedingredientsmetadata",
+      "category": "Bakken en specerijen"
+     },
+     {
+      "ingredients": [
+       {
+        "id": "255626986660800",
+        "type": "parsedingredientmetadata",
+        "amt": "150 g",
+        "quantity": 150.0,
+        "unit": "g",
+        "name": "Feta"
+       }
+      ],
+      "id": "255626989379392",
+      "type": "categorizedingredientsmetadata",
+      "category": "Zuivel"
+     },
+     {
+      "ingredients": [
+       {
+        "id": "255626986665504",
+        "type": "parsedingredientmetadata",
+        "amt": "300 g",
+        "quantity": 300.0,
+        "unit": "g",
+        "name": "R kipfiletblokjes"
+       },
+       {
+        "id": "255626986665312",
+        "type": "parsedingredientmetadata",
+        "amt": "400 g",
+        "quantity": 400.0,
+        "unit": "g",
+        "name": "R krieltjes"
+       },
+       {
+        "id": "255626986664640",
+        "type": "parsedingredientmetadata",
+        "amt": "1",
+        "quantity": 1.0,
+        "unit": null,
+        "name": "Rode ui"
+       },
+       {
+        "id": "255626986652544",
+        "type": "parsedingredientmetadata",
+        "amt": "2",
+        "quantity": 2.0,
+        "unit": null,
+        "name": "Tl tijm"
+       },
+       {
+        "id": "255626986654512",
+        "type": "parsedingredientmetadata",
+        "amt": null,
+        "quantity": 1.0,
+        "unit": null,
+        "name": "tzatziki"
+       }
+      ],
+      "id": "255626986654320",
+      "type": "categorizedingredientsmetadata",
+      "category": "Anders"
+     }
+    ],
+    "display_cook_time": 2700,
+    "aggregate_rating": {
+     "id": "255626989380400",
+     "type": "aggregateratingmetadata",
+     "rating_count": 227,
+     "review_count": 1,
+     "rating_distribution": [],
+     "rating_value": "4.5",
+     "name": null
+    },
+    "name": "Griekse bakplaat met kip en feta",
+    "additional_data": {}
+   },
+   "type": "richpindataview",
+   "amp_url": "",
+   "locale": "nl_NL",
+   "canonical_url": null,
+   "aggregate_rating": {
+    "id": "255626989380400",
+    "type": "aggregateratingmetadata",
+    "rating_count": 227,
+    "review_count": 1,
+    "rating_distribution": [],
+    "rating_value": "4.5",
+    "name": null
+   },
+   "url": "https://www.lekkerensimpel.com/griekse-bakplaat-met-kip-en-feta/",
+   "description": "Op zoek naar een super simpel recept? Schuif dan deze Griekse bakplaat met kip, aardappel, paprika, courgette en feta een keer in de oven.",
+   "is_accessible_for_free": null,
+   "id": "4a16f35de5ce653865ebfab0564df1b7",
+   "has_price_drop": false,
+   "article": {
+    "id": "255622415960688",
+    "type": "articlemetadata",
+    "date_published": "Tue, 01 Mar 2022 00:00:00 +0000",
+    "authors": [
+     {
+      "name": "Lekker en Simpel",
+      "id": "255626986666704",
+      "type": "personmetadata"
+     }
+    ],
+    "name": "Griekse bakplaat met kip en feta",
+    "description": "Op zoek naar een super simpel recept? Schuif dan deze Griekse bakplaat met kip, aardappel, paprika, courgette en feta een keer in de oven."
+   },
+   "favicon_images": {
+    "orig": "https://s.pinimg.com/images/default_rich_pin_favicon.png"
+   }
+  },
+  "domein": "lekkerensimpel.com"
+ },
+ "bron": {
+  "url": "https://www.lekkerensimpel.com/griekse-bakplaat-met-kip-en-feta/",
+  "titel": "Griekse bakplaat met kip en feta",
+  "foto": "https://www.lekkerensimpel.com/wp-content/uploads/2022/03/588A1362.jpg",
+  "recept": {
+   "@type": "Recipe",
+   "name": "Griekse bakplaat met kip en feta",
+   "author": {
+    "@id": "https://www.lekkerensimpel.com/#/schema/person/e47d035d8c308aeae2e21bfb3fccb604"
+   },
+   "description": "Op zoek naar een super simpel recept? Schuif dan deze Griekse bakplaat met kip, aardappel, paprika, courgette en feta een keer in de oven.",
+   "datePublished": "2022-03-01T05:00:00+00:00",
+   "image": [
+    "https://www.lekkerensimpel.com/wp-content/uploads/2022/03/588A1362.jpg"
+   ],
+   "recipeYield": [
+    "2",
+    "2 personen"
+   ],
+   "cookTime": "PT5M",
+   "totalTime": "PT45M",
+   "recipeIngredient": [
+    "400 gr krieltjes",
+    "300 gr kipfiletblokjes",
+    "1 courgette",
+    "1 rode ui",
+    "2 paprika's",
+    "150 gr feta",
+    "2 tl oregano",
+    "2 tl tijm",
+    "tzatziki",
+    "verse oregano/tijm"
+   ],
+   "recipeInstructions": [
+    {
+     "@type": "HowToStep",
+     "text": "Verwarm de oven voor op 200 graden.",
+     "name": "Verwarm de oven voor op 200 graden.",
+     "url": "https://www.lekkerensimpel.com/griekse-bakplaat-met-kip-en-feta/#wprm-recipe-67525-step-0-0"
+    },
+    {
+     "@type": "HowToStep",
+     "text": "Snijd de krieltjes in 2 of 4 stukken, snijd de paprika in reepjes en de courgette in plakjes en daarna doormidden. Besprenkel de alles vervolgens met wat olijfolie en 1 tl tijm en 1 tl oregano. Meng even door elkaar en verdeel daarna op een met bakpapier bekleedde bakplaat.",
+     "name": "Snijd de krieltjes in 2 of 4 stukken, snijd de paprika in reepjes en de courgette in plakjes en daarna doormidden. Besprenkel de alles vervolgens met wat olijfolie en 1 tl tijm en 1 tl oregano. Meng even door elkaar en verdeel daarna op een met bakpapier bekleedde bakplaat.",
+     "url": "https://www.lekkerensimpel.com/griekse-bakplaat-met-kip-en-feta/#wprm-recipe-67525-step-0-1"
+    },
+    {
+     "@type": "HowToStep",
+     "text": "Doe de bakplaat 20 minuten in de oven. Snijd ondertussen de ui in halve ringen, de feta in blokjes en breng de kip op smaak met de rest van de oregano en tijm.",
+     "name": "Doe de bakplaat 20 minuten in de oven. Snijd ondertussen de ui in halve ringen, de feta in blokjes en breng de kip op smaak met de rest van de oregano en tijm.",
+     "url": "https://www.lekkerensimpel.com/griekse-bakplaat-met-kip-en-feta/#wprm-recipe-67525-step-0-2"
+    },
+    {
+     "@type": "HowToStep",
+     "text": "Na 20 minuten verdeel je de ui, feta en kip over de bakplaat en bak je alles nog circa 15-20 minuten. Controleer voor de zekerheid nog even of de kip gaar is en serveer de Griekse bakplaat daarna met (zelfgemaakte) tzatziki en eventueel nog wat extra verse kruiden (tijm/oregano).",
+     "name": "Na 20 minuten verdeel je de ui, feta en kip over de bakplaat en bak je alles nog circa 15-20 minuten. Controleer voor de zekerheid nog even of de kip gaar is en serveer de Griekse bakplaat daarna met (zelfgemaakte) tzatziki en eventueel nog wat extra verse kruiden (tijm/oregano).",
+     "url": "https://www.lekkerensimpel.com/griekse-bakplaat-met-kip-en-feta/#wprm-recipe-67525-step-0-3"
+    }
+   ],
+   "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.52",
+    "ratingCount": "227",
+    "reviewCount": "1"
+   },
+   "review": [
+    {
+     "@type": "Review",
+     "reviewRating": {
+      "@type": "Rating",
+      "ratingValue": "4"
+     },
+     "reviewBody": "Lekkere combinatie met tzatziki",
+     "author": {
+      "@type": "Person",
+      "name": "Helmi Anders"
+     },
+     "datePublished": "2025-03-31"
+    }
+   ],
+   "recipeCategory": [
+    "Hoofdgerecht"
+   ],
+   "recipeCuisine": [
+    "Griekse keuken"
+   ],
+   "keywords": "kip, traybake",
+   "@id": "https://www.lekkerensimpel.com/griekse-bakplaat-met-kip-en-feta/#recipe",
+   "isPartOf": {
+    "@id": "https://www.lekkerensimpel.com/griekse-bakplaat-met-kip-en-feta/#article"
+   },
+   "mainEntityOfPage": "https://www.lekkerensimpel.com/griekse-bakplaat-met-kip-en-feta/"
+  },
+  "tekst": "Griekse bakplaat met kip en feta | Lekker en Simpel\nMeteen naar de content\nGriekse bakplaat met kip en feta\n Hoofdgerecht \nWe zijn nog steeds erg gek op traybake recepten, oftewel recepten die je op de bakplaat maakt en alleen maar in de oven hoeft te schuiven. Zo heb je ondertussen je handen vrij om een salade te maken, de tafel te dekken of een spelletje te spelen met de kids. Het is weer tijd voor een nieuw bakplaat recept, namelijk deze Griekse bakplaat met kip, paprika, aardappel, courgette en feta. Bekijk hier al onze bakplaat recepten. \nGriekse bakplaat met kip en feta\n4.52 van 227 stemmen\nOp zoek naar een super simpel recept? Schuif dan deze Griekse bakplaat met kip, aardappel, paprika, courgette en feta een keer in de oven.\n Bereidingstijd: 5 minuten min\n in de oven: 40 minuten min\n Totale tijd: 45 minuten min\nIngrediënten:\n2 personen\n400 gr krieltjes\n300 gr kipfiletblokjes\n1 courgette\n1 rode ui\n2 paprika’s\n150 gr feta\n2 tl oregano\n2 tl tijm\ntzatziki\nverse oregano/tijm\nBereidingswijze:\nKookmodus\nVerwarm de oven voor op 200 graden.\nSnijd de krieltjes in 2 of 4 stukken, snijd de paprika in reepjes en de courgette in plakjes en daarna doormidden. Besprenkel de alles vervolgens met wat olijfolie en 1 tl tijm en 1 tl oregano. Meng even door elkaar en verdeel daarna op een met bakpapier bekleedde bakplaat.\nDoe de bakplaat 20 minuten in de oven. Snijd ondertussen de ui in halve ringen, de feta in blokjes en breng de kip op smaak met de rest van de oregano en tijm.\nNa 20 minuten verdeel je de ui, feta en kip over de bakplaat en bak je alles nog circa 15-20 minuten. Controleer voor de zekerheid nog even of de kip gaar is en serveer de Griekse bakplaat daarna met (zelfgemaakte) tzatziki en eventueel nog wat extra verse kruiden (tijm/oregano).\nHoofdgerecht\nGriekse keuken\nkip | traybake\n Printen\n Opslaan Opgeslagen\nTip: Maak van dit traybake recept helemaal een Grieks feestje door er lekker zelfgemaakte tzatziki bij te serveren. Bekijk hier ons tzatziki recept. \nBewaar het recept voor deze Griekse bakplaat met kip en feta op Pinterest!\nmeer bakplaat recepten\n Hoofdgerecht \nOnze kookboeken\nGerelateerde recepten\n Laat een reactie achter \nGeef een reactie Reactie annuleren"
+ },
+ "id": "cMGVYgRXOIzEid8ioA2x",
+ "url": "https://pin.it/7tXouH4KY",
+ "opgehaald": "2026-11-28T11:37:07+00:00"
+}

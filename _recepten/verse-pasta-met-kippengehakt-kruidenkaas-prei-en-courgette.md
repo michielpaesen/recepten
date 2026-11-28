@@ -4,6 +4,7 @@ bron: https://15gram.be/recepten/verse-pasta-met-kippengehakt-kruidenkaas-prei-e
 afbeelding: https://image.15gram.be/uploads/recipes/5806_1755594726-1920x1280.jpg
 bord: tagliatelle
 tags: [kip]
+toegevoegd: "2026-10-23T15:31:36Z"
 ---
 
 ## Ingrediënten

@@ -4,6 +4,7 @@ bron: https://food-places.nl/naanbrood-met-warme-geitenkaas-en-honingkip/
 afbeelding: https://food-places.nl/wp-content/uploads/2023/04/img_2650-scaled.jpg
 bord: brood
 tags: [kip]
+toegevoegd: "2026-10-23T15:31:36Z"
 ---
 
 ## Ingrediënten

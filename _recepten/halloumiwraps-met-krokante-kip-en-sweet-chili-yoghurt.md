@@ -6,6 +6,7 @@ porties: 4
 tijd: 30 min
 bord: wraps
 tags: [kip, halloumi]
+toegevoegd: "2026-10-26T06:07:16Z"
 ---
 
 ## Ingrediënten

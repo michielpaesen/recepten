@@ -5,6 +5,7 @@ afbeelding: https://kookmutsjes.com/wp-content/uploads/2021/02/Tagliatelle-met-k
 porties: 2
 bord: tagliatelle
 tags: [kip]
+toegevoegd: "2026-10-23T15:31:36Z"
 ---
 
 ## Ingrediënten

@@ -6,6 +6,7 @@ porties: 4
 tijd: 60 min
 bord: pasta
 tags: [gehakt]
+toegevoegd: "2026-10-23T15:31:36Z"
 ---
 
 ## Ingrediënten

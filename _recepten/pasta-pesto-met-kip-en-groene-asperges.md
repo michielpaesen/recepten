@@ -4,6 +4,7 @@ bron: https://www.kookfans.nl/recepten/pasta-pesto-kip-groene-asperges/
 afbeelding: https://content-cdn.kookfans.nl/2019/03/pasta-kip-pesto.jpg
 bord: tagliatelle
 tags: [kip]
+toegevoegd: "2026-10-23T15:31:36Z"
 ---
 
 ## Ingrediënten

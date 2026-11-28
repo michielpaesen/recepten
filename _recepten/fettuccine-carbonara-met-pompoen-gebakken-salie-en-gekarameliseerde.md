@@ -5,6 +5,7 @@ afbeelding: https://katieatthekitchendoor.com/wp-content/uploads/2014/03/2014-02
 porties: 4
 bord: fettucine
 tags: [spek]
+toegevoegd: "2026-10-23T15:31:36Z"
 ---
 
 > Vertaald uit het Engels; Amerikaanse maten omgerekend.

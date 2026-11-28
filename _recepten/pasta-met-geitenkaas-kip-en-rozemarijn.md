@@ -6,6 +6,7 @@ porties: 8
 tijd: 40 min
 bord: pasta
 tags: [kip, gehakt]
+toegevoegd: "2026-10-23T15:31:36Z"
 ---
 
 > Vertaald uit het Engels; Amerikaanse maten omgerekend.

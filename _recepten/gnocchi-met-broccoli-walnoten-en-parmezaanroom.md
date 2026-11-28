@@ -6,6 +6,7 @@ porties: 4
 tijd: 20 min
 bord: gnocchi
 tags: [vegetarisch]
+toegevoegd: "2026-10-26T06:07:16Z"
 ---
 
 > Vertaald uit het Frans.

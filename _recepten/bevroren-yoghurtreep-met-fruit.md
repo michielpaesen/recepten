@@ -6,6 +6,7 @@ porties: 8
 tijd: 70 min
 bord: desserts
 tags: [dessert]
+toegevoegd: "2026-10-21T05:00:34Z"
 ---
 
 > Vertaald uit het Engels.

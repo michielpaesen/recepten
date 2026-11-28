@@ -6,6 +6,7 @@ porties: 2
 tijd: 10 min
 bord: salade
 tags: [ham, burrata, salade]
+toegevoegd: "2026-10-26T06:07:16Z"
 ---
 
 > Vertaald uit het Duits.

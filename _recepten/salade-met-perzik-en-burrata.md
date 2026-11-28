@@ -6,6 +6,7 @@ porties: 4
 tijd: 10 min
 bord: salade-vegetarische
 tags: [vegetarisch]
+toegevoegd: "2026-10-23T15:31:36Z"
 ---
 
 > Vertaald uit het Engels; Amerikaanse maten omgerekend.

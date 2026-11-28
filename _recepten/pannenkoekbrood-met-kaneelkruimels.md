@@ -5,6 +5,7 @@ afbeelding: https://yogaofcooking.co/wp-content/uploads/2019/08/pancake-bread-2.
 tijd: 55 min
 bord: baking-zoet
 tags: [bakken]
+toegevoegd: "2026-10-21T05:00:34Z"
 ---
 
 > Vertaald uit het Engels; Amerikaanse maten omgerekend.

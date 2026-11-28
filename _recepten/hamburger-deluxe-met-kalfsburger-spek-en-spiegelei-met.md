@@ -6,6 +6,7 @@ porties: 2
 tijd: 40 min
 bord: hamburgers
 tags: [spek, ham]
+toegevoegd: "2026-10-23T15:31:36Z"
 ---
 
 ## Ingrediënten

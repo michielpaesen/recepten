@@ -6,6 +6,7 @@ porties: 1
 tijd: 35 min
 bord: ontbijt
 tags: [vegetarisch, ontbijt]
+toegevoegd: "2026-10-26T06:07:16Z"
 ---
 
 > Vertaald uit het Engels.

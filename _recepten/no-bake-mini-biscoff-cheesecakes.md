@@ -5,6 +5,7 @@ afbeelding: https://gekcdn.b-cdn.net/images/123f231c280e44f98df2623ad5b96989.png
 tijd: 4 u 20 min
 bord: baking-zoet
 tags: [bakken]
+toegevoegd: "2026-10-21T05:00:34Z"
 ---
 
 > Vertaald uit het Engels; Amerikaanse maten omgerekend.

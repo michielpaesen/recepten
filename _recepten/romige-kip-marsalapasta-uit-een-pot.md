@@ -6,6 +6,7 @@ porties: 6
 tijd: 55 min
 bord: penne
 tags: [kip]
+toegevoegd: "2026-10-23T15:31:36Z"
 ---
 
 > Vertaald uit het Engels; Amerikaanse maten omgerekend.

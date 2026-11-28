@@ -4,6 +4,7 @@ bron: https://15gram.be/recepten/penne-al-forno-met-gehaktballetjes-en-mozzarell
 afbeelding: https://image.15gram.be/uploads/recipes/2669_1445045235-1920x1280.jpg
 bord: pasta
 tags: [gehakt, spek]
+toegevoegd: "2026-10-23T15:31:36Z"
 ---
 
 ## Ingrediënten

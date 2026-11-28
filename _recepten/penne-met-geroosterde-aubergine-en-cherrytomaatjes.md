@@ -5,6 +5,7 @@ afbeelding: https://ohmyfoodness.nl/wp-content/uploads/2017/10/penne_met_geroost
 porties: 2
 bord: penne
 tags: [vegetarisch]
+toegevoegd: "2026-10-23T15:31:36Z"
 ---
 
 ## Ingrediënten

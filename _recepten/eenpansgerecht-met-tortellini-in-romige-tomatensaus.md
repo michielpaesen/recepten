@@ -6,6 +6,7 @@ porties: 4
 tijd: 15 min
 bord: tortellini
 tags: [kip, gehakt, tortellini, eenpansgerecht, topper]
+toegevoegd: "2026-10-26T06:07:16Z"
 ---
 
 ## Ingrediënten

@@ -4,6 +4,7 @@ bron: https://eliteresults.nl/recepten/gezonde-kip-kapsalon/
 afbeelding: https://eliteresults.nl/wp-content/uploads/2015/02/1669983_795828520486273_7407390489497524957_o.jpg
 bord: groenten
 tags: [kip, vlees]
+toegevoegd: "2026-10-23T15:31:36Z"
 ---
 
 ## Ingrediënten

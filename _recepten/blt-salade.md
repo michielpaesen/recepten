@@ -6,6 +6,7 @@ porties: 4
 tijd: 20 min
 bord: salade
 tags: [spek, salade]
+toegevoegd: "2026-10-26T06:07:16Z"
 ---
 
 ## Ingrediënten

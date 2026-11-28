@@ -7,6 +7,7 @@ tijd: "40 min"
 bord: rijst
 tags: ["varken & spek"]
 pin: "475200198189323707"
+toegevoegd: "2026-11-06T16:43:10Z"
 ---
 
 > Let op: de ingrediëntenlijst op de bronsite is onvolledig. Varkenshaaspuntjes, champignons en room staan wel in de bereiding, maar zonder hoeveelheid.

@@ -6,6 +6,7 @@ porties: 4
 tijd: 20 min
 bord: orzogriekse-pasta
 tags: [vegetarisch, orzo, feta, salade]
+toegevoegd: "2026-10-26T06:07:16Z"
 ---
 
 > Vertaald uit het Engels; Amerikaanse maten omgerekend. De post bevat niet de volledige bereiding; die komt van [themodernnonna.com](https://themodernnonna.com/lemon-feta-orzo/).

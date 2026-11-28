@@ -5,6 +5,7 @@ afbeelding: https://www.lekkerensimpel.com/wp-content/uploads/2016/10/IMG_0885.j
 tijd: 40 min
 bord: enchiladas
 tags: [kip]
+toegevoegd: "2026-10-23T15:31:36Z"
 ---
 
 ## Ingrediënten

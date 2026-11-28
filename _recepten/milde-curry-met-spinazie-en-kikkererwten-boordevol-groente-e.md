@@ -7,6 +7,7 @@ tijd: "20 min"
 bord: rijst
 tags: []
 pin: "475200198189323747"
+toegevoegd: "2026-11-06T16:43:10Z"
 ---
 
 ## Ingrediënten

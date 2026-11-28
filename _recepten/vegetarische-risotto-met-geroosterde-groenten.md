@@ -6,6 +6,7 @@ porties: 4
 tijd: 45 min
 bord: risotto
 tags: [vegetarisch]
+toegevoegd: "2026-10-26T06:07:16Z"
 ---
 
 ## Ingrediënten

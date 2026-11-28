@@ -6,6 +6,7 @@ porties: 3-4
 tijd: 30 min
 bord: orzogriekse-pasta
 tags: [vegetarisch, orzo, burrata, salade]
+toegevoegd: "2026-10-26T06:07:16Z"
 ---
 
 ## Ingrediënten

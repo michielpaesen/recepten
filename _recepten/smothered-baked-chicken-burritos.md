@@ -5,6 +5,7 @@ afbeelding: https://efilres.com/wp-content/uploads/2024/10/u3424898883_Smothered
 bord: wraps
 tags: []
 pin: "475200198200708711"
+toegevoegd: "2026-11-06T16:43:10Z"
 ---
 
 > De site liet het automatisch ophalen niet toe. Klik op de bronlink hieronder voor het volledige recept.

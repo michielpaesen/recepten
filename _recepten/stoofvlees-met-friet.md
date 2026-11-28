@@ -7,6 +7,7 @@ tijd: "3 u"
 bord: vlees
 tags: [rund]
 link_id: 7mknCnzpHvhI8OwbsrN9
+toegevoegd: "2026-11-17T19:39:11Z"
 ---
 
 ## Ingrediënten

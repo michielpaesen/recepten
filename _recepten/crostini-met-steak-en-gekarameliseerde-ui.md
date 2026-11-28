@@ -6,6 +6,7 @@ porties: 5
 tijd: 25 min
 bord: brood
 tags: [rund]
+toegevoegd: "2026-10-23T15:31:36Z"
 ---
 
 ## Ingrediënten

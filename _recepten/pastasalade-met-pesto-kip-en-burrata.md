@@ -7,6 +7,7 @@ tijd: "30 min"
 bord: pasta-salade
 tags: ["kip", "varken & spek"]
 pin: "475200198193149020"
+toegevoegd: "2026-11-06T16:43:10Z"
 ---
 
 ## Ingrediënten

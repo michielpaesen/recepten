@@ -5,6 +5,7 @@ afbeelding: https://i.pinimg.com/564x/0b/de/0a/0bde0a78f17143606fa981be3947d9d7.
 porties: 4
 bord: parelcouscous
 tags: [parelcouscous, vegetarisch]
+toegevoegd: "2026-10-21T05:00:34Z"
 ---
 
 > Het recept van Colruyt staat niet meer online; de pin bevatte enkel de ingrediënten.

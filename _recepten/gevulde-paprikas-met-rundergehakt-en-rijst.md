@@ -6,6 +6,7 @@ porties: 6
 tijd: 105 min
 bord: gevulde-paprikas
 tags: [rund]
+toegevoegd: "2026-10-23T15:31:36Z"
 ---
 
 ## Ingrediënten

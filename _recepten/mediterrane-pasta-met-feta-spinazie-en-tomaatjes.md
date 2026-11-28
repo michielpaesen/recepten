@@ -5,6 +5,7 @@ afbeelding: https://i.pinimg.com/564x/90/51/e1/9051e1788417b7e896c7ffe696650a39.
 tijd: 20 min
 bord: linguine
 tags: [vegetarisch]
+toegevoegd: "2026-10-23T15:31:36Z"
 ---
 
 > Recept uit de Pinterest-pin zelf (geen bronsite). Vertaald uit het Engels; Amerikaanse maten omgerekend.

@@ -6,6 +6,7 @@ porties: 2
 tijd: 10 min
 bord: paninis
 tags: [rund]
+toegevoegd: "2026-10-23T15:31:36Z"
 ---
 
 ## Ingrediënten

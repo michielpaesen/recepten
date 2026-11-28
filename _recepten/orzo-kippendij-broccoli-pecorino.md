@@ -5,6 +5,7 @@ afbeelding: https://i.pinimg.com/736x/01/04/ef/0104efcc198d6fb99f06c230b3f6f293.
 porties: 4
 bord: orzogriekse-pasta
 tags: [orzo, kip]
+toegevoegd: "2026-10-20T19:06:12Z"
 ---
 
 ## Ingrediënten

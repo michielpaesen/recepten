@@ -4,6 +4,7 @@ bron: https://15gram.be/recepten/pastasalade-primavera-met-kruidenroom
 afbeelding: https://image.15gram.be/uploads/recipes/7644_lichte-pastasalade-met-groene-asperges-en-kruidenroom_1495197782-1920x1280.jpg
 bord: pasta
 tags: [vegetarisch]
+toegevoegd: "2026-10-23T15:31:36Z"
 ---
 
 ## Ingrediënten

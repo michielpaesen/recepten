@@ -6,6 +6,7 @@ porties: 2
 tijd: 45 min
 bord: couscous
 tags: [couscous, rund]
+toegevoegd: "2026-10-21T05:00:34Z"
 ---
 
 ## Ingrediënten

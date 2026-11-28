@@ -6,6 +6,7 @@ porties: 3-4
 tijd: 40 min
 bord: gnocchi
 tags: [gehakt, ovenschotel, topper]
+toegevoegd: "2026-10-26T06:07:16Z"
 ---
 
 ## Ingrediënten

@@ -6,6 +6,7 @@ porties: 16
 tijd: 210 min
 bord: baking-zoet
 tags: [bakken]
+toegevoegd: "2026-10-21T05:00:34Z"
 ---
 
 > Vertaald uit het Engels. Voor de vanillecake, botercrème, siroop en ganache verwijst de bron naar aparte recepten op haar site.

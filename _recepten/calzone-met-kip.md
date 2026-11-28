@@ -5,6 +5,7 @@ afbeelding: https://www.lekkerensimpel.com/wp-content/uploads/2020/01/IMG_3676.j
 tijd: 40 min
 bord: empanada
 tags: [kip]
+toegevoegd: "2026-10-23T15:31:36Z"
 ---
 
 ## Ingrediënten

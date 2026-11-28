@@ -4,6 +4,7 @@ bron: https://www.keukenliefde.nl/recepten/pasta-ovenschotel-met-champignons/
 afbeelding: https://www.keukenliefde.nl/app/uploads/2018/02/Pasta-ovenschotel-met-champignons-en-paprika-5602.jpg
 bord: pasta-ovenschotel
 tags: [vegetarisch]
+toegevoegd: "2026-10-23T15:31:36Z"
 ---
 
 ## Ingrediënten

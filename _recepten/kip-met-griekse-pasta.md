@@ -6,6 +6,7 @@ porties: 4
 tijd: 30 min
 bord: orzogriekse-pasta
 tags: [orzo, kip]
+toegevoegd: "2026-10-20T19:06:12Z"
 ---
 
 ## Ingrediënten

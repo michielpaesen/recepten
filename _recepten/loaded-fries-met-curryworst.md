@@ -4,6 +4,7 @@ bron: https://www.keukenliefde.nl/recepten/loaded-fries-met-curryworst/
 afbeelding: https://www.keukenliefde.nl/app/uploads/2022/05/Loaded-fries-met-curryworst-5429-2.jpg
 bord: frieten
 tags: [worst]
+toegevoegd: "2026-10-23T15:31:36Z"
 ---
 
 ## Ingrediënten

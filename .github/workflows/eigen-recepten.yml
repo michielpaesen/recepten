@@ -12,9 +12,14 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 50   # genoeg historiek om de toevoegdatum van nieuwe recepten te bepalen
       - name: Recepten uit het formulier
         continue-on-error: true
         run: python3 scripts/eigen_naar_repo.py
+      - name: Toevoegdatum bij nieuwe recepten (nieuwste bovenaan op de site)
+        continue-on-error: true
+        run: python3 scripts/datum_toevoegen.py
       - name: Geplakte links ophalen (Claude verwerkt ze 's avonds)
         continue-on-error: true
         run: python3 scripts/links_ophalen.py

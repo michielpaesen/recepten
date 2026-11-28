@@ -4,6 +4,7 @@ bron: https://bettyskitchen.nl/ontbijtsmoothie-met-mango-havermout/
 afbeelding: https://bettyskitchen.nl/wp-content/uploads/2015/01/ontbijtsmoothie_met_mango_en_havermout_1-001.jpg
 bord: smoothies
 tags: [smoothie]
+toegevoegd: "2026-10-23T15:31:36Z"
 ---
 
 ## Ingrediënten

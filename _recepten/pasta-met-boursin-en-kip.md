@@ -5,6 +5,7 @@ afbeelding: https://static.wixstatic.com/media/50cb4e_4ed873ba29544878b1de305e17
 porties: 4
 bord: tagliatelle
 tags: [kip]
+toegevoegd: "2026-10-23T15:31:36Z"
 ---
 
 ## Ingrediënten

@@ -6,6 +6,7 @@ porties: 1
 tijd: 2 min
 bord: smoothies
 tags: [vegetarisch]
+toegevoegd: "2026-10-26T06:07:16Z"
 ---
 
 ## Ingrediënten

@@ -6,6 +6,7 @@ porties: 4
 tijd: 35 min
 bord: tortellini
 tags: [vegan, vegetarisch, tortellini, oven]
+toegevoegd: "2026-10-26T06:07:16Z"
 ---
 
 ## Ingrediënten

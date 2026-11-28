@@ -6,6 +6,7 @@ porties: 2
 tijd: 25 min
 bord: couscous-salade
 tags: [vegetarisch, halloumi, parelcouscous, salade]
+toegevoegd: "2026-10-26T06:07:16Z"
 ---
 
 ## Ingrediënten

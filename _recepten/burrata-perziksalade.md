@@ -6,6 +6,7 @@ porties: 2
 tijd: 20 min
 bord: salade-vegetarische
 tags: [vegetarisch, burrata, salade]
+toegevoegd: "2026-10-26T06:07:16Z"
 ---
 
 ## Ingrediënten

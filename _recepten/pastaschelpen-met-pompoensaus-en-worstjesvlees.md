@@ -6,6 +6,7 @@ porties: 4-5
 tijd: 1 uur
 bord: cooking-pastaschelpen
 tags: [varken, worst, ovenschotel]
+toegevoegd: "2026-10-26T06:07:16Z"
 ---
 
 ## Ingrediënten

@@ -6,6 +6,7 @@ porties: 12
 tijd: 15 min
 bord: starters
 tags: [ham]
+toegevoegd: "2026-10-23T15:31:36Z"
 ---
 
 ## Ingrediënten

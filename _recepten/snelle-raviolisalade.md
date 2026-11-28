@@ -6,6 +6,7 @@ porties: 2
 tijd: 15 min
 bord: ravioli
 tags: [vegetarisch, salade]
+toegevoegd: "2026-10-26T06:07:16Z"
 ---
 
 ## Ingrediënten

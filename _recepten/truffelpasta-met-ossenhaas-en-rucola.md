@@ -6,6 +6,7 @@ porties: 1
 tijd: 35 min
 bord: spaghetti
 tags: [gehakt, rund]
+toegevoegd: "2026-10-23T15:31:36Z"
 ---
 
 ## Ingrediënten

@@ -6,6 +6,7 @@ porties: 6
 tijd: 35 min
 bord: farfalle
 tags: [worst]
+toegevoegd: "2026-10-23T15:31:36Z"
 ---
 
 > Vertaald uit het Engels; Amerikaanse maten omgerekend.

@@ -4,6 +4,7 @@ bron: https://www.donnahay.com.au/recipes/dinner/crispy-quinoa-chicken-wings-wit
 afbeelding: https://i.pinimg.com/564x/f0/bd/54/f0bd540cbd2d711c3c76597db578ab85.jpg
 bord: vlees
 tags: [kip]
+toegevoegd: "2026-10-23T15:31:36Z"
 ---
 
 > Vertaald uit het Engels; Amerikaanse maten omgerekend.

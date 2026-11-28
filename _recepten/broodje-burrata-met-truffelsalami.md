@@ -6,6 +6,7 @@ porties: 2
 tijd: 10 min
 bord: lunches
 tags: [worst, burrata]
+toegevoegd: "2026-10-26T06:07:16Z"
 ---
 
 ## Ingrediënten

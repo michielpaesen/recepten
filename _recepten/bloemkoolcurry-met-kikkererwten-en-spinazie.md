@@ -6,6 +6,7 @@ porties: 3
 tijd: 25 min
 bord: groenten
 tags: [vegetarisch, curry]
+toegevoegd: "2026-10-26T06:07:16Z"
 ---
 
 > In de post staan enkel de ingrediënten; de bereiding komt van [leukerecepten.nl](https://www.leukerecepten.nl/recepten/bloemkool-curry/).

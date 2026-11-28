@@ -7,6 +7,7 @@ tijd: "50 min"
 bord: soep
 tags: []
 pin: "475200198167054518"
+toegevoegd: "2026-11-06T16:43:10Z"
 ---
 
 > Vertaald uit het Engels.

@@ -6,6 +6,7 @@ porties: 4
 tijd: 30 min
 bord: orzogriekse-pasta
 tags: [vegetarisch, orzo]
+toegevoegd: "2026-10-26T06:07:16Z"
 ---
 
 > De post bevat niet de volledige bereiding; die komt van [leukerecepten.nl](https://www.leukerecepten.nl/recepten/orzo-met-champignons/).

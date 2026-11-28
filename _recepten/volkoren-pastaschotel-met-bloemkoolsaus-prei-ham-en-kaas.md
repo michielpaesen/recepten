@@ -4,6 +4,7 @@ bron: https://15gram.be/recepten/volkoren-pastaschotel-met-bloemkoolsaus-prei-ha
 afbeelding: https://image.15gram.be/uploads/recipes/8977_volkoren-pastaschotel-met-bloemkoolsaus-prei-ham-en-kaas_1562151070-1920x1280.jpg
 bord: penne
 tags: [ham]
+toegevoegd: "2026-10-23T15:31:36Z"
 ---
 
 ## Ingrediënten

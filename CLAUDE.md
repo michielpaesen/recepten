@@ -24,7 +24,7 @@ Je neemt het werk aan mijn receptensite over. Communiceer altijd in het Nederlan
 - Op het einde van een werksessie: open punten in dit bestand bijwerken.
 
 ## Structuur
-- Eén recept = _recepten/<slug>.md met front matter: title, bron, afbeelding, porties, tijd, tags, bord (+ optioneel pin, eigen_id, link_id), daarna "## Ingrediënten" (lijst) en "## Bereiding" (genummerd).
+- Eén recept = _recepten/<slug>.md met front matter: title, bron, afbeelding, porties, tijd, tags, bord, toegevoegd (+ optioneel pin, eigen_id, link_id), daarna "## Ingrediënten" (lijst) en "## Bereiding" (genummerd).
 - _config.yml: borden: (slug + naam), groepen: (8 groepen met hun borden), filters: (enkel nog voor het weekmenu). Nieuw bord = toevoegen aan borden: EN aan een groep. Nu 75 borden.
 - Bestandsnamen/URL's van bestaande recepten niet wijzigen (weekmenu en favorieten verwijzen ernaar).
 - Firestore: favorieten/gedeeld, verborgen/gedeeld, weekmenu/<maandag> (dagen + optioneel middag), lijstje/gedeeld, eigen/<id> (formulier), links/<id> (geplakte links), pdfs/<id> + pdfdelen/<id>-<nr> (geüploade pdf's, base64 in stukjes van max 750 000 tekens, max 10 MB). Aanpassen/wissen van eigen, links, pdfs en pdfdelen mag niet volgens de regels. Gewijzigde firestore.rules publiceert Claude zelf, mee met de push: in de ingebouwde browser naar de console → Firestore → tabblad Rules (rechtstreekse URL's verwijzen door naar het overzicht, dus via Data → Rules klikken), alles selecteren, nieuwe regels plakken als paste-event (niet typen: de editor zet anders extra inspringingen), controleren dat de tekst gelijk is aan het bestand, Publish. Daarna nakijken met de REST-API (nieuwe verzameling leesbaar = 200).
@@ -32,6 +32,7 @@ Je neemt het werk aan mijn receptensite over. Communiceer altijd in het Nederlan
 - Dit bestand (CLAUDE.md) staat in exclude: van _config.yml en komt dus niet op de site.
 
 ## Wat er op de site staat
+- Recepten staan overal met de nieuwste bovenaan (veld `toegevoegd: "JJJJ-MM-DDTUU:MM:SSZ"`, UTC; zelfde datum = alfabetisch; zonder veld = helemaal bovenaan). scripts/datum_toevoegen.py vult het veld in (datum van de commit die het recept toevoegde, anders nu) en draait mee in de GitHub Action, dus nieuwe recepten hoeven het niet zelf te krijgen.
 - Startpagina: zoekbalk + per groep fototegels per bord met aantal (bordfoto wordt in de browser gekozen: topper eerst). Tik op tegel → #<bord>. Ook #groep-<slug>, #favorieten, #verwijderd.
 - Menu (☰ Menu, tegels MET symbolen): In huis, Weekmenu, Boodschappenlijstje, Klantenkaarten, Favorieten, Verwijderde recepten, Recept toevoegen.
 - Weekmenu: standaard enkel avond, "+ Middag" optioneel, 🎲, zelf ingetypte gerechten (tellen niet mee in top 20/historiek). De knop naar het boodschappenlijstje neemt enkel recepten MET ingrediënten mee.

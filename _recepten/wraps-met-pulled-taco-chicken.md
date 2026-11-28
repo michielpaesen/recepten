@@ -6,6 +6,7 @@ porties: 2-3
 tijd: 25 min
 bord: wraps
 tags: [kip, mexicaans]
+toegevoegd: "2026-10-26T06:07:16Z"
 ---
 
 ## Ingrediënten

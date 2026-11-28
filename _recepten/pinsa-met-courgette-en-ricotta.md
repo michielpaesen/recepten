@@ -6,6 +6,7 @@ porties: 1-2
 tijd: 20 min
 bord: pizza
 tags: [vegetarisch]
+toegevoegd: "2026-10-26T06:07:16Z"
 ---
 
 > De post bevat enkel de ingrediënten; de bereiding staat op leukerecepten.nl, maar die pagina is niet meer te vinden.

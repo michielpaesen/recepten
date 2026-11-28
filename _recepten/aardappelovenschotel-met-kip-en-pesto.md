@@ -6,6 +6,7 @@ porties: 3-4
 tijd: 45 min
 bord: ovenschotels
 tags: [ovenschotel, kip]
+toegevoegd: "2026-10-21T05:00:34Z"
 ---
 
 > Tip van de bron: vervang de sperziebonen eens door courgette of voeg zongedroogde tomaatjes toe.

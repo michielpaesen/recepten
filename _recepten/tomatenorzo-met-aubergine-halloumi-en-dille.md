@@ -6,6 +6,7 @@ porties: 3-4
 tijd: 35 min
 bord: orzogriekse-pasta
 tags: [vegetarisch, orzo, halloumi]
+toegevoegd: "2026-10-26T06:07:16Z"
 ---
 
 ## Ingrediënten

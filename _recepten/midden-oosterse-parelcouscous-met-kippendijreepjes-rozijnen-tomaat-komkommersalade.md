@@ -6,6 +6,7 @@ porties: 2
 tijd: 40 min
 bord: parelcouscous
 tags: [parelcouscous, kip]
+toegevoegd: "2026-10-21T05:00:34Z"
 ---
 
 > De bereiding op de bronsite stond in het Frans; hier vertaald.

@@ -4,6 +4,7 @@ bron: https://shana030195.wixsite.com/shanasfoodblog/post/pasta-ovenschotel-met-
 afbeelding: https://static.wixstatic.com/media/810d2a_7d43e8995a5d4a2abbed9c6ab0bf59b1~mv2.jpg/v1/fill/w_666,h_1000,al_c,q_85,usm_0.66_1.00_0.01/810d2a_7d43e8995a5d4a2abbed9c6ab0bf59b1~mv2.jpg
 bord: pasta-ovenschotel
 tags: [gehakt]
+toegevoegd: "2026-10-23T15:31:36Z"
 ---
 
 ## Ingrediënten

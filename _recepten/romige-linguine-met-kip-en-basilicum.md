@@ -4,6 +4,7 @@ bron: https://15gram.be/recepten/romige-linguine-met-kip-en-basilicum
 afbeelding: https://image.15gram.be/uploads/recipes/8348_romige-linguine-met-kip-en-basilicum_1536141613-1920x1280.jpg
 bord: linguine
 tags: [kip]
+toegevoegd: "2026-10-23T15:31:36Z"
 ---
 
 ## Ingrediënten

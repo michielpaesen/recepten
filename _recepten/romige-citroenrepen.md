@@ -5,6 +5,7 @@ afbeelding: https://100krecipes.com/wp-content/uploads/2019/12/Creamy-Lemon-Squa
 tijd: 45 min
 bord: baking-zoet
 tags: [bakken]
+toegevoegd: "2026-10-21T05:00:34Z"
 ---
 
 > Vertaald uit het Engels; Amerikaanse maten omgerekend.

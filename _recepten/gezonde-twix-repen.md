@@ -6,6 +6,7 @@ porties: ca. 8
 tijd: 45 min + 1 uur vriezer
 bord: desserts
 tags: [dessert]
+toegevoegd: "2026-10-21T05:00:34Z"
 ---
 
 ## Ingrediënten

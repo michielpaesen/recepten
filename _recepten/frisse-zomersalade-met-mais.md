@@ -5,6 +5,7 @@ afbeelding: https://hip2save.com/wp-content/uploads/2022/05/Summer-Corn-Salad-1.
 tijd: 15 min
 bord: salade
 tags: [gehakt]
+toegevoegd: "2026-10-23T15:31:36Z"
 ---
 
 > Vertaald uit het Engels; Amerikaanse maten omgerekend.

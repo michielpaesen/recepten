@@ -4,6 +4,7 @@ bron: https://www.oliveandmango.com/garlic-roasted-vegetable-pesto-pasta/
 afbeelding: https://i.pinimg.com/564x/09/7f/c5/097fc5f7914e0534e652ae9d5f33de58.jpg
 bord: rigatoni
 tags: [gehakt]
+toegevoegd: "2026-10-23T15:31:36Z"
 ---
 
 > Vertaald uit het Engels; Amerikaanse maten omgerekend.

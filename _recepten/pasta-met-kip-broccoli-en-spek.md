@@ -6,6 +6,7 @@ porties: 4
 tijd: 50 min
 bord: pasta
 tags: [kip, spek]
+toegevoegd: "2026-10-23T15:31:36Z"
 ---
 
 > Vertaald uit het Engels; Amerikaanse maten omgerekend.

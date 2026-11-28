@@ -6,6 +6,7 @@ porties: 2
 tijd: 50 min
 bord: pasta
 tags: [vegetarisch, burrata, oven]
+toegevoegd: "2026-10-26T06:07:16Z"
 ---
 
 > Vertaald uit het Frans.

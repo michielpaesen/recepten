@@ -6,6 +6,7 @@ porties: 2
 tijd: 30 min
 bord: spaghetti
 tags: [vegetarisch]
+toegevoegd: "2026-10-23T15:31:36Z"
 ---
 
 ## Ingrediënten

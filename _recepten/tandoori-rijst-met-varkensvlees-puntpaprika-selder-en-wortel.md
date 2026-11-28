@@ -6,6 +6,7 @@ porties: 2
 tijd: 35 min
 bord: rijst
 tags: [rijst, varken]
+toegevoegd: "2026-10-21T05:00:34Z"
 ---
 
 ## Ingrediënten

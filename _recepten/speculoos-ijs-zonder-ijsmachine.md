@@ -6,6 +6,7 @@ porties: 8
 tijd: 15 min + 6 uur vriezen
 bord: desserts
 tags: [vegetarisch, dessert]
+toegevoegd: "2026-10-26T06:07:16Z"
 ---
 
 > De post bevat niet de volledige bereiding; die komt van [leukerecepten.nl](https://www.leukerecepten.nl/recepten/speculoos-ijs-maken-zonder-ijsmachine/).

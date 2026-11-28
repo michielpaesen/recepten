@@ -7,6 +7,7 @@ tijd: 15 min
 bord: desserts
 tags: [vegetarisch, dessert]
 link_id: CNcsEDK6R0YvczrFERZa
+toegevoegd: "2026-11-23T08:37:35Z"
 ---
 
 ## Ingrediënten

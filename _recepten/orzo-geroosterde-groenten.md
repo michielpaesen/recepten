@@ -6,6 +6,7 @@ porties: 4-6
 tijd: 35 min
 bord: orzogriekse-pasta
 tags: [orzo, vegetarisch, oven]
+toegevoegd: "2026-10-20T19:06:12Z"
 ---
 
 > Vertaald uit het Engels.

@@ -6,6 +6,7 @@ porties: 6-8 stuks
 tijd: 30 min
 bord: brood
 tags: [kip]
+toegevoegd: "2026-10-26T06:07:16Z"
 ---
 
 ## Ingrediënten

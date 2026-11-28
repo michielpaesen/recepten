@@ -4,6 +4,7 @@ bron: https://easypeasypleasy.com/2017/01/31/buffalo-chicken-taquitos/
 afbeelding: https://easypeasypleasy.com/wp-content/uploads/2017/01/Buffalo-Chicken-Taquitos-for-the-win-The-perfect-handheld-appetizer-for-any-party.-Transform-the-classic-Buffalo-Chicken-Dip-with-this-recipe..jpg
 bord: wraps
 tags: [kip]
+toegevoegd: "2026-10-23T15:31:36Z"
 ---
 
 > Vertaald uit het Engels; Amerikaanse maten omgerekend.

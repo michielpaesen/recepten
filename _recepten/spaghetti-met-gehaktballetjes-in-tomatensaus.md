@@ -4,6 +4,7 @@ bron: https://15gram.be/recepten/spaghetti-met-gehaktballetjes-in-tomatensaus
 afbeelding: https://image.15gram.be/uploads/recipes/8210_spaghetti-met-gehaktballetjes-in-tomatensaus_1518098584-1920x1280.jpg
 bord: spaghetti
 tags: [gehakt]
+toegevoegd: "2026-10-23T15:31:36Z"
 ---
 
 ## Ingrediënten

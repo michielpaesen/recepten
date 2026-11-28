@@ -4,6 +4,7 @@ bron: https://www.keukenliefde.nl/recepten/wokschotel-met-kip/
 afbeelding: https://www.keukenliefde.nl/app/uploads/2024/09/Wokschotel-met-kip-9.jpg
 bord: one-pan
 tags: [kip]
+toegevoegd: "2026-10-23T15:31:36Z"
 ---
 
 ## Ingrediënten

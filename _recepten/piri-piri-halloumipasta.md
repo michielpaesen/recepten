@@ -6,6 +6,7 @@ porties: 4
 tijd: 25 min
 bord: rigatoni
 tags: [vegetarisch, halloumi]
+toegevoegd: "2026-10-26T06:07:16Z"
 ---
 
 > Vertaald uit het Engels.

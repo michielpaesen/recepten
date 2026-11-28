@@ -6,6 +6,7 @@ porties: 2
 tijd: 20 min
 bord: brood
 tags: [vegetarisch]
+toegevoegd: "2026-10-23T15:31:36Z"
 ---
 
 ## Ingrediënten

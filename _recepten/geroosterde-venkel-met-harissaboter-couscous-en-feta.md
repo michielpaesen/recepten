@@ -6,6 +6,7 @@ porties: 2
 tijd: 45 min
 bord: couscous
 tags: [vegetarisch, couscous, feta, oven]
+toegevoegd: "2026-10-26T06:07:16Z"
 ---
 
 ## Ingrediënten

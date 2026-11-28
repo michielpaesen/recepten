@@ -6,6 +6,7 @@ porties: 4
 tijd: 25 min
 bord: orzogriekse-pasta
 tags: [orzo, vegetarisch, salade]
+toegevoegd: "2026-10-20T19:06:12Z"
 ---
 
 ## Ingrediënten

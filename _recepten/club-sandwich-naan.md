@@ -4,6 +4,7 @@ bron: https://food-places.nl/club-sandwich-naan/
 afbeelding: https://food-places.nl/wp-content/uploads/2023/11/img_4842-scaled.jpg
 bord: naan
 tags: [kip]
+toegevoegd: "2026-10-23T15:31:36Z"
 ---
 
 ## Ingrediënten

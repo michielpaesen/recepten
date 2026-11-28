@@ -6,6 +6,7 @@ porties: 1
 tijd: 15 min
 bord: spaghetti
 tags: [vegetarisch, feta, eenpansgerecht]
+toegevoegd: "2026-10-26T06:07:16Z"
 ---
 
 > Vertaald uit het Duits.

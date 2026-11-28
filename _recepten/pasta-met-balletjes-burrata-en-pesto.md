@@ -4,6 +4,7 @@ bron: https://metvijfaantafel.be/recept/pasta-met-balletjes-burrata-en-pesto/
 afbeelding: https://metvijfaantafel.be/wp-content/uploads/2020/12/Pasta-met-balletjes-burrata-en-pesto.jpg
 bord: rigatoni
 tags: [gehakt]
+toegevoegd: "2026-10-23T15:31:36Z"
 ---
 
 ## Ingrediënten

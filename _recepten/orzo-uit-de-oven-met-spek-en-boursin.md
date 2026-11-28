@@ -6,6 +6,7 @@ porties: 2-3
 tijd: 40 min
 bord: orzogriekse-pasta
 tags: [spek, orzo, oven, topper]
+toegevoegd: "2026-10-26T06:07:16Z"
 ---
 
 > Vertaald uit het Engels.

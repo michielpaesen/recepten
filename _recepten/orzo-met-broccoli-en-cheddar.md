@@ -6,6 +6,7 @@ porties: 2-3
 tijd: 30 min
 bord: orzogriekse-pasta
 tags: [vegetarisch, orzo, topper]
+toegevoegd: "2026-10-26T06:07:16Z"
 ---
 
 > Vertaald uit het Engels; Amerikaanse maten omgerekend. De post bevat enkel de ingrediënten; de bereiding staat alleen in de video (bronlink).

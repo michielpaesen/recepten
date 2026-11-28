@@ -6,6 +6,7 @@ porties: 2
 tijd: 30 min
 bord: orzogriekse-pasta
 tags: [orzo, vegetarisch, oven, hellofresh]
+toegevoegd: "2026-10-20T19:06:12Z"
 ---
 
 ## Ingrediënten

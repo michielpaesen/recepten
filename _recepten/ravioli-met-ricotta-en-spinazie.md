@@ -4,6 +4,7 @@ bron: https://15gram.be/recepten/ravioli-met-ricotta-en-spinazie
 afbeelding: https://image.15gram.be/uploads/recipes/4059_1445039466-1920x1280.jpg
 bord: ravioli
 tags: [vegetarisch]
+toegevoegd: "2026-10-23T15:31:36Z"
 ---
 
 ## Ingrediënten

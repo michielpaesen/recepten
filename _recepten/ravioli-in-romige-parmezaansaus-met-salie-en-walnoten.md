@@ -6,6 +6,7 @@ porties: 2-3
 tijd: 15 min
 bord: ravioli
 tags: [vegetarisch, topper]
+toegevoegd: "2026-10-26T06:07:16Z"
 ---
 
 > Vertaald uit het Engels. De post bevat niet de volledige bereiding; die komt van [servingdumplings.com](https://www.servingdumplings.com/recipe/ravioli-in-creamy-parmesan-sauce/).

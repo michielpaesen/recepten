@@ -4,6 +4,7 @@ bron: https://www.keukenliefde.nl/recepten/platbrood-met-pesto-ham-en-burrata/
 afbeelding: https://www.keukenliefde.nl/app/uploads/2023/03/Platbrood-met-pesto-ham-en-burrata-9392.jpg
 bord: flammkuchen
 tags: [ham]
+toegevoegd: "2026-10-23T15:31:36Z"
 ---
 
 ## Ingrediënten

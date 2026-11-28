@@ -6,6 +6,7 @@ porties: 2
 tijd: 5 min
 bord: ontbijt
 tags: [vegetarisch, ontbijt]
+toegevoegd: "2026-10-26T06:07:16Z"
 ---
 
 ## Ingrediënten

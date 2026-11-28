@@ -6,6 +6,7 @@ porties: 6
 tijd: 45 min
 bord: ovenschotels
 tags: [ovenschotel, kip]
+toegevoegd: "2026-10-21T05:00:34Z"
 ---
 
 > Vertaald uit het Engels; Amerikaanse maten omgerekend. Vegetarisch: laat de kip weg en voeg extra groenten toe.

@@ -4,6 +4,7 @@ bron: https://15gram.be/recepten/salade-met-burrata-en-salsa-verde
 afbeelding: https://image.15gram.be/uploads/recipes/7846_salade-met-burrata-en-salsa-verde_1499088325-1920x1280.jpg
 bord: salade-vegetarische
 tags: [vis]
+toegevoegd: "2026-10-23T15:31:36Z"
 ---
 
 ## Ingrediënten

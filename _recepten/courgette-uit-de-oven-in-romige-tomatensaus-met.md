@@ -6,6 +6,7 @@ porties: 2
 tijd: 40 min
 bord: conchiglie
 tags: [vegetarisch]
+toegevoegd: "2026-10-23T15:31:36Z"
 ---
 
 > Vertaald uit het Frans.

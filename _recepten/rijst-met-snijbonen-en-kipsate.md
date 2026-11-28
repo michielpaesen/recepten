@@ -6,6 +6,7 @@ porties: 1
 tijd: 20 min
 bord: rijst
 tags: [kip, rijst, pinda]
+toegevoegd: "2026-10-26T06:07:16Z"
 ---
 
 ## Ingrediënten

@@ -4,6 +4,7 @@ bron: https://www.instagram.com/p/C2NXd3lRkLl/
 afbeelding: /recepten/assets/ig/C2NXd3lRkLl.webp
 bord: brood
 tags: [rund]
+toegevoegd: "2026-10-26T06:07:16Z"
 ---
 
 > Vertaald uit het Engels. In de post staan enkel de ingrediënten.

@@ -4,6 +4,7 @@ bron: https://www.foodiecrush.com/bacon-wrapped-grilled-peaches-with-balsamic-gl
 afbeelding: https://www.foodiecrush.com/wp-content/uploads/2014/09/Grilled-Peaches-with-Bacon-foodiecrush.com-23-1-480x270.jpg
 bord: baking-hartig
 tags: [spek]
+toegevoegd: "2026-10-23T15:31:36Z"
 ---
 
 > Vertaald uit het Engels; Amerikaanse maten omgerekend.

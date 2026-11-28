@@ -5,6 +5,7 @@ afbeelding: https://jamiecooksitup.net/wp-content/uploads/2014/09/The-one.jpg
 porties: 6
 bord: farfalle
 tags: [kip]
+toegevoegd: "2026-10-23T15:31:36Z"
 ---
 
 > Vertaald uit het Engels; Amerikaanse maten omgerekend.

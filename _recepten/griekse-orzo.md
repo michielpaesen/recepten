@@ -6,6 +6,7 @@ porties: 4
 tijd: 35 min
 bord: orzogriekse-pasta
 tags: [orzo, vegan, eenpansgerecht]
+toegevoegd: "2026-10-20T19:06:12Z"
 ---
 
 ## Ingrediënten

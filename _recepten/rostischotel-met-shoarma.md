@@ -6,6 +6,7 @@ porties: 2
 tijd: 25 min
 bord: one-pan
 tags: [kip, vlees]
+toegevoegd: "2026-10-23T15:31:36Z"
 ---
 
 ## Ingrediënten

@@ -6,6 +6,7 @@ porties: 3-4
 tijd: 20 min
 bord: tortellini
 tags: [tortellini, vegetarisch]
+toegevoegd: "2026-10-21T05:00:34Z"
 ---
 
 ## Ingrediënten

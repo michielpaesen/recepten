@@ -4,6 +4,7 @@ bron: https://15gram.be/recepten/parelcouscous-met-falafel-geroosterde-paprika-e
 afbeelding: https://image.15gram.be/uploads/recipes/4861_1680118585-1920x1280.jpg
 bord: falafel
 tags: [vegetarisch]
+toegevoegd: "2026-10-23T15:31:36Z"
 ---
 
 ## Ingrediënten

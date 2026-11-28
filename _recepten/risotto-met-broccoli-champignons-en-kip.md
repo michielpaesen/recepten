@@ -4,6 +4,7 @@ bron: https://etenvanlientje.com/2016/02/26/risotto-met-broccoli-champignons-en-
 afbeelding: https://etenvanlientje.com/wp-content/uploads/2016/02/abf7e436-4fc9-4395-996c-8c280af3c55d.jpeg
 bord: risotto
 tags: [kip]
+toegevoegd: "2026-10-23T15:31:36Z"
 ---
 
 ## Ingrediënten

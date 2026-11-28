@@ -5,6 +5,7 @@ afbeelding: https://chickslovefood.com/app/uploads/2015/11/SPELT-YOGHURTCAKE-MET
 tijd: 75 min
 bord: baking-zoet
 tags: [bakken]
+toegevoegd: "2026-10-21T05:00:34Z"
 ---
 
 ## Ingrediënten

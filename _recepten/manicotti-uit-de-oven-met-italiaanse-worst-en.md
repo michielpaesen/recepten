@@ -6,6 +6,7 @@ porties: 6
 tijd: 70 min
 bord: lasagne
 tags: [gehakt, worst]
+toegevoegd: "2026-10-23T15:31:36Z"
 ---
 
 > Vertaald uit het Engels; Amerikaanse maten omgerekend.

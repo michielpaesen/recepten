@@ -6,6 +6,7 @@ porties: 4
 tijd: 50 min
 bord: tacos
 tags: [kip, glutenvrij]
+toegevoegd: "2026-10-26T06:07:16Z"
 ---
 
 > Vertaald uit het Engels; Amerikaanse maten omgerekend.

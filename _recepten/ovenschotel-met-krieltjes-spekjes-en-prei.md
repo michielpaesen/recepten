@@ -6,6 +6,7 @@ porties: 3
 tijd: 45 min
 bord: ovenschotels
 tags: [ovenschotel, spek]
+toegevoegd: "2026-10-21T05:00:34Z"
 ---
 
 ## Ingrediënten

@@ -6,6 +6,7 @@ porties: 2
 tijd: 50 min
 bord: empanada
 tags: [kip]
+toegevoegd: "2026-10-23T15:31:36Z"
 ---
 
 ## Ingrediënten

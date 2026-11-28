@@ -6,6 +6,7 @@ porties: 3
 tijd: 25 min
 bord: orzogriekse-pasta
 tags: [vegetarisch, orzo, eenpansgerecht]
+toegevoegd: "2026-10-26T06:07:16Z"
 ---
 
 > Vertaald uit het Engels; Amerikaanse maten omgerekend.

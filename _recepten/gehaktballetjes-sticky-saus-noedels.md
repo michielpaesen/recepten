@@ -6,6 +6,7 @@ porties: 2
 tijd: 25 min
 bord: noodles
 tags: [noedels, gehakt, hellofresh]
+toegevoegd: "2026-10-20T18:54:10Z"
 ---
 
 ## Ingrediënten

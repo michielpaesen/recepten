@@ -6,6 +6,7 @@ porties: 4
 tijd: 25 min
 bord: couscous-salade
 tags: [worst, parelcouscous, feta, salade]
+toegevoegd: "2026-10-26T06:07:16Z"
 ---
 
 ## Ingrediënten

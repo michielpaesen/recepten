@@ -4,6 +4,7 @@ bron: https://15gram.be/recepten/burger-met-hot-honey-berloumi-en-tomaat-komkomm
 afbeelding: https://image.15gram.be/uploads/recipes/5267_1712230329-1920x1280.jpg
 bord: burgers
 tags: [ham]
+toegevoegd: "2026-10-23T15:31:36Z"
 ---
 
 ## Ingrediënten

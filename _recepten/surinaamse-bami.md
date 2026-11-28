@@ -6,6 +6,7 @@ porties: 4
 tijd: 30 min
 bord: pasta
 tags: [kip]
+toegevoegd: "2026-10-23T15:31:36Z"
 ---
 
 ## Ingrediënten

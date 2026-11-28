@@ -5,6 +5,7 @@ afbeelding: https://images.foodboom.de/cdn-cgi/image/f=auto,g=auto,fit=cover,w=1
 porties: 2
 bord: gnocchi
 tags: [vegetarisch]
+toegevoegd: "2026-10-23T15:31:36Z"
 ---
 
 > Vertaald uit het Duits.

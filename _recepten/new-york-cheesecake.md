@@ -5,6 +5,7 @@ afbeelding: https://i.pinimg.com/474x/d3/bd/6e/d3bd6e4df58f2f10e2dafce606445137.
 tijd: 150 min
 bord: baking-zoet
 tags: [bakken]
+toegevoegd: "2026-10-21T05:00:34Z"
 ---
 
 > Vertaald uit het Engels; Amerikaanse maten omgerekend.

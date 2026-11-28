@@ -4,6 +4,7 @@ bron: https://15gram.be/recepten/stoofschotel-met-kip-en-chorizo
 afbeelding: https://image.15gram.be/uploads/recipes/850_stoofschotel-met-kip-en-chorizo_1478617212-1920x1280.jpg
 bord: one-pan
 tags: [kip, spek, worst]
+toegevoegd: "2026-10-23T15:31:36Z"
 ---
 
 ## Ingrediënten

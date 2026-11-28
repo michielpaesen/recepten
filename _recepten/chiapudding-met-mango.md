@@ -6,6 +6,7 @@ porties: 2
 tijd: 250 min
 bord: ontbijt
 tags: [ontbijt]
+toegevoegd: "2026-10-23T15:31:36Z"
 ---
 
 ## Ingrediënten

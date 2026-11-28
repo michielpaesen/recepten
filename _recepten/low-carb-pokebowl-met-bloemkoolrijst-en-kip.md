@@ -6,6 +6,7 @@ porties: 2
 tijd: 20 min
 bord: poke-bowl
 tags: [poke bowl, kip]
+toegevoegd: "2026-10-21T05:00:34Z"
 ---
 
 > Variaties van de bron: dressing van mayonaise, wasabi en citroensap; sushirijst in plaats van bloemkoolrijst; blokjes mango erbij.

@@ -6,6 +6,7 @@ porties: 4
 tijd: 90 min
 bord: lasagne
 tags: [kip, spek]
+toegevoegd: "2026-10-23T15:31:36Z"
 ---
 
 ## Ingrediënten

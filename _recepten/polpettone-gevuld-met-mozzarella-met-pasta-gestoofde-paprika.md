@@ -6,6 +6,7 @@ porties: 2
 tijd: 55 min
 bord: vlees
 tags: [gehakt]
+toegevoegd: "2026-10-23T15:31:36Z"
 ---
 
 ## Ingrediënten

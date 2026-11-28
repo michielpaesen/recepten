@@ -6,6 +6,7 @@ porties: 2
 tijd: 15 min
 bord: couscous
 tags: [couscous, vegetarisch]
+toegevoegd: "2026-10-21T05:00:34Z"
 ---
 
 ## Ingrediënten

@@ -6,6 +6,7 @@ tijd: 25-30 min in de oven
 bord: gnocchi
 tags: [burrata, eenpansgerecht, oven]
 link_id: wEE3yvG4cZkGM6MLWghr
+toegevoegd: "2026-11-07T07:54:09Z"
 ---
 
 > Vertaald uit het Engels. De post geeft geen hoeveelheden voor gnocchi, tomaten, chorizo en burrata.

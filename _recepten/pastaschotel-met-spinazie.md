@@ -4,6 +4,7 @@ bron: https://www.libelle-lekker.be/bekijk-recept/80523/pastaschotel-met-spinazi
 afbeelding: https://i.pinimg.com/564x/1f/3c/51/1f3c51699dea4a2ef56ffc11d316a22e.jpg
 bord: fusilli
 tags: [vegetarisch]
+toegevoegd: "2026-10-23T15:31:36Z"
 ---
 
 > Dit recept staat achter een login op de bronsite. Klik op de bronlink hieronder voor het volledige recept.

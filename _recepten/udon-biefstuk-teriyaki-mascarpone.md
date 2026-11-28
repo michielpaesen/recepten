@@ -6,6 +6,7 @@ porties: 2
 tijd: 15 min
 bord: noodles
 tags: [noedels, rund, udon, hellofresh]
+toegevoegd: "2026-10-20T18:54:10Z"
 ---
 
 ## Ingrediënten

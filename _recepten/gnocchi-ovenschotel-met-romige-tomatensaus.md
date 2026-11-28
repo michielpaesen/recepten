@@ -4,6 +4,7 @@ bron: https://leuklekkerenliefdevolkoken.nl/2016/08/17/gnocchi-ovenschotel-met-r
 afbeelding: https://leuklekkerenliefdevolkoken.nl/wp-content/uploads/2016/07/psa1691-1.jpg
 bord: gnocchi
 tags: [kip]
+toegevoegd: "2026-10-23T15:31:36Z"
 ---
 
 ## Ingrediënten

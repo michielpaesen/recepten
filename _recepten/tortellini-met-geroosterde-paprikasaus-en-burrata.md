@@ -5,6 +5,7 @@ afbeelding: https://dashofmandi.com/wp-content/uploads/2023/01/tortellini3-1-sca
 porties: 3
 bord: tortellini
 tags: [tortellini, vegetarisch]
+toegevoegd: "2026-10-21T05:00:34Z"
 ---
 
 > Vertaald uit het Engels; Amerikaanse maten omgerekend.

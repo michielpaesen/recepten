@@ -4,6 +4,7 @@ bron: https://15gram.be/recepten/romige-fettuccine-met-kip-en-basilicum
 afbeelding: https://image.15gram.be/uploads/recipes/6816_romige-fettuccine-met-kip-en-basilicum_1486396144-1920x1280.jpg
 bord: pasta
 tags: [kip]
+toegevoegd: "2026-10-23T15:31:36Z"
 ---
 
 ## Ingrediënten

@@ -4,6 +4,7 @@ bron: https://www.papillesetpupilles.fr/2009/08/salade-debly-facon-taboule-le-ta
 afbeelding: https://i.pinimg.com/564x/aa/9d/43/aa9d43415ab80f1a03f00f5ff588ce07.jpg
 bord: ebly
 tags: [vegetarisch]
+toegevoegd: "2026-10-23T15:31:36Z"
 ---
 
 > De site liet het automatisch ophalen niet toe. Klik op de bronlink hieronder voor het volledige recept.

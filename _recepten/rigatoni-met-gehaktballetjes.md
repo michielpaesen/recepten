@@ -6,6 +6,7 @@ porties: 4
 tijd: 75 min
 bord: rigatoni
 tags: [gehakt]
+toegevoegd: "2026-10-23T15:31:36Z"
 ---
 
 ## Ingrediënten

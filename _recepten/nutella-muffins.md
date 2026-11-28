@@ -6,6 +6,7 @@ porties: 8
 tijd: 44 min
 bord: baking-zoet
 tags: [bakken]
+toegevoegd: "2026-10-21T05:00:34Z"
 ---
 
 > Vertaald uit het Engels. Goed voor 8 grote of ongeveer 12 gewone muffins.

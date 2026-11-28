@@ -6,6 +6,7 @@ porties: 4
 tijd: 65 min
 bord: rijst
 tags: [rijst, vegetarisch]
+toegevoegd: "2026-10-21T05:00:34Z"
 ---
 
 > Vertaald uit het Engels.

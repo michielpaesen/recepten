@@ -6,6 +6,7 @@ porties: 4
 tijd: 40 min
 bord: ovenschotels
 tags: [kip, ovenschotel, aardappelen, topper]
+toegevoegd: "2026-10-26T06:07:16Z"
 ---
 
 > Vertaald uit het Engels.

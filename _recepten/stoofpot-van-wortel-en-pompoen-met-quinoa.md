@@ -4,6 +4,7 @@ bron: https://15gram.be/recepten/stoofpot-van-wortel-en-pompoen-met-quinoa-1
 afbeelding: https://image.15gram.be/uploads/recipes/7942_stoofpot-van-wortel-en-pompoen-met-quinoa_1536141623-1920x1280.jpg
 bord: quinoa
 tags: [vegetarisch]
+toegevoegd: "2026-10-23T15:31:36Z"
 ---
 
 ## Ingrediënten

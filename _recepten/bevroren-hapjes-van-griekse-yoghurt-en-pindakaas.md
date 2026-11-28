@@ -6,6 +6,7 @@ porties: 4
 tijd: 195 min
 bord: desserts
 tags: [dessert]
+toegevoegd: "2026-10-21T05:00:34Z"
 ---
 
 > Vertaald uit het Engels; Amerikaanse maten omgerekend.

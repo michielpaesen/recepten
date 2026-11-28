@@ -5,6 +5,7 @@ afbeelding: https://ohmyfoodness.nl/wp-content/uploads/2018/09/chili_cheese_frie
 porties: 2
 bord: frieten
 tags: [rund]
+toegevoegd: "2026-10-23T15:31:36Z"
 ---
 
 ## Ingrediënten

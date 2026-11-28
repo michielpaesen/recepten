@@ -6,6 +6,7 @@ porties: 3
 tijd: 35 min
 bord: gnocchi
 tags: [vegetarisch, ovenschotel]
+toegevoegd: "2026-10-26T06:07:16Z"
 ---
 
 ## Ingrediënten

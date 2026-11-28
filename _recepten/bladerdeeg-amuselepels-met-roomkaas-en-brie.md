@@ -6,6 +6,7 @@ porties: 21 stuks
 tijd: 40 min
 bord: starters
 tags: [vegetarisch]
+toegevoegd: "2026-10-26T06:07:16Z"
 ---
 
 > In de post staan enkel de ingrediënten; de bereiding komt van [leukerecepten.nl](https://www.leukerecepten.nl/recepten/bladerdeeg-amuse-lepels/).

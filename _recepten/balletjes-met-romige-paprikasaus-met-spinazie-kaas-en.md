@@ -4,6 +4,7 @@ bron: https://15gram.be/recepten/balletjes-met-romige-paprikasaus-met-spinazie-k
 afbeelding: https://image.15gram.be/uploads/recipes/4894_1683209295-1920x1280.jpg
 bord: ebly
 tags: [gehakt]
+toegevoegd: "2026-10-23T15:31:36Z"
 ---
 
 ## Ingrediënten

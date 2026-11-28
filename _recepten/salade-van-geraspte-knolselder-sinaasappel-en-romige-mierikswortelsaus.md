@@ -4,6 +4,7 @@ bron: https://www.libelle-lekker.be/bekijk-recept/89995/salade-van-geraspte-knol
 afbeelding: https://i.pinimg.com/564x/73/8e/0f/738e0fa5b4a21ac4366db34b44e1cfe4.jpg
 bord: salade
 tags: [vegetarisch]
+toegevoegd: "2026-10-23T15:31:36Z"
 ---
 
 > Dit recept staat achter een login op de bronsite. Klik op de bronlink hieronder voor het volledige recept.

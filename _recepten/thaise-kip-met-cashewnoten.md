@@ -6,6 +6,7 @@ porties: 4
 tijd: 30 min
 bord: rijst
 tags: [kip, rijst, topper]
+toegevoegd: "2026-10-26T06:07:16Z"
 ---
 
 > Vertaald uit het Engels.

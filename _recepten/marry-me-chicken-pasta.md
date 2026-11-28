@@ -7,6 +7,7 @@ tijd: 45 min
 bord: penne
 tags: [kip]
 link_id: XEojP3cGpdWRjRLS9k0L
+toegevoegd: "2026-11-07T07:54:09Z"
 ---
 
 > Vertaald uit het Engels; Amerikaanse maten omgerekend.

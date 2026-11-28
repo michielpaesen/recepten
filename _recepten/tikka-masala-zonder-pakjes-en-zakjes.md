@@ -7,6 +7,7 @@ tijd: "1 u 30 min"
 bord: rijst
 tags: [rijst, kip]
 link_id: Dpv5IBUAOfeZpJ6iDtKp
+toegevoegd: "2026-10-21T05:00:34Z"
 ---
 
 > Uit de pdf "Tikka Masala - Familie over de Kook.pdf".

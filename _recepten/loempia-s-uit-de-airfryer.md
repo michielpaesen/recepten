@@ -6,6 +6,7 @@ porties: 15 stuks
 tijd: 45 min
 bord: starters
 tags: [vegetarisch]
+toegevoegd: "2026-10-26T06:07:16Z"
 ---
 
 > De post bevat niet de volledige bereiding; die komt van [leukerecepten.nl](https://www.leukerecepten.nl/recepten/loempia-maken-in-de-airfryer/).

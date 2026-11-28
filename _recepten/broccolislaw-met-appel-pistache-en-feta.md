@@ -4,6 +4,7 @@ bron: https://www.instagram.com/p/Cb8iKczIaYw/
 afbeelding: /recepten/assets/ig/Cb8iKczIaYw.webp
 bord: salade-vegetarische
 tags: [vegetarisch, feta, salade]
+toegevoegd: "2026-10-26T06:07:16Z"
 ---
 
 > Vertaald uit het Engels. In de post staan geen hoeveelheden.

@@ -4,6 +4,7 @@ bron: https://kookmutsjes.com/recept/tabouleh-libanese-salade/
 afbeelding: https://kookmutsjes.com/wp-content/uploads/2018/04/Tabouleh-Kookmutsjes.png
 bord: bulgur
 tags: [bulgur, vegetarisch]
+toegevoegd: "2026-10-21T05:00:34Z"
 ---
 
 ## Ingrediënten

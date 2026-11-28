@@ -6,6 +6,7 @@ porties: 2-3
 tijd: 25 min
 bord: couscous
 tags: [couscous, vegetarisch]
+toegevoegd: "2026-10-21T05:00:34Z"
 ---
 
 > Warm of koud lekker, ook als lunch de dag erna.

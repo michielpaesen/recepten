@@ -6,6 +6,7 @@ porties: 4
 tijd: 35 min
 bord: couscous
 tags: [couscous, kip]
+toegevoegd: "2026-10-21T05:00:34Z"
 ---
 
 ## Ingrediënten

@@ -6,6 +6,7 @@ porties: 8
 tijd: 50 min
 bord: baking-zoet
 tags: [vegetarisch, bakken, ontbijt]
+toegevoegd: "2026-10-26T06:07:16Z"
 ---
 
 > De post bevat niet de volledige bereiding; die komt van [leukerecepten.nl](https://www.leukerecepten.nl/recepten/eiwitrijke-cake-met-rood-fruit/).

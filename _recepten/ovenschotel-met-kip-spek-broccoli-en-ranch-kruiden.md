@@ -6,6 +6,7 @@ porties: 8
 tijd: 40 min
 bord: ovenschotels
 tags: [ovenschotel, vegetarisch]
+toegevoegd: "2026-10-21T05:00:34Z"
 ---
 
 > Vertaald uit het Engels; Amerikaanse maten omgerekend.

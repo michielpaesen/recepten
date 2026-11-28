@@ -6,6 +6,7 @@ porties: 6
 tijd: 15 min + 2 uur vriezer
 bord: desserts
 tags: [dessert]
+toegevoegd: "2026-10-21T05:00:34Z"
 ---
 
 > Vertaald uit het Engels.

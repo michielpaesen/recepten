@@ -5,6 +5,7 @@ afbeelding: https://klassiekenederlandsekost.nl/wp-content/uploads/2025/09/otsjz
 tijd: 145 min
 bord: rigatoni
 tags: [ham]
+toegevoegd: "2026-10-23T15:31:36Z"
 ---
 
 ## Ingrediënten

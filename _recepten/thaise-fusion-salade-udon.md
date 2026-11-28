@@ -6,6 +6,7 @@ porties: 2
 tijd: 20 min
 bord: noodles
 tags: [noedels, vegetarisch, salade, udon, hellofresh]
+toegevoegd: "2026-10-20T18:54:10Z"
 ---
 
 ## Ingrediënten

@@ -4,6 +4,7 @@ bron: https://bettyskitchen.nl/broodje-rosbief-met-truffel-mayonaise/
 afbeelding: https://bettyskitchen.nl/wp-content/uploads/2015/07/recept_broodje_rosbief_met_sla_en_truffelmayonaise_2-001.jpg
 bord: paninis
 tags: [rund]
+toegevoegd: "2026-10-23T15:31:36Z"
 ---
 
 ## Ingrediënten

@@ -6,6 +6,7 @@ porties: 6-8
 tijd: 20 min
 bord: starters
 tags: [vegetarisch]
+toegevoegd: "2026-10-26T06:07:16Z"
 ---
 
 ## Ingrediënten

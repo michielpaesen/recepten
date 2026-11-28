@@ -4,6 +4,7 @@ bron: https://www.donnahay.com.au/recipes/dinner/korma-and-coconut-chicken-skewe
 afbeelding: https://i.pinimg.com/564x/87/a3/ec/87a3eccab5dce2a162d7852a321f6180.jpg
 bord: vlees
 tags: [kip]
+toegevoegd: "2026-10-23T15:31:36Z"
 ---
 
 > Vertaald uit het Engels; Amerikaanse maten omgerekend.

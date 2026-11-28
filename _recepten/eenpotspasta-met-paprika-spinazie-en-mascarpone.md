@@ -4,6 +4,7 @@ bron: https://15gram.be/recepten/eenpotspasta-met-paprika-spinazie-en-mascarpone
 afbeelding: https://image.15gram.be/uploads/recipes/8473_enpotspasta-met-paprika-spinazie-en-mascarpone_1533046743-1920x1280.jpg
 bord: fusilli
 tags: [vegetarisch]
+toegevoegd: "2026-10-23T15:31:36Z"
 ---
 
 ## Ingrediënten

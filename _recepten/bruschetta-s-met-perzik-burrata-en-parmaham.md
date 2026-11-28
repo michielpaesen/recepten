@@ -6,6 +6,7 @@ porties: 4
 tijd: 15 min
 bord: starters
 tags: [ham, burrata]
+toegevoegd: "2026-10-26T06:07:16Z"
 ---
 
 ## Ingrediënten

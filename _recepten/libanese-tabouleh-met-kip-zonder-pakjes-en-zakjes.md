@@ -6,6 +6,7 @@ porties: 2-3
 tijd: 30 min
 bord: couscous
 tags: [couscous, kip]
+toegevoegd: "2026-10-21T05:00:34Z"
 ---
 
 > Vegetarisch: laat de kip weg en voeg kikkererwten en wat feta of geitenkaas toe.

@@ -6,7 +6,7 @@ porties: 12
 tijd: 40 min
 bord: tacos
 tags: [kip]
-toegevoegd: "2026-10-23T15:31:36Z"
+toegevoegd: "2023-03-21T16:45:50Z"
 ---
 
 > Vertaald uit het Engels; Amerikaanse maten omgerekend.

@@ -5,7 +5,7 @@ afbeelding: https://omgchocolatedesserts.com/wp-content/uploads/2017/01/Chicken-
 porties: 15
 bord: wraps
 tags: [kip, gehakt]
-toegevoegd: "2026-10-23T15:31:36Z"
+toegevoegd: "2017-01-23T21:50:54Z"
 ---
 
 > Vertaald uit het Engels; Amerikaanse maten omgerekend.

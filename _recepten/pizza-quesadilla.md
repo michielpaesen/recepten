@@ -6,7 +6,7 @@ porties: 1
 tijd: 10 min
 bord: pizza
 tags: [worst]
-toegevoegd: "2026-10-23T15:31:36Z"
+toegevoegd: "2020-07-11T17:24:13Z"
 ---
 
 > Vertaald uit het Engels; Amerikaanse maten omgerekend.

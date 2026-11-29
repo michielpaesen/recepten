@@ -6,7 +6,7 @@ porties: 2
 tijd: 25 min
 bord: rijst
 tags: [rijst, rund]
-toegevoegd: "2026-10-21T05:00:34Z"
+toegevoegd: "2024-07-29T20:47:26Z"
 ---
 
 ## Ingrediënten

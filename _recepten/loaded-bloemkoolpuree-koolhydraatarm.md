@@ -6,7 +6,7 @@ porties: 4
 tijd: 20 min
 bord: groenten
 tags: [spek]
-toegevoegd: "2026-10-23T15:31:36Z"
+toegevoegd: "2017-01-14T22:51:22Z"
 ---
 
 > Vertaald uit het Engels; Amerikaanse maten omgerekend.

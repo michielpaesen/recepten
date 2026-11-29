@@ -6,7 +6,7 @@ porties: 4
 tijd: 25 min
 bord: ebly
 tags: [ham]
-toegevoegd: "2026-10-23T15:31:36Z"
+toegevoegd: "2021-10-09T07:16:19Z"
 ---
 
 > Vertaald uit het Frans.

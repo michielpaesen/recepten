@@ -6,7 +6,7 @@ porties: 4
 tijd: 20 min
 bord: salade
 tags: [spek]
-toegevoegd: "2026-10-23T15:31:36Z"
+toegevoegd: "2020-09-06T10:43:52Z"
 ---
 
 > Vertaald uit het Engels; Amerikaanse maten omgerekend.

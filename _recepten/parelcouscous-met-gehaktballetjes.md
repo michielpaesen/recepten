@@ -6,7 +6,7 @@ porties: 3
 tijd: 40 min
 bord: parelcouscous
 tags: [parelcouscous, gehakt]
-toegevoegd: "2026-10-21T05:00:34Z"
+toegevoegd: "2024-12-03T20:46:08Z"
 ---
 
 ## Ingrediënten

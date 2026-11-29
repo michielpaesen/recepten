@@ -6,7 +6,7 @@ porties: 4
 tijd: 40 min
 bord: rigatoni
 tags: [kip]
-toegevoegd: "2026-10-23T15:31:36Z"
+toegevoegd: "2021-02-20T11:05:44Z"
 ---
 
 > Vertaald uit het Engels; Amerikaanse maten omgerekend.

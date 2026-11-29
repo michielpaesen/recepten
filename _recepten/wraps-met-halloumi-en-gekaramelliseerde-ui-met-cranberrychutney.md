@@ -6,7 +6,7 @@ porties: 2
 tijd: 20 min
 bord: wraps
 tags: [vegetarisch]
-toegevoegd: "2026-10-23T15:31:36Z"
+toegevoegd: "2021-05-07T06:28:15Z"
 ---
 
 > Bereiding vertaald uit het Frans.

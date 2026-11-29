@@ -4,7 +4,7 @@ bron: https://witanddelight.com/2020/06/caprese-salad-peaches-prosciutto-recipe/
 afbeelding: https://media.witanddelight.com/content/uploads/2016/07/21204807/WD_BlogPosts_July_GrilledPeaches-5.jpg
 bord: starters
 tags: [ham]
-toegevoegd: "2026-10-23T15:31:36Z"
+toegevoegd: "2000-01-01T00:00:00Z"
 ---
 
 > Vertaald uit het Engels; Amerikaanse maten omgerekend.

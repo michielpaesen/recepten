@@ -6,7 +6,7 @@ porties: 2
 tijd: 25 min
 bord: fusilli
 tags: [kip]
-toegevoegd: "2026-10-23T15:31:36Z"
+toegevoegd: "2024-05-16T06:51:20Z"
 ---
 
 ## Ingrediënten

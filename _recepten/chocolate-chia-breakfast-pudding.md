@@ -7,7 +7,7 @@ tijd: "8 u 15 min"
 bord: overnight-oats-chia-pudding
 tags: []
 pin: "475200198198266603"
-toegevoegd: "2026-11-06T16:43:10Z"
+toegevoegd: "2000-01-01T00:00:00Z"
 ---
 
 > Vertaald uit het Engels.

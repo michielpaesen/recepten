@@ -6,7 +6,7 @@ porties: 2
 tijd: 20 min
 bord: noodles
 tags: [noedels, soep, vegetarisch, curry, udon, hellofresh]
-toegevoegd: "2026-10-20T18:54:10Z"
+toegevoegd: "2023-03-09T21:41:53Z"
 ---
 
 > De bereiding op de bronsite stond deels in het Frans; hier vertaald.

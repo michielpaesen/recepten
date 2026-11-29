@@ -5,7 +5,7 @@ afbeelding: https://image.15gram.be/uploads/recipes/5641_1741272968-1920x1280.jp
 bord: rijst
 tags: ["gehakt"]
 pin: "475200198206021974"
-toegevoegd: "2026-11-06T16:43:10Z"
+toegevoegd: "2026-11-02T16:31:45Z"
 ---
 
 ## Ingrediënten

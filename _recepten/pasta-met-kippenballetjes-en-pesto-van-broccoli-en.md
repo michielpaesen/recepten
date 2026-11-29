@@ -4,7 +4,7 @@ bron: https://15gram.be/recepten/pasta-met-kippenballetjes-en-pesto-van-broccoli
 afbeelding: https://image.15gram.be/uploads/recipes/7828_pasta-met-kippenballetjes-en-pesto-van-broccoli-en-munt_1551976685-1920x1280.jpg
 bord: farfalle
 tags: [kip]
-toegevoegd: "2026-10-23T15:31:36Z"
+toegevoegd: "2018-02-27T13:27:15Z"
 ---
 
 ## Ingrediënten

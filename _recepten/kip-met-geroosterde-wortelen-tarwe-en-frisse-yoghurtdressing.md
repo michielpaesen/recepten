@@ -4,7 +4,7 @@ bron: https://15gram.be/recepten/kip-met-geroosterde-wortelen-tarwe-en-frisse-yo
 afbeelding: https://image.15gram.be/uploads/recipes/4789_1675093574-1920x1280.jpg
 bord: ebly
 tags: [kip]
-toegevoegd: "2026-10-23T15:31:36Z"
+toegevoegd: "2024-10-21T20:17:30Z"
 ---
 
 ## Ingrediënten

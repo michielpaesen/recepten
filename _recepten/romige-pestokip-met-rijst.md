@@ -6,7 +6,7 @@ porties: 2
 tijd: 25 min
 bord: rijst
 tags: [kip, rijst]
-toegevoegd: "2026-10-26T06:07:16Z"
+toegevoegd: "2000-01-01T00:00:00Z"
 ---
 
 > Vertaald uit het Engels. De post bevat enkel de ingrediënten; de bereiding staat alleen in de video (bronlink).

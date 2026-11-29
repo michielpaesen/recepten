@@ -6,7 +6,7 @@ porties: 2
 tijd: 40 min
 bord: rijst
 tags: [rijst, gehakt]
-toegevoegd: "2026-10-21T05:00:34Z"
+toegevoegd: "2026-07-02T15:56:08Z"
 ---
 
 ## Ingrediënten

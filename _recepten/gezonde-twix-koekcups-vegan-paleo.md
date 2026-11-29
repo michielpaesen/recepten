@@ -6,7 +6,7 @@ porties: 13
 tijd: 20 min
 bord: desserts
 tags: [dessert, vegetarisch]
-toegevoegd: "2026-10-21T05:00:34Z"
+toegevoegd: "2026-09-16T18:56:02Z"
 ---
 
 > Vertaald uit het Engels; Amerikaanse maten omgerekend.

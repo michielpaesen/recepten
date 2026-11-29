@@ -4,7 +4,7 @@ bron: http://danielleblogging.wordpress.com/2013/03/26/penne-met-gerookte-kip-br
 afbeelding: https://i.pinimg.com/564x/97/79/86/9779862d38a95a90b4d563df508ed7cb.jpg
 bord: penne
 tags: [kip]
-toegevoegd: "2026-10-23T15:31:36Z"
+toegevoegd: "2020-05-22T10:03:06Z"
 ---
 
 > Het recept kon niet automatisch uitgelezen worden. Klik op de bronlink hieronder voor het volledige recept.

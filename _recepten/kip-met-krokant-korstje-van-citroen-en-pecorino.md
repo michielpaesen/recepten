@@ -6,7 +6,7 @@ porties: 4
 tijd: 25 min
 bord: vlees
 tags: [kip]
-toegevoegd: "2026-10-23T15:31:36Z"
+toegevoegd: "2025-11-29T18:02:02Z"
 ---
 
 > Vertaald uit het Engels; Amerikaanse maten omgerekend.

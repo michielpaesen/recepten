@@ -7,7 +7,7 @@ tijd: "25 min"
 bord: rijst
 tags: ["gehakt"]
 pin: "475200198174800423"
-toegevoegd: "2026-11-06T16:43:10Z"
+toegevoegd: "2018-01-21T07:58:46Z"
 ---
 
 ## Ingrediënten

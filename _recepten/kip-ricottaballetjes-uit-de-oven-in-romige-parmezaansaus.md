@@ -6,7 +6,7 @@ porties: 6
 tijd: 40 min
 bord: vlees
 tags: [kip, kalkoen, spek]
-toegevoegd: "2026-10-23T15:31:36Z"
+toegevoegd: "2023-12-27T14:13:09Z"
 ---
 
 > Vertaald uit het Engels; Amerikaanse maten omgerekend.

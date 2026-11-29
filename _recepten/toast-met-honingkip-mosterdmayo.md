@@ -6,7 +6,7 @@ porties: 4
 tijd: 10 min
 bord: brood
 tags: [kip]
-toegevoegd: "2026-10-23T15:31:36Z"
+toegevoegd: "2024-05-24T09:25:01Z"
 ---
 
 ## Ingrediënten

@@ -4,7 +4,7 @@ bron: https://www.instagram.com/p/CjHjYQPswok/
 afbeelding: /recepten/assets/ig/CjHjYQPswok.webp
 bord: groenten
 tags: [kip, oven]
-toegevoegd: "2026-10-26T06:07:16Z"
+toegevoegd: "2000-01-01T00:00:00Z"
 ---
 
 > Het recept staat niet in de posttekst. Je vindt het op brendakookt.nl.

@@ -6,7 +6,7 @@ porties: 2-3
 tijd: 30 min
 bord: ovenschotels
 tags: [ovenschotel, vegetarisch]
-toegevoegd: "2026-10-21T05:00:34Z"
+toegevoegd: "2018-01-13T21:05:53Z"
 ---
 
 > Voor meer vulling: voeg voorgekookte krieltjes toe, of serveer met een (vega)burger.

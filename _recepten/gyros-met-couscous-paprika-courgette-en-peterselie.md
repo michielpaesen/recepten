@@ -6,7 +6,7 @@ porties: 2
 tijd: 30 min
 bord: couscous
 tags: [couscous, varken, vlees]
-toegevoegd: "2026-10-21T05:00:34Z"
+toegevoegd: "2024-08-11T16:31:21Z"
 ---
 
 ## Ingrediënten

@@ -6,7 +6,7 @@ porties: 8
 tijd: 25 min
 bord: falafel
 tags: [vegetarisch]
-toegevoegd: "2026-10-23T15:31:36Z"
+toegevoegd: "2024-05-12T14:07:40Z"
 ---
 
 ## Ingrediënten

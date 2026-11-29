@@ -6,7 +6,7 @@ porties: 2
 tijd: 35 min
 bord: burgers
 tags: [varken]
-toegevoegd: "2026-10-23T15:31:36Z"
+toegevoegd: "2024-07-01T14:36:55Z"
 ---
 
 ## Ingrediënten

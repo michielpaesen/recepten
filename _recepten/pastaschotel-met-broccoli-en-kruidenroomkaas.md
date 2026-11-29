@@ -4,7 +4,7 @@ bron: https://www.instagram.com/p/CCDUFwfjuR8/
 afbeelding: /recepten/assets/ig/CCDUFwfjuR8.webp
 bord: pasta-ovenschotel
 tags: [vegetarisch, ovenschotel]
-toegevoegd: "2026-10-26T06:07:16Z"
+toegevoegd: "2000-01-01T00:00:00Z"
 ---
 
 > Het recept staat niet in de posttekst. Je vindt het via de link hieronder.

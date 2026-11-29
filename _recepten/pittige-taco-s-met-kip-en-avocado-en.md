@@ -6,7 +6,7 @@ porties: 4
 tijd: 27 min
 bord: wraps
 tags: [kip]
-toegevoegd: "2026-10-23T15:31:36Z"
+toegevoegd: "2019-06-29T09:36:18Z"
 ---
 
 > Vertaald uit het Engels; Amerikaanse maten omgerekend.

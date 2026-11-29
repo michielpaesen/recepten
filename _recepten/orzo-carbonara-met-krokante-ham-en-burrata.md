@@ -6,7 +6,7 @@ porties: 4
 tijd: 30 min
 bord: orzogriekse-pasta
 tags: [ham, orzo, burrata]
-toegevoegd: "2026-10-26T06:07:16Z"
+toegevoegd: "2000-01-01T00:00:00Z"
 ---
 
 ## Ingrediënten

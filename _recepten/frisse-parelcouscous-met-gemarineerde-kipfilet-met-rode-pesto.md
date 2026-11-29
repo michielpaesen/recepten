@@ -6,7 +6,7 @@ porties: 2
 tijd: 25 min
 bord: parelcouscous
 tags: [parelcouscous, kip]
-toegevoegd: "2026-10-21T05:00:34Z"
+toegevoegd: "2025-03-20T08:29:36Z"
 ---
 
 ## Ingrediënten

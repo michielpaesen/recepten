@@ -6,7 +6,7 @@ porties: 8
 tijd: 60 min
 bord: tacos
 tags: [vegetarisch]
-toegevoegd: "2026-10-23T15:31:36Z"
+toegevoegd: "2024-05-01T19:14:29Z"
 ---
 
 ## Ingrediënten

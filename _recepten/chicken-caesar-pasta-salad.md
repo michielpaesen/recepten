@@ -7,7 +7,7 @@ tijd: "40 min"
 bord: pasta-salade
 tags: ["kip"]
 pin: "475200198205122748"
-toegevoegd: "2026-11-06T16:43:10Z"
+toegevoegd: "2026-07-03T15:28:01Z"
 ---
 
 > Vertaald uit het Engels.

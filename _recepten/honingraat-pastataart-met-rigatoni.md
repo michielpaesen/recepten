@@ -6,7 +6,7 @@ porties: 8
 tijd: 60 min
 bord: rigatoni
 tags: [vegetarisch]
-toegevoegd: "2026-10-23T15:31:36Z"
+toegevoegd: "2021-04-22T06:13:34Z"
 ---
 
 > Vertaald uit het Engels; Amerikaanse maten omgerekend.

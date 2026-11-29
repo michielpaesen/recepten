@@ -6,7 +6,7 @@ porties: 2
 tijd: 25 min
 bord: noodles
 tags: [noedels, varken, hellofresh]
-toegevoegd: "2026-10-20T18:54:10Z"
+toegevoegd: "2026-10-09T16:08:41Z"
 ---
 
 > Vertaald uit het Engels.

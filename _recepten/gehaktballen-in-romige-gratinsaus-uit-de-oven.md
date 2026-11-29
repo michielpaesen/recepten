@@ -6,7 +6,7 @@ porties: 4
 tijd: 45 min
 bord: ovenschotels
 tags: [ovenschotel, gehakt, rund]
-toegevoegd: "2026-10-21T05:00:34Z"
+toegevoegd: "2025-09-06T15:59:45Z"
 ---
 
 > Tip van de bron: een snufje chilivlokken in het gehakt voor een pittige versie.

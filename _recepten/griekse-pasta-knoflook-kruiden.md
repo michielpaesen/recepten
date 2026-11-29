@@ -4,7 +4,7 @@ bron: https://onno-indekeuken.blogspot.com/2013/06/griekse-pasta-met-knoflook-en
 afbeelding: https://i.pinimg.com/736x/15/4e/6d/154e6d0e051dce3bf2bbef39d8412f2d.jpg
 bord: orzogriekse-pasta
 tags: [orzo, vegan, bijgerecht]
-toegevoegd: "2026-10-20T19:06:12Z"
+toegevoegd: "2018-11-18T16:59:00Z"
 ---
 
 > Lekker warm én koud.

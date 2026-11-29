@@ -6,7 +6,7 @@ porties: 4
 tijd: 10 min
 bord: wraps
 tags: [vegetarisch]
-toegevoegd: "2026-10-23T15:31:36Z"
+toegevoegd: "2017-09-03T16:39:09Z"
 ---
 
 > Vertaald uit het Engels; Amerikaanse maten omgerekend.

@@ -6,7 +6,7 @@ porties: 30
 tijd: 45 min
 bord: baking-hartig
 tags: [vegetarisch]
-toegevoegd: "2026-10-23T15:31:36Z"
+toegevoegd: "2016-12-06T13:49:45Z"
 ---
 
 > Vertaald uit het Engels; Amerikaanse maten omgerekend.

@@ -6,7 +6,7 @@ porties: 6
 tijd: 15 min
 bord: bulgur
 tags: [bulgur, vegetarisch]
-toegevoegd: "2026-10-21T05:00:34Z"
+toegevoegd: "2020-07-05T09:55:39Z"
 ---
 
 ## Ingrediënten

@@ -6,7 +6,7 @@ porties: 4
 tijd: 40 min
 bord: vlees
 tags: [kip, gehakt, spek]
-toegevoegd: "2026-10-23T15:31:36Z"
+toegevoegd: "2021-02-23T17:53:32Z"
 ---
 
 > Vertaald uit het Engels; Amerikaanse maten omgerekend.

@@ -6,7 +6,7 @@ porties: 4
 tijd: 25 min
 bord: pizza
 tags: [vegetarisch]
-toegevoegd: "2026-10-23T15:31:36Z"
+toegevoegd: "2018-09-22T15:00:54Z"
 ---
 
 > Vertaald uit het Duits.

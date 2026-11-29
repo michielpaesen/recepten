@@ -6,7 +6,7 @@ porties: 3
 tijd: 35 min
 bord: one-pan
 tags: [vegetarisch]
-toegevoegd: "2026-10-23T15:31:36Z"
+toegevoegd: "2026-06-17T18:51:59Z"
 ---
 
 ## Ingrediënten

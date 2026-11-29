@@ -6,7 +6,7 @@ porties: 5
 tijd: 25 min
 bord: quinoa-salade
 tags: [gehakt]
-toegevoegd: "2026-10-23T15:31:36Z"
+toegevoegd: "2020-08-25T08:21:52Z"
 ---
 
 > Vertaald uit het Engels; Amerikaanse maten omgerekend.

@@ -6,7 +6,7 @@ porties: 4
 tijd: 45 min
 bord: ovenschotels
 tags: [ovenschotel, gehakt]
-toegevoegd: "2026-10-21T05:00:34Z"
+toegevoegd: "2000-01-01T00:00:00Z"
 ---
 
 > Gebruik je verse aardappelschijfjes, kook ze dan een paar minuten voor.

@@ -6,7 +6,7 @@ porties: 6
 tijd: 45 min
 bord: ovenschotels
 tags: [ovenschotel, kip, gehakt, spek]
-toegevoegd: "2026-10-21T05:00:34Z"
+toegevoegd: "2024-10-21T20:15:33Z"
 ---
 
 > Vertaald uit het Engels; Amerikaanse maten omgerekend.

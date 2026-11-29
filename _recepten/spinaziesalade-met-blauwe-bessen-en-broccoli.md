@@ -6,7 +6,7 @@ porties: 2
 tijd: 10 min
 bord: salade
 tags: [gehakt]
-toegevoegd: "2026-10-23T15:31:36Z"
+toegevoegd: "2017-01-14T22:32:06Z"
 ---
 
 > Vertaald uit het Engels; Amerikaanse maten omgerekend.

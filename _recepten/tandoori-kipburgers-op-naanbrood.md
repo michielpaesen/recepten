@@ -6,7 +6,7 @@ porties: 4
 tijd: 25 min
 bord: hamburgers
 tags: [kip, gehakt]
-toegevoegd: "2026-10-23T15:31:36Z"
+toegevoegd: "2020-11-27T20:12:47Z"
 ---
 
 > Vertaald uit het Engels; Amerikaanse maten omgerekend.

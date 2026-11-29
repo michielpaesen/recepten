@@ -6,7 +6,7 @@ porties: 5
 tijd: 30 min
 bord: baking-hartig
 tags: [gehakt, ham]
-toegevoegd: "2026-10-23T15:31:36Z"
+toegevoegd: "2017-01-14T22:46:43Z"
 ---
 
 > Vertaald uit het Engels; Amerikaanse maten omgerekend.

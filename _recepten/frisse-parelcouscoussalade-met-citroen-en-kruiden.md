@@ -6,7 +6,7 @@ porties: 8
 tijd: 20 min
 bord: parelcouscous
 tags: [parelcouscous, gehakt]
-toegevoegd: "2026-10-21T05:00:34Z"
+toegevoegd: "2021-03-20T18:03:13Z"
 ---
 
 > Vertaald uit het Engels; Amerikaanse maten omgerekend.

@@ -6,7 +6,7 @@ porties: 4
 tijd: 35 min
 bord: penne
 tags: [kip, gehakt, worst]
-toegevoegd: "2026-10-23T15:31:36Z"
+toegevoegd: "2020-05-31T08:01:17Z"
 ---
 
 > Vertaald uit het Engels; Amerikaanse maten omgerekend.

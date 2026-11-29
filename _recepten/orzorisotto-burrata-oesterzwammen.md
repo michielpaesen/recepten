@@ -6,7 +6,7 @@ porties: 2
 tijd: 25 min
 bord: orzogriekse-pasta
 tags: [orzo, vegetarisch, burrata, hellofresh]
-toegevoegd: "2026-10-20T19:06:12Z"
+toegevoegd: "2000-01-01T00:00:00Z"
 ---
 
 ## Ingrediënten

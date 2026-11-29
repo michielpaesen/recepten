@@ -6,7 +6,7 @@ porties: 2
 tijd: 40 min
 bord: parelcouscous
 tags: [parelcouscous, varken]
-toegevoegd: "2026-10-21T05:00:34Z"
+toegevoegd: "2000-01-01T00:00:00Z"
 ---
 
 ## Ingrediënten

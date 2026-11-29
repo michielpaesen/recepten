@@ -4,7 +4,7 @@ bron: https://www.keukenliefde.nl/recepten/panzanella-met-meloen-mozzarella-en-p
 afbeelding: https://www.keukenliefde.nl/app/uploads/2022/07/Panzanella-met-meloen-en-parmaham-6417.jpg
 bord: salade
 tags: [ham]
-toegevoegd: "2026-10-23T15:31:36Z"
+toegevoegd: "2023-06-29T16:33:02Z"
 ---
 
 ## Ingrediënten

@@ -6,7 +6,7 @@ porties: 7
 tijd: 30 min
 bord: starters
 tags: [gehakt]
-toegevoegd: "2026-10-23T15:31:36Z"
+toegevoegd: "2017-09-04T21:36:05Z"
 ---
 
 > Vertaald uit het Engels; Amerikaanse maten omgerekend.

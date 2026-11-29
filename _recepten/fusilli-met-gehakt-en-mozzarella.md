@@ -4,7 +4,7 @@ bron: https://15gram.be/recepten/fusilli-met-gehakt-en-mozzarella
 afbeelding: https://image.15gram.be/uploads/recipes/393_fusilli-met-gehakt-en-mozzarella_1474365031-1920x1280.jpg
 bord: fusilli
 tags: [gehakt, rund]
-toegevoegd: "2026-10-23T15:31:36Z"
+toegevoegd: "2019-06-22T14:57:30Z"
 ---
 
 ## Ingrediënten

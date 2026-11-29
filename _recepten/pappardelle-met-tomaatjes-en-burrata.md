@@ -4,7 +4,7 @@ bron: https://www.savorysweets.nl/vegetarisch/recept-pappardelle-met-tomaatjes-e
 afbeelding: https://i.pinimg.com/564x/8b/8e/e6/8b8ee6ab1c9d149ded55bb7375ecc1ce.jpg
 bord: tagliatelle
 tags: [vegetarisch]
-toegevoegd: "2026-10-23T15:31:36Z"
+toegevoegd: "2022-06-29T20:34:54Z"
 ---
 
 > Het recept kon niet automatisch uitgelezen worden. Klik op de bronlink hieronder voor het volledige recept.

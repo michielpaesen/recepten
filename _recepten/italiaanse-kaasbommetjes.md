@@ -6,7 +6,7 @@ porties: 16
 tijd: 20 min
 bord: baking-hartig
 tags: [worst]
-toegevoegd: "2026-10-23T15:31:36Z"
+toegevoegd: "2017-01-14T21:00:03Z"
 ---
 
 > Vertaald uit het Engels; Amerikaanse maten omgerekend.

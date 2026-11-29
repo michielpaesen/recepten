@@ -6,7 +6,7 @@ porties: 2
 tijd: 45 min
 bord: hamburgers
 tags: [ham]
-toegevoegd: "2026-10-23T15:31:36Z"
+toegevoegd: "2021-04-07T17:00:47Z"
 ---
 
 ## Ingrediënten

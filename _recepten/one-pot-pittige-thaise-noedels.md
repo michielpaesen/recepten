@@ -6,7 +6,7 @@ porties: 6
 tijd: 25 min
 bord: noodles
 tags: [noedels, vegetarisch, one pot]
-toegevoegd: "2026-10-20T18:54:10Z"
+toegevoegd: "2017-01-14T22:32:51Z"
 ---
 
 > Vertaald uit het Engels.

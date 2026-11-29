@@ -4,7 +4,7 @@ bron: http://www.roeckiesworld.be/2022/09/creamy-pasta-met-kippengehakt-courgett
 afbeelding: https://i.pinimg.com/564x/9f/db/d0/9fdbd0f3d2c1f6b520b8010399d6b867.jpg
 bord: rigatoni
 tags: [kip]
-toegevoegd: "2026-10-23T15:31:36Z"
+toegevoegd: "2025-01-05T20:12:35Z"
 ---
 
 > Het recept kon niet automatisch uitgelezen worden. Klik op de bronlink hieronder voor het volledige recept.

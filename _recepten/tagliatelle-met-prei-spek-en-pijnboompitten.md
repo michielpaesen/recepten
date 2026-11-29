@@ -4,7 +4,7 @@ bron: https://15gram.be/recepten/tagliatelle-met-prei-spek-en-pijnboompitten
 afbeelding: https://image.15gram.be/uploads/recipes/2490_tagliatelle-met-prei-spek-en-pijnboompitten_1464089525-1920x1280.jpg
 bord: tagliatelle
 tags: [spek]
-toegevoegd: "2026-10-23T15:31:36Z"
+toegevoegd: "2021-04-24T10:03:33Z"
 ---
 
 ## Ingrediënten

@@ -6,7 +6,7 @@ porties: 4
 tijd: 35 min
 bord: conchiglie
 tags: [vegetarisch]
-toegevoegd: "2026-10-23T15:31:36Z"
+toegevoegd: "2021-06-04T17:37:42Z"
 ---
 
 > Vertaald uit het Engels; Amerikaanse maten omgerekend.

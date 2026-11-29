@@ -6,7 +6,7 @@ porties: 4
 tijd: 40 min
 bord: orzogriekse-pasta
 tags: [orzo, kip, gehakt, eenpansgerecht, feta]
-toegevoegd: "2026-10-20T19:06:12Z"
+toegevoegd: "2024-05-11T21:02:36Z"
 ---
 
 > Vertaald uit het Engels.

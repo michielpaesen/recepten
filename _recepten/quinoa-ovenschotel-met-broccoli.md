@@ -4,7 +4,7 @@ bron: https://www.eatgood4life.com/broccoli-quinoa-casserole/
 afbeelding: https://www.eatgood4life.com/wp-content/uploads/2014/03/broccoli-casserole.jpg
 bord: groenten
 tags: [gehakt]
-toegevoegd: "2026-10-23T15:31:36Z"
+toegevoegd: "2017-03-27T15:12:24Z"
 ---
 
 > Vertaald uit het Engels; Amerikaanse maten omgerekend.

@@ -6,7 +6,7 @@ porties: 4
 tijd: 45 min
 bord: spaghetti
 tags: [vegetarisch]
-toegevoegd: "2026-10-23T15:31:36Z"
+toegevoegd: "2025-10-26T20:23:26Z"
 ---
 
 > Vertaald uit het Frans.

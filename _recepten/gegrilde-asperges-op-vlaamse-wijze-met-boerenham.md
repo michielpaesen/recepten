@@ -6,7 +6,7 @@ porties: 4
 tijd: 35 min
 bord: groenten
 tags: [ham]
-toegevoegd: "2026-10-23T15:31:36Z"
+toegevoegd: "2025-05-31T09:01:50Z"
 ---
 
 ## Ingrediënten

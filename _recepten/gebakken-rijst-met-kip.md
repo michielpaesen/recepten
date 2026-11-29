@@ -6,7 +6,7 @@ porties: 6
 tijd: 30 min
 bord: rijst
 tags: [rijst, vegetarisch]
-toegevoegd: "2026-10-21T05:00:34Z"
+toegevoegd: "2021-01-22T20:55:13Z"
 ---
 
 > Vertaald uit het Engels. Gebruik afgekoelde rijst van de dag ervoor voor het beste resultaat.

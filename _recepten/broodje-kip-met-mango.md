@@ -6,7 +6,7 @@ porties: 4
 tijd: 20 min
 bord: paninis
 tags: [kip]
-toegevoegd: "2026-10-23T15:31:36Z"
+toegevoegd: "2017-12-10T13:51:36Z"
 ---
 
 ## Ingrediënten

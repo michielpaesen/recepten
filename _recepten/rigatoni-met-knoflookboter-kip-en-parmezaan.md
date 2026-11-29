@@ -5,7 +5,7 @@ afbeelding: https://valentinarecipes.com/wp-content/uploads/2024/12/Garlic-Butte
 tijd: 35 min
 bord: rigatoni
 tags: [kip, gehakt]
-toegevoegd: "2026-10-23T15:31:36Z"
+toegevoegd: "2000-01-01T00:00:00Z"
 ---
 
 > Vertaald uit het Engels; Amerikaanse maten omgerekend.

@@ -6,7 +6,7 @@ porties: 1
 tijd: 10 min
 bord: salade-vegetarische
 tags: [vegetarisch, burrata, salade]
-toegevoegd: "2026-10-26T06:07:16Z"
+toegevoegd: "2000-01-01T00:00:00Z"
 ---
 
 > Vertaald uit het Frans. Er staan geen hoeveelheden in de post.

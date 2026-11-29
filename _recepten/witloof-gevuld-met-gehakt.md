@@ -6,7 +6,7 @@ porties: 4
 tijd: 55 min
 bord: ovenschotels
 tags: [ovenschotel, gehakt]
-toegevoegd: "2026-10-21T05:00:34Z"
+toegevoegd: "2018-01-21T07:57:30Z"
 ---
 
 ## Ingrediënten

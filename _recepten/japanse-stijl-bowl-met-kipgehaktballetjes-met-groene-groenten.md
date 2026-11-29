@@ -6,7 +6,7 @@ porties: 2
 tijd: 30 min
 bord: rijst
 tags: [rijst, kip]
-toegevoegd: "2026-10-21T05:00:34Z"
+toegevoegd: "2023-07-17T07:49:34Z"
 ---
 
 ## Ingrediënten

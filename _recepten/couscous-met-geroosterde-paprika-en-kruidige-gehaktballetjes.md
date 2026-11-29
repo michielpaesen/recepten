@@ -6,7 +6,7 @@ porties: 4
 tijd: 60 min
 bord: couscous
 tags: [couscous, gehakt]
-toegevoegd: "2026-10-21T05:00:34Z"
+toegevoegd: "2020-05-16T12:45:43Z"
 ---
 
 ## Ingrediënten

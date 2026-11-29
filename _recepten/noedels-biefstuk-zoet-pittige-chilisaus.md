@@ -6,7 +6,7 @@ porties: 2
 tijd: 15 min
 bord: noodles
 tags: [noedels, rund, hellofresh]
-toegevoegd: "2026-10-20T18:54:10Z"
+toegevoegd: "2021-05-07T06:30:31Z"
 ---
 
 > De bereiding op de bronsite stond deels in het Frans; hier vertaald.

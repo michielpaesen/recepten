@@ -6,7 +6,7 @@ porties: 2
 tijd: 20 min
 bord: salade
 tags: [kip, salade]
-toegevoegd: "2026-10-26T06:07:16Z"
+toegevoegd: "2000-01-01T00:00:00Z"
 ---
 
 > De post bevat niet de volledige bereiding; die komt van [smaakmenutie.nl](https://smaakmenutie.nl/salade-krokante-kip-yoghurtdressing/).

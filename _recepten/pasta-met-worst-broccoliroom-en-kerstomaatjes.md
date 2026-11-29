@@ -6,7 +6,7 @@ porties: 4
 tijd: 30 min
 bord: rigatoni
 tags: [varken, worst]
-toegevoegd: "2026-10-23T15:31:36Z"
+toegevoegd: "2024-09-21T11:39:05Z"
 ---
 
 > Vertaald uit het Frans.

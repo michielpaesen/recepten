@@ -7,7 +7,7 @@ tijd: "20 min"
 bord: rijst
 tags: ["rund"]
 pin: "475200198189119329"
-toegevoegd: "2026-11-06T16:43:10Z"
+toegevoegd: "2021-04-16T20:08:34Z"
 ---
 
 > Vertaald uit het Frans.

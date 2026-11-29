@@ -5,7 +5,7 @@ afbeelding: https://www.diaryofarecipecollector.com/wp-content/uploads/2015/04/I
 porties: 1
 bord: baking-hartig
 tags: [gehakt, rund]
-toegevoegd: "2026-10-23T15:31:36Z"
+toegevoegd: "2017-01-14T22:30:30Z"
 ---
 
 > Vertaald uit het Engels; Amerikaanse maten omgerekend.

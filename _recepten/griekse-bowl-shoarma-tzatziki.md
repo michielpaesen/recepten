@@ -6,7 +6,7 @@ porties: 2
 tijd: 20 min
 bord: orzogriekse-pasta
 tags: [orzo, kalkoen, bowl]
-toegevoegd: "2026-10-20T19:06:12Z"
+toegevoegd: "2018-11-26T10:29:51Z"
 ---
 
 ## Ingrediënten

@@ -6,7 +6,7 @@ porties: 2
 tijd: 25 min
 bord: farfalle
 tags: [kip]
-toegevoegd: "2026-10-23T15:31:36Z"
+toegevoegd: "2021-05-19T06:14:55Z"
 ---
 
 ## Ingrediënten

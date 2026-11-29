@@ -6,7 +6,7 @@ porties: 4
 tijd: 30 min
 bord: pasta
 tags: [rund]
-toegevoegd: "2026-10-23T15:31:36Z"
+toegevoegd: "2018-01-13T21:10:08Z"
 ---
 
 ## Ingrediënten

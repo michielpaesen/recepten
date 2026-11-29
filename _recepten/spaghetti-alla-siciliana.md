@@ -6,7 +6,7 @@ porties: 4
 tijd: 20 min
 bord: spaghetti
 tags: [gehakt]
-toegevoegd: "2026-10-23T15:31:36Z"
+toegevoegd: "2021-02-20T11:00:16Z"
 ---
 
 > Vertaald uit het Engels; Amerikaanse maten omgerekend.

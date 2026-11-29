@@ -6,7 +6,7 @@ porties: 4
 tijd: 25 min
 bord: aardappelen
 tags: [vegetarisch]
-toegevoegd: "2026-10-23T15:31:36Z"
+toegevoegd: "2017-12-03T14:03:13Z"
 ---
 
 > Vertaald uit het Engels; Amerikaanse maten omgerekend.

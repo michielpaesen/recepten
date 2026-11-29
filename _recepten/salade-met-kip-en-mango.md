@@ -5,7 +5,7 @@ afbeelding: https://elienscuisine.be/wp-content/uploads/2022/08/Kip-curry-salade
 porties: 4
 bord: salade
 tags: [kip]
-toegevoegd: "2026-10-23T15:31:36Z"
+toegevoegd: "2024-08-16T05:39:44Z"
 ---
 
 ## Ingrediënten

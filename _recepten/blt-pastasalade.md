@@ -6,7 +6,7 @@ porties: 6
 tijd: 20 min
 bord: salade
 tags: [gehakt, spek]
-toegevoegd: "2026-10-23T15:31:36Z"
+toegevoegd: "2017-01-22T18:37:04Z"
 ---
 
 > Vertaald uit het Engels; Amerikaanse maten omgerekend.

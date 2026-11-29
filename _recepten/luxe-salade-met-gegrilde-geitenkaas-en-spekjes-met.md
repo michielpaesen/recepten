@@ -6,7 +6,7 @@ porties: 2
 tijd: 35 min
 bord: salade
 tags: [spek]
-toegevoegd: "2026-10-23T15:31:36Z"
+toegevoegd: "2000-01-01T00:00:00Z"
 ---
 
 ## Ingrediënten

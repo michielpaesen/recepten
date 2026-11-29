@@ -6,7 +6,7 @@ porties: 2
 tijd: 30 min
 bord: parelcouscous
 tags: [parelcouscous, worst, lam]
-toegevoegd: "2026-10-21T05:00:34Z"
+toegevoegd: "2019-06-21T16:27:33Z"
 ---
 
 ## Ingrediënten

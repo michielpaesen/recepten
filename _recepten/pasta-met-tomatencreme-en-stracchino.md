@@ -6,7 +6,7 @@ porties: 4
 tijd: 25 min
 bord: pasta
 tags: [vegetarisch]
-toegevoegd: "2026-10-26T06:07:16Z"
+toegevoegd: "2000-01-01T00:00:00Z"
 ---
 
 > Vertaald uit het Italiaans. De post bevat enkel de ingrediënten; de bereiding staat alleen in de video (bronlink).

@@ -6,7 +6,7 @@ porties: 4
 tijd: 20 min
 bord: tagliatelle
 tags: [gehakt, varken]
-toegevoegd: "2026-10-23T15:31:36Z"
+toegevoegd: "2022-09-14T20:09:52Z"
 ---
 
 ## Ingrediënten

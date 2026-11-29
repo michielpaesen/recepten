@@ -4,7 +4,7 @@ bron: https://www.healthymoodsf.com/recipebox/rigatoni-with-burrata-and-burst-to
 afbeelding: https://i.pinimg.com/564x/20/5d/05/205d058431d1d7e31669eb81fa71e4a9.jpg
 bord: rigatoni
 tags: [vegetarisch]
-toegevoegd: "2026-10-23T15:31:36Z"
+toegevoegd: "2025-03-14T20:26:28Z"
 ---
 
 > Vertaald uit het Engels; Amerikaanse maten omgerekend.

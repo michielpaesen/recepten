@@ -6,7 +6,7 @@ porties: 12
 tijd: 72 min
 bord: lasagne
 tags: [gehakt, rund]
-toegevoegd: "2026-10-23T15:31:36Z"
+toegevoegd: "2020-09-04T19:45:59Z"
 ---
 
 > Vertaald uit het Engels; Amerikaanse maten omgerekend.

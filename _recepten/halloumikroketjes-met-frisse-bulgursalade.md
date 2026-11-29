@@ -6,7 +6,7 @@ porties: 4
 tijd: 20 min
 bord: bulgur
 tags: [bulgur, vegetarisch]
-toegevoegd: "2026-10-21T05:00:34Z"
+toegevoegd: "2025-07-26T20:19:30Z"
 ---
 
 > Vertaald uit het Frans.

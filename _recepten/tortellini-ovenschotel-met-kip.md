@@ -6,7 +6,7 @@ porties: 3
 tijd: 40 min
 bord: tortellini
 tags: [tortellini, kip, ham]
-toegevoegd: "2026-10-21T05:00:34Z"
+toegevoegd: "2021-02-20T11:04:47Z"
 ---
 
 ## Ingrediënten

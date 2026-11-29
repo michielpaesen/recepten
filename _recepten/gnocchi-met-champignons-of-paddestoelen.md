@@ -5,7 +5,7 @@ afbeelding: https://thecookingstories.com/wp-content/uploads/Gnocchi-paddestoel-
 tijd: 25 min
 bord: gnocchi
 tags: [vegetarisch]
-toegevoegd: "2026-10-23T15:31:36Z"
+toegevoegd: "2021-03-12T12:55:06Z"
 ---
 
 ## Ingrediënten

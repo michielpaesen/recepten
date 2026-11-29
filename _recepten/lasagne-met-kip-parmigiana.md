@@ -6,7 +6,7 @@ porties: 10
 tijd: 120 min
 bord: pasta-ovenschotel
 tags: [kip]
-toegevoegd: "2026-10-23T15:31:36Z"
+toegevoegd: "2020-05-31T08:01:53Z"
 ---
 
 > Vertaald uit het Engels; Amerikaanse maten omgerekend.

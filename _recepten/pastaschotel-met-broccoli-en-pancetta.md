@@ -4,7 +4,7 @@ bron: https://www.donnahay.com.au/recipes/broccoli-and-pancetta-pasta-bake
 afbeelding: https://i.pinimg.com/564x/21/6d/5e/216d5e7b454c8bb5731872b73c2c398c.jpg
 bord: penne
 tags: [spek]
-toegevoegd: "2026-10-23T15:31:36Z"
+toegevoegd: "2021-04-24T15:49:49Z"
 ---
 
 > Vertaald uit het Engels; Amerikaanse maten omgerekend.

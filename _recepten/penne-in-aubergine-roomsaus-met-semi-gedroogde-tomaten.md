@@ -6,7 +6,7 @@ porties: 2
 tijd: 20 min
 bord: penne
 tags: [vegetarisch]
-toegevoegd: "2026-10-23T15:31:36Z"
+toegevoegd: "2023-08-25T15:19:19Z"
 ---
 
 ## Ingrediënten

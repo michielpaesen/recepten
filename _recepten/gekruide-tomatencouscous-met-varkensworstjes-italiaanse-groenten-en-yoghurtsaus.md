@@ -6,7 +6,7 @@ porties: 2
 tijd: 15 min
 bord: couscous
 tags: [couscous, rund, varken]
-toegevoegd: "2026-10-21T05:00:34Z"
+toegevoegd: "2024-06-25T16:44:04Z"
 ---
 
 > De bereiding op de bronsite stond in het Frans; hier vertaald.

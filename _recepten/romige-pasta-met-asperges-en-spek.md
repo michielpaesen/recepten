@@ -6,7 +6,7 @@ porties: 2
 tijd: 30 min
 bord: penne
 tags: [gehakt, spek]
-toegevoegd: "2026-10-23T15:31:36Z"
+toegevoegd: "2025-03-26T15:54:43Z"
 ---
 
 > Vertaald uit het Engels; Amerikaanse maten omgerekend.

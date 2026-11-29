@@ -6,7 +6,7 @@ porties: 4
 tijd: 15 min
 bord: salade-vegetarische
 tags: [vegetarisch, salade, bijgerecht]
-toegevoegd: "2026-10-26T06:07:16Z"
+toegevoegd: "2000-01-01T00:00:00Z"
 ---
 
 > In de post staan enkel de ingrediënten; de bereiding komt van [leukerecepten.nl](https://www.leukerecepten.nl/recepten/bleekselderijsalade-met-appel/).

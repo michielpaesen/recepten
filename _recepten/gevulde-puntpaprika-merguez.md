@@ -6,7 +6,7 @@ porties: 4
 tijd: 25 min
 bord: orzogriekse-pasta
 tags: [orzo, worst, oven]
-toegevoegd: "2026-10-20T19:06:12Z"
+toegevoegd: "2026-05-24T19:06:23Z"
 ---
 
 ## Ingrediënten

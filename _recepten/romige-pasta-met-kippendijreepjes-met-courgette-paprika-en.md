@@ -6,7 +6,7 @@ porties: 2
 tijd: 15 min
 bord: rigatoni
 tags: [kip]
-toegevoegd: "2026-10-23T15:31:36Z"
+toegevoegd: "2000-01-01T00:00:00Z"
 ---
 
 ## Ingrediënten

@@ -6,7 +6,7 @@ porties: 4
 tijd: 40 min
 bord: parelcouscous
 tags: [parelcouscous, vegetarisch]
-toegevoegd: "2026-10-21T05:00:34Z"
+toegevoegd: "2019-06-21T16:25:03Z"
 ---
 
 > Vertaald uit het Engels; Amerikaanse maten omgerekend.

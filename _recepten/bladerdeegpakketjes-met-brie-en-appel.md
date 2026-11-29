@@ -4,7 +4,7 @@ bron: https://www.lekkerensimpel.com/bladerdeegpakketjes-met-brie-en-appel/
 afbeelding: https://www.lekkerensimpel.com/wp-content/uploads/2016/01/IMG_7257.jpg
 bord: baking-hartig
 tags: [vegetarisch]
-toegevoegd: "2026-10-23T15:31:36Z"
+toegevoegd: "2020-10-18T09:15:25Z"
 ---
 
 ## Ingrediënten

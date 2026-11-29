@@ -6,7 +6,7 @@ porties: 3
 tijd: 35 min
 bord: vlees
 tags: [kip, oven]
-toegevoegd: "2026-10-26T06:07:16Z"
+toegevoegd: "2000-01-01T00:00:00Z"
 ---
 
 ## Ingrediënten

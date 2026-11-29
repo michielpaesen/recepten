@@ -6,7 +6,7 @@ porties: 10
 tijd: 1 uur
 bord: baking-zoet
 tags: [vegetarisch, bakken, glutenvrij]
-toegevoegd: "2026-10-26T06:07:16Z"
+toegevoegd: "2000-01-01T00:00:00Z"
 ---
 
 > Vertaald uit het Engels. De post bevat niet de volledige bereiding; die komt van [cookingwithmanuela.com](https://www.cookingwithmanuela.com/recipe/italian-gluten-free-almond-and-ricotta-cake-recipe/).

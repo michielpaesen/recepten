@@ -6,7 +6,7 @@ porties: 2
 tijd: 30 min
 bord: bulgur
 tags: [bulgur, kip]
-toegevoegd: "2026-10-21T05:00:34Z"
+toegevoegd: "2025-01-05T20:18:46Z"
 ---
 
 ## Ingrediënten

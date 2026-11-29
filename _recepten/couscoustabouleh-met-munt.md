@@ -6,7 +6,7 @@ porties: 6
 tijd: 40 min
 bord: couscous-salade
 tags: [vegetarisch]
-toegevoegd: "2026-10-23T15:31:36Z"
+toegevoegd: "2022-04-01T17:25:48Z"
 ---
 
 > Vertaald uit het Frans.

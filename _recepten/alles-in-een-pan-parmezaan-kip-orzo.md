@@ -6,7 +6,7 @@ porties: 4
 tijd: 30 min
 bord: orzogriekse-pasta
 tags: [orzo, kip, eenpansgerecht]
-toegevoegd: "2026-10-20T19:06:12Z"
+toegevoegd: "2024-02-02T08:44:19Z"
 ---
 
 > Tip van de bron: door de kip op lage temperatuur in de oven te garen blijft ze sappig.

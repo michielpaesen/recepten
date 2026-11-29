@@ -6,7 +6,7 @@ porties: 4
 tijd: 45 min
 bord: noodles
 tags: [noedels, kip, pinda]
-toegevoegd: "2026-10-20T18:54:10Z"
+toegevoegd: "2025-08-21T20:40:34Z"
 ---
 
 > Vertaald uit het Engels.

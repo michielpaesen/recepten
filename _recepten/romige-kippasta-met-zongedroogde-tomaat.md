@@ -5,7 +5,7 @@ afbeelding: https://i.pinimg.com/564x/c8/b3/f2/c8b3f2c84ca91bf318335cbfbb6c2737.
 porties: 2
 bord: linguine
 tags: [kip]
-toegevoegd: "2026-10-23T15:31:36Z"
+toegevoegd: "2023-08-25T15:18:34Z"
 ---
 
 > Vertaald uit het Engels; Amerikaanse maten omgerekend. De pin bevat enkel de ingrediënten, geen bereiding.

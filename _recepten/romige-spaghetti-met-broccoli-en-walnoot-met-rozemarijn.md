@@ -6,7 +6,7 @@ porties: 2
 tijd: 25 min
 bord: linguine
 tags: [vegetarisch]
-toegevoegd: "2026-10-23T15:31:36Z"
+toegevoegd: "2021-04-16T20:06:58Z"
 ---
 
 > Bereiding vertaald uit het Frans.

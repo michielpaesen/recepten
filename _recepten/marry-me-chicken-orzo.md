@@ -6,7 +6,7 @@ porties: 2-3
 tijd: 30 min
 bord: orzogriekse-pasta
 tags: [kip, orzo]
-toegevoegd: "2026-10-26T06:07:16Z"
+toegevoegd: "2000-01-01T00:00:00Z"
 ---
 
 > Vertaald uit het Engels. De post bevat enkel de ingrediënten; de bereiding staat alleen in de video (bronlink).

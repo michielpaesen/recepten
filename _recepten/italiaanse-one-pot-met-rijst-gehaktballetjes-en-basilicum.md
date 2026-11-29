@@ -4,7 +4,7 @@ bron: https://15gram.be/recepten/italiaanse-one-pot-met-rijst-gehaktballetjes-en
 afbeelding: https://image.15gram.be/uploads/recipes/4743_1671448430-1920x1280.jpg
 bord: one-pan
 tags: [gehakt, rund, varken]
-toegevoegd: "2026-10-23T15:31:36Z"
+toegevoegd: "2025-01-05T20:13:49Z"
 ---
 
 ## Ingrediënten

@@ -7,7 +7,7 @@ tijd: "65 min"
 bord: rijst
 tags: ["kip"]
 pin: "475200198168354078"
-toegevoegd: "2026-11-06T16:43:10Z"
+toegevoegd: "2017-03-27T14:58:22Z"
 ---
 
 ## Ingrediënten

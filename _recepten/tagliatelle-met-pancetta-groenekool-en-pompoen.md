@@ -6,7 +6,7 @@ porties: 4
 tijd: 65 min
 bord: tagliatelle
 tags: [spek]
-toegevoegd: "2026-10-23T15:31:36Z"
+toegevoegd: "2024-10-11T18:18:51Z"
 ---
 
 ## Ingrediënten

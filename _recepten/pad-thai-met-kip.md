@@ -6,7 +6,7 @@ porties: 2
 tijd: 25 min
 bord: noodles
 tags: [kip, noedels, pinda]
-toegevoegd: "2026-10-26T06:07:16Z"
+toegevoegd: "2000-01-01T00:00:00Z"
 ---
 
 > De post bevat niet de volledige bereiding; die komt van [leukerecepten.nl](https://www.leukerecepten.nl/recepten/pad-thai-recept/).

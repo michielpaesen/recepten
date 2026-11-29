@@ -6,7 +6,7 @@ porties: 4
 tijd: 30 min
 bord: fusilli
 tags: [gehakt]
-toegevoegd: "2026-10-23T15:31:36Z"
+toegevoegd: "2025-03-20T08:30:04Z"
 ---
 
 > Vertaald uit het Engels; Amerikaanse maten omgerekend.

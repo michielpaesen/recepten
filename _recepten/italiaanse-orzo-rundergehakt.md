@@ -6,7 +6,7 @@ porties: 2
 tijd: 25 min
 bord: orzogriekse-pasta
 tags: [orzo, rund, gehakt, hellofresh]
-toegevoegd: "2026-10-20T19:06:12Z"
+toegevoegd: "2021-05-12T17:47:09Z"
 ---
 
 ## Ingrediënten

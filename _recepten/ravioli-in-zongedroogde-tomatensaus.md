@@ -4,7 +4,7 @@ bron: https://gelukkigindekeuken.com/2023/02/12/ravioli-in-zongedroogde-tomatens
 afbeelding: https://i0.wp.com/gelukkigindekeuken.com/wp-content/uploads/2023/02/20230203_153419-2-01.jpeg?fit=960%2C1200&ssl=1
 bord: ravioli
 tags: [vegetarisch]
-toegevoegd: "2026-10-23T15:31:36Z"
+toegevoegd: "2023-06-29T16:16:56Z"
 ---
 
 ## Ingrediënten

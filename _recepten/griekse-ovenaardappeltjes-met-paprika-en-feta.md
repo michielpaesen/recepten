@@ -6,7 +6,7 @@ porties: 6
 tijd: 50 min
 bord: aardappelen
 tags: [gehakt]
-toegevoegd: "2026-10-23T15:31:36Z"
+toegevoegd: "2025-08-21T20:26:46Z"
 ---
 
 > Vertaald uit het Engels; Amerikaanse maten omgerekend.

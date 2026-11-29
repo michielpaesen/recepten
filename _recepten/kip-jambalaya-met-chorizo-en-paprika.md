@@ -6,7 +6,7 @@ porties: 2-3
 tijd: 35 min
 bord: rijst
 tags: [kip, worst, rijst, eenpansgerecht]
-toegevoegd: "2026-10-26T06:07:16Z"
+toegevoegd: "2000-01-01T00:00:00Z"
 ---
 
 > De post bevat niet de volledige bereiding; die komt van [smaakmenutie.nl](https://smaakmenutie.nl/kip-jambalaya-met-chorizo/).

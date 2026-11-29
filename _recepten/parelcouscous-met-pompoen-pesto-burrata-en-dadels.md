@@ -6,7 +6,7 @@ porties: 2
 tijd: 35 min
 bord: parelcouscous
 tags: [parelcouscous, vegetarisch]
-toegevoegd: "2026-10-21T05:00:34Z"
+toegevoegd: "2025-03-26T15:56:00Z"
 ---
 
 ## Ingrediënten

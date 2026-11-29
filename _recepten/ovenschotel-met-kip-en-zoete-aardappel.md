@@ -4,7 +4,7 @@ bron: https://lovemyfood.nl/lovemyfood.nl/ovenschotel-met-kip-en-zoete-aardappel
 afbeelding: https://i2.wp.com/lovemyfood.nl/lovemyfood.nl/wp-content/uploads/2016/02/Ovenschotel-met-kip-en-zoete-aardappel-1.jpg?fit=900%2C600&ssl=1
 bord: aardappelen
 tags: [kip]
-toegevoegd: "2026-10-23T15:31:36Z"
+toegevoegd: "2017-10-08T13:29:30Z"
 ---
 
 ## Ingrediënten

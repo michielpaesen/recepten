@@ -6,7 +6,7 @@ porties: 30
 tijd: 20 min
 bord: desserts
 tags: [dessert]
-toegevoegd: "2026-10-21T05:00:34Z"
+toegevoegd: "2018-01-13T21:05:08Z"
 ---
 
 ## Ingrediënten

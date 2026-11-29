@@ -6,7 +6,7 @@ porties: 4
 tijd: 45 min
 bord: orzogriekse-pasta
 tags: [orzo, vegetarisch, oven, halloumi]
-toegevoegd: "2026-10-20T19:06:12Z"
+toegevoegd: "2020-12-26T17:23:02Z"
 ---
 
 > Kan je de dag ervoor klaarmaken en pas bij het eten in de oven schuiven.

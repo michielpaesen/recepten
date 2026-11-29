@@ -6,7 +6,7 @@ porties: 2
 tijd: 25 min
 bord: noodles
 tags: [noedels, kip, hellofresh]
-toegevoegd: "2026-10-20T18:54:10Z"
+toegevoegd: "2025-03-20T08:33:15Z"
 ---
 
 ## Ingrediënten

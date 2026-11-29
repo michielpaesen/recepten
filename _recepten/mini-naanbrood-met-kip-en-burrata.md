@@ -4,7 +4,7 @@ bron: https://food-places.nl/mini-naanbrood-met-kip-en-burrata/
 afbeelding: https://i.pinimg.com/564x/e0/c5/7d/e0c57d2e29202e16174ae2b433811211.jpg
 bord: brood
 tags: [kip]
-toegevoegd: "2026-10-23T15:31:36Z"
+toegevoegd: "2024-05-04T17:04:23Z"
 ---
 
 ## Ingrediënten

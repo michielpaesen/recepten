@@ -7,7 +7,7 @@ tijd: "25 min"
 bord: pasta-salade
 tags: ["kip"]
 pin: "475200198199542953"
-toegevoegd: "2026-11-06T16:43:10Z"
+toegevoegd: "2024-08-16T05:40:29Z"
 ---
 
 ## Ingrediënten

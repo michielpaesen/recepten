@@ -6,7 +6,7 @@ porties: 4
 tijd: 20 min
 bord: noodles
 tags: [noedels, rund]
-toegevoegd: "2026-10-20T18:54:10Z"
+toegevoegd: "2024-06-13T16:26:22Z"
 ---
 
 ## Ingrediënten

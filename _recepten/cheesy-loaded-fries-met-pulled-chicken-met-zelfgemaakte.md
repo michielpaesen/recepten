@@ -6,7 +6,7 @@ porties: 2
 tijd: 40 min
 bord: aardappelen
 tags: [kip]
-toegevoegd: "2026-10-23T15:31:36Z"
+toegevoegd: "2025-03-20T08:30:56Z"
 ---
 
 ## Ingrediënten

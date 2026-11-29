@@ -6,7 +6,7 @@ porties: 2
 tijd: 20 min
 bord: penne
 tags: [kip]
-toegevoegd: "2026-10-23T15:31:36Z"
+toegevoegd: "2024-06-19T09:35:43Z"
 ---
 
 ## Ingrediënten

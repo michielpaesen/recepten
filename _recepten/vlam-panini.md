@@ -4,7 +4,7 @@ bron: https://www.keukenliefde.nl/recepten/vlam-panini/
 afbeelding: https://www.keukenliefde.nl/app/uploads/2017/11/Vlam-panini-4600.jpg
 bord: paninis
 tags: [rund]
-toegevoegd: "2026-10-23T15:31:36Z"
+toegevoegd: "2017-12-10T13:48:52Z"
 ---
 
 ## Ingrediënten

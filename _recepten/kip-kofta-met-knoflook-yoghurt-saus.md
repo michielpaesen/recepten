@@ -5,7 +5,7 @@ afbeelding: https://i.pinimg.com/474x/fc/68/28/fc6828df3922df820680fbfeaadf1ce9.
 bord: gehakt
 tags: []
 pin: "475200198202241206"
-toegevoegd: "2026-11-06T16:43:10Z"
+toegevoegd: "2000-01-01T00:00:00Z"
 ---
 
 > De site liet het automatisch ophalen niet toe. Klik op de bronlink hieronder voor het volledige recept.

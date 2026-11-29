@@ -6,7 +6,7 @@ porties: 2
 tijd: 40 min
 bord: halloumi
 tags: [vegetarisch]
-toegevoegd: "2026-10-23T15:31:36Z"
+toegevoegd: "2019-01-24T09:54:18Z"
 ---
 
 ## Ingrediënten

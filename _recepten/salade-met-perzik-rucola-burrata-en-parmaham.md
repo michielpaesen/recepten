@@ -4,7 +4,7 @@ bron: https://metvijfaantafel.be/recept/salade-met-perzik-rucola-burrata-en-parm
 afbeelding: https://metvijfaantafel.be/wp-content/uploads/2021/07/Salade-perzik-burrata-square.jpg
 bord: salade
 tags: [ham]
-toegevoegd: "2026-10-23T15:31:36Z"
+toegevoegd: "2023-06-29T16:14:24Z"
 ---
 
 ## Ingrediënten

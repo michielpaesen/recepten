@@ -6,7 +6,7 @@ porties: 2
 tijd: 30 min
 bord: bulgur
 tags: [bulgur, lam]
-toegevoegd: "2026-10-21T05:00:34Z"
+toegevoegd: "2020-06-24T19:23:56Z"
 ---
 
 ## Ingrediënten

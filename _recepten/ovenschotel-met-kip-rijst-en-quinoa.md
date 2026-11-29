@@ -6,7 +6,7 @@ porties: 4
 tijd: 45 min
 bord: ovenschotels
 tags: [ovenschotel, kip]
-toegevoegd: "2026-10-21T05:00:34Z"
+toegevoegd: "2021-10-10T10:43:26Z"
 ---
 
 > De bron noemt broccoli bij de ingrediënten maar niet in de bereiding: kook of stoom hem beetgaar en meng hem mee in stap 6.

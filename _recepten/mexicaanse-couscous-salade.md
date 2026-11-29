@@ -6,7 +6,7 @@ porties: 2
 tijd: 20 min
 bord: couscous-salade
 tags: [vegetarisch]
-toegevoegd: "2026-10-23T15:31:36Z"
+toegevoegd: "2026-06-24T19:17:19Z"
 ---
 
 ## Ingrediënten

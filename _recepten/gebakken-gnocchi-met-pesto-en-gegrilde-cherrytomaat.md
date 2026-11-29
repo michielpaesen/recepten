@@ -6,7 +6,7 @@ porties: 4
 tijd: 20 min
 bord: gnocchi
 tags: [vegetarisch]
-toegevoegd: "2026-10-23T15:31:36Z"
+toegevoegd: "2000-01-01T00:00:00Z"
 ---
 
 ## Ingrediënten

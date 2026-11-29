@@ -6,7 +6,7 @@ porties: 2
 tijd: 55 min
 bord: ovenschotels
 tags: [ovenschotel, ham]
-toegevoegd: "2026-10-21T05:00:34Z"
+toegevoegd: "2018-01-13T21:12:45Z"
 ---
 
 > Geen pastaschelpen? Gebruik lasagnebladen of penne.

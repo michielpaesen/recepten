@@ -6,7 +6,7 @@ porties: 2
 tijd: 30 min
 bord: vlees
 tags: [kip]
-toegevoegd: "2026-10-23T15:31:36Z"
+toegevoegd: "2024-06-03T17:00:59Z"
 ---
 
 ## Ingrediënten

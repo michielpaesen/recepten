@@ -6,7 +6,7 @@ porties: 50
 tijd: 50 min
 bord: baking-zoet
 tags: [bakken, vegetarisch]
-toegevoegd: "2026-10-21T05:00:34Z"
+toegevoegd: "2017-05-09T17:16:55Z"
 ---
 
 > Vertaald uit het Engels; Amerikaanse maten omgerekend.

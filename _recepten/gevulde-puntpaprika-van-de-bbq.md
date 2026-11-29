@@ -6,7 +6,7 @@ porties: 4
 tijd: 15 min
 bord: gevulde-paprikas
 tags: [vegetarisch]
-toegevoegd: "2026-10-23T15:31:36Z"
+toegevoegd: "2026-06-21T14:42:47Z"
 ---
 
 ## Ingrediënten

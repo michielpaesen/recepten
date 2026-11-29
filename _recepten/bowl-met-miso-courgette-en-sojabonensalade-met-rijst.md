@@ -6,7 +6,7 @@ porties: 2
 tijd: 15 min
 bord: poke-bowl
 tags: [poke bowl, vegetarisch]
-toegevoegd: "2026-10-21T05:00:34Z"
+toegevoegd: "2025-03-20T08:32:56Z"
 ---
 
 ## Ingrediënten

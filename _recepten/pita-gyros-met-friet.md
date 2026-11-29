@@ -6,7 +6,7 @@ porties: 6
 tijd: 1 uur 30 min
 bord: pita
 tags: [varken]
-toegevoegd: "2026-10-26T06:07:16Z"
+toegevoegd: "2000-01-01T00:00:00Z"
 ---
 
 > In de post staat enkel de bereiding (zonder ingrediëntenlijst).

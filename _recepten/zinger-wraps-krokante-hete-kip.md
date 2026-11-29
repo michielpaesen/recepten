@@ -5,7 +5,7 @@ afbeelding: https://kookmutsjes.com/wp-content/uploads/2020/02/Zingerwrap-Kookmu
 porties: 4
 bord: wraps
 tags: [kip]
-toegevoegd: "2026-10-23T15:31:36Z"
+toegevoegd: "2021-01-16T11:46:25Z"
 ---
 
 ## Ingrediënten

@@ -4,7 +4,7 @@ bron: https://www.keukenliefde.nl/recepten/wraps-met-krokante-kip-en-kerriemayon
 afbeelding: https://www.keukenliefde.nl/app/uploads/2024/08/Wraps-met-krokante-kip-4.jpg
 bord: wraps
 tags: [kip]
-toegevoegd: "2026-10-23T15:31:36Z"
+toegevoegd: "2025-01-05T20:13:10Z"
 ---
 
 ## Ingrediënten

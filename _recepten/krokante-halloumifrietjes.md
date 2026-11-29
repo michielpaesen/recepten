@@ -6,7 +6,7 @@ porties: 4
 tijd: 15 min
 bord: halloumi
 tags: [vegetarisch]
-toegevoegd: "2026-10-23T15:31:36Z"
+toegevoegd: "2019-01-24T09:55:25Z"
 ---
 
 > Vertaald uit het Engels; Amerikaanse maten omgerekend.

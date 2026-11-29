@@ -6,7 +6,7 @@ porties: 2
 tijd: 25 min
 bord: ebly
 tags: [vegetarisch]
-toegevoegd: "2026-10-23T15:31:36Z"
+toegevoegd: "2021-10-09T07:18:18Z"
 ---
 
 > Vertaald uit het Frans.

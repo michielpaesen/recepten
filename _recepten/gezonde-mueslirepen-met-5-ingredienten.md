@@ -6,7 +6,7 @@ porties: 10
 tijd: 15 min
 bord: baking-zoet
 tags: [bakken]
-toegevoegd: "2026-10-21T05:00:34Z"
+toegevoegd: "2024-05-02T18:48:19Z"
 ---
 
 > Vertaald uit het Engels; Amerikaanse maten omgerekend.

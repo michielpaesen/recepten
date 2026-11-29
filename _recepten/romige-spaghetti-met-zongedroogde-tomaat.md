@@ -4,7 +4,7 @@ bron: https://www.instagram.com/p/ChFgWI4DPiI/
 afbeelding: /recepten/assets/ig/ChFgWI4DPiI.webp
 bord: spaghetti
 tags: [vegan, vegetarisch]
-toegevoegd: "2026-10-26T06:07:16Z"
+toegevoegd: "2000-01-01T00:00:00Z"
 ---
 
 > Vertaald uit het Engels. In de post staan enkel de ingrediënten (zonder hoeveelheden).

@@ -6,7 +6,7 @@ porties: 4
 tijd: 30 min
 bord: poke-bowl
 tags: [poke bowl, kip]
-toegevoegd: "2026-10-21T05:00:34Z"
+toegevoegd: "2026-09-07T10:44:49Z"
 ---
 
 ## Ingrediënten

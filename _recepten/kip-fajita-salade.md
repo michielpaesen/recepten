@@ -6,7 +6,7 @@ porties: 2
 tijd: 30 min
 bord: salade
 tags: [kip]
-toegevoegd: "2026-10-23T15:31:36Z"
+toegevoegd: "2026-06-18T15:44:45Z"
 ---
 
 ## Ingrediënten

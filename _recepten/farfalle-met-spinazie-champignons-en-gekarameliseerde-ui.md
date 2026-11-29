@@ -6,7 +6,7 @@ porties: 4
 tijd: 50 min
 bord: farfalle
 tags: [vegetarisch]
-toegevoegd: "2026-10-23T15:31:36Z"
+toegevoegd: "2021-02-27T08:27:12Z"
 ---
 
 > Vertaald uit het Engels; Amerikaanse maten omgerekend.

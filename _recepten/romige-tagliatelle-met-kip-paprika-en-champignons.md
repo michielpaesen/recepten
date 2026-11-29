@@ -4,7 +4,7 @@ bron: https://15gram.be/recepten/romige-tagliatelle-met-kip-paprika-en-champigno
 afbeelding: https://image.15gram.be/uploads/recipes/9289_romige-tagliatelle-met-kip-paprika-en-champignons_1580737576-1920x1280.jpg
 bord: tagliatelle
 tags: [kip]
-toegevoegd: "2026-10-23T15:31:36Z"
+toegevoegd: "2020-10-23T07:11:24Z"
 ---
 
 ## Ingrediënten

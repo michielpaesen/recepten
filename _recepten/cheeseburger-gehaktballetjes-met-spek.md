@@ -6,7 +6,7 @@ porties: 16
 tijd: 30 min
 bord: starters
 tags: [gehakt, spek]
-toegevoegd: "2026-10-23T15:31:36Z"
+toegevoegd: "2017-01-14T22:48:50Z"
 ---
 
 > Vertaald uit het Engels; Amerikaanse maten omgerekend.

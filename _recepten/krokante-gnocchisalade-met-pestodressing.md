@@ -6,7 +6,7 @@ porties: 2-3
 tijd: 30 min
 bord: gnocchi
 tags: [vegetarisch, salade]
-toegevoegd: "2026-10-26T06:07:16Z"
+toegevoegd: "2000-01-01T00:00:00Z"
 ---
 
 > De post bevat niet de volledige bereiding; die komt van [leukerecepten.nl](https://www.leukerecepten.nl/recepten/gnocchi-salade-met-pesto-dressing/).

@@ -6,7 +6,7 @@ porties: 4
 tijd: 20 min
 bord: pita
 tags: [kip]
-toegevoegd: "2026-10-23T15:31:36Z"
+toegevoegd: "2019-06-22T14:58:08Z"
 ---
 
 ## Ingrediënten

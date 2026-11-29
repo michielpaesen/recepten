@@ -6,7 +6,7 @@ porties: 2
 tijd: 20 min
 bord: couscous-salade
 tags: [ham]
-toegevoegd: "2026-10-23T15:31:36Z"
+toegevoegd: "2024-05-24T09:25:35Z"
 ---
 
 ## Ingrediënten

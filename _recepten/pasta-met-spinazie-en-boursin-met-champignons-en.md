@@ -5,7 +5,7 @@ afbeelding: https://www.burgertrutjes.nl/wp-content/uploads/2016/07/Boursin-resu
 porties: 4
 bord: fusilli
 tags: [spek]
-toegevoegd: "2026-10-23T15:31:36Z"
+toegevoegd: "2000-01-01T00:00:00Z"
 ---
 
 ## Ingrediënten

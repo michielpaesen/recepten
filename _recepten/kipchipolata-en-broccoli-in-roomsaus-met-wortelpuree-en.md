@@ -4,7 +4,7 @@ bron: https://15gram.be/recepten/kipchipolata-en-broccoli-in-roomsaus-met-wortel
 afbeelding: https://image.15gram.be/uploads/recipes/4596_1660555889-1920x1280.jpg
 bord: aardappelen
 tags: [kip, vlees]
-toegevoegd: "2026-10-23T15:31:36Z"
+toegevoegd: "2024-05-15T16:19:38Z"
 ---
 
 ## Ingrediënten

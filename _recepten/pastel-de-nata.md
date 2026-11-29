@@ -6,7 +6,7 @@ porties: 12
 tijd: 40 min
 bord: baking-zoet
 tags: [bakken]
-toegevoegd: "2026-10-21T05:00:34Z"
+toegevoegd: "2026-05-17T10:05:57Z"
 ---
 
 ## Ingrediënten

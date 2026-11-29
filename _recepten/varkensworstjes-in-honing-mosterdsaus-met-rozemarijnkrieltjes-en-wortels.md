@@ -6,7 +6,7 @@ porties: 2
 tijd: 40 min
 bord: vlees
 tags: [varken]
-toegevoegd: "2026-10-23T15:31:36Z"
+toegevoegd: "2024-05-04T17:17:23Z"
 ---
 
 ## Ingrediënten

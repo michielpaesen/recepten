@@ -6,7 +6,7 @@ porties: 6
 tijd: 21 min
 bord: lasagne
 tags: [worst]
-toegevoegd: "2026-10-23T15:31:36Z"
+toegevoegd: "2020-08-25T16:45:51Z"
 ---
 
 > Vertaald uit het Engels; Amerikaanse maten omgerekend.

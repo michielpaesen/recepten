@@ -6,7 +6,7 @@ porties: 6-8
 tijd: 10 min + 4 uur opstijven
 bord: baking-zoet
 tags: [bakken]
-toegevoegd: "2026-10-21T05:00:34Z"
+toegevoegd: "2026-07-13T17:09:41Z"
 ---
 
 > ⚠️ **Nakijken voor je begint.** De Facebook-post toont zonder aanmelden alleen de drie ingrediënten (speculoos, yoghurt, slagroom) en "Voorbereiding: 10 minuten". De hoeveelheden kon ik niet opnieuw controleren. **Alle bereidingsstappen hieronder zijn door Claude aangevuld en komen niet uit de post.** Volgens reacties onder de post staat op de foto roomkaas in plaats van slagroom.

@@ -6,7 +6,7 @@ porties: 4
 tijd: 25 min
 bord: noodles
 tags: [noedels, vegan, salade, glutenvrij]
-toegevoegd: "2026-10-20T18:54:10Z"
+toegevoegd: "2017-01-23T21:55:58Z"
 ---
 
 > Vertaald uit het Engels.

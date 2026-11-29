@@ -4,7 +4,7 @@ bron: https://15gram.be/recepten/eenpotspasta-met-kip-pistachenootjes-en-ricotta
 afbeelding: https://image.15gram.be/uploads/recipes/8155_enpotspasta-met-kip-pistachenootjes-en-ricotta_1515663443-1920x1280.jpg
 bord: conchiglie
 tags: [kip]
-toegevoegd: "2026-10-23T15:31:36Z"
+toegevoegd: "2018-02-27T13:28:19Z"
 ---
 
 ## Ingrediënten

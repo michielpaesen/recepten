@@ -6,7 +6,7 @@ porties: 2
 tijd: 15 min
 bord: noodles
 tags: [noedels, kip, teriyaki, hellofresh]
-toegevoegd: "2026-10-20T18:54:10Z"
+toegevoegd: "2023-07-17T07:54:40Z"
 ---
 
 ## Ingrediënten

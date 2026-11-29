@@ -6,7 +6,7 @@ porties: 2
 tijd: 15 min
 bord: pita
 tags: [vlees]
-toegevoegd: "2026-10-23T15:31:36Z"
+toegevoegd: "2025-01-05T20:20:43Z"
 ---
 
 ## Ingrediënten

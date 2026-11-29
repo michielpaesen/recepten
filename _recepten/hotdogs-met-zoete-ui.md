@@ -6,7 +6,7 @@ porties: 4
 tijd: 40 min
 bord: hotdogs
 tags: [worst]
-toegevoegd: "2026-10-23T15:31:36Z"
+toegevoegd: "2024-06-03T17:00:46Z"
 ---
 
 ## Ingrediënten

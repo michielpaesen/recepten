@@ -5,7 +5,7 @@ afbeelding: https://kookmutsjes.com/wp-content/uploads/2020/06/Kip-pesto-wraps-K
 porties: 3
 bord: wraps
 tags: [kip]
-toegevoegd: "2026-10-23T15:31:36Z"
+toegevoegd: "2000-01-01T00:00:00Z"
 ---
 
 ## Ingrediënten

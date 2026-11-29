@@ -5,7 +5,7 @@ afbeelding: https://azestybite.com/wp-content/uploads/2014/08/chicken-pesto-pizz
 porties: 4
 bord: pizza
 tags: [kip]
-toegevoegd: "2026-10-23T15:31:36Z"
+toegevoegd: "2017-01-14T22:53:02Z"
 ---
 
 > Vertaald uit het Engels; Amerikaanse maten omgerekend.

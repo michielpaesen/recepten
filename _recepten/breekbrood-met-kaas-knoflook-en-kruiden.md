@@ -6,7 +6,7 @@ porties: 8
 tijd: 40 min
 bord: brood
 tags: [gehakt]
-toegevoegd: "2026-10-23T15:31:36Z"
+toegevoegd: "2017-09-04T21:32:49Z"
 ---
 
 > Vertaald uit het Engels; Amerikaanse maten omgerekend.

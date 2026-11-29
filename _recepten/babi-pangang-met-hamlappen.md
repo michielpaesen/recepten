@@ -6,7 +6,7 @@ porties: 4
 tijd: 1 uur 15 min
 bord: rijst
 tags: [varken, rijst]
-toegevoegd: "2026-10-26T06:07:16Z"
+toegevoegd: "2000-01-01T00:00:00Z"
 ---
 
 ## Ingrediënten

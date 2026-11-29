@@ -6,7 +6,7 @@ porties: 2
 tijd: 25 min
 bord: ovenschotels
 tags: [ovenschotel, kip]
-toegevoegd: "2026-10-21T05:00:34Z"
+toegevoegd: "2021-09-03T22:28:04Z"
 ---
 
 ## Ingrediënten

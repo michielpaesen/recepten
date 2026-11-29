@@ -6,7 +6,7 @@ porties: 4
 tijd: 30 min
 bord: ravioli
 tags: [gehakt]
-toegevoegd: "2026-10-23T15:31:36Z"
+toegevoegd: "2018-11-18T17:08:31Z"
 ---
 
 > Vertaald uit het Engels; Amerikaanse maten omgerekend.

@@ -6,7 +6,7 @@ porties: 2
 tijd: 15 min
 bord: salade
 tags: [vegetarisch]
-toegevoegd: "2026-10-23T15:31:36Z"
+toegevoegd: "2026-05-23T11:05:36Z"
 ---
 
 ## Ingrediënten

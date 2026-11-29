@@ -4,7 +4,7 @@ bron: https://www.bloglovin.com/blogs/life-by-rosie-3875692/lekker-hapje-met-ser
 afbeelding: https://i.pinimg.com/564x/eb/6a/66/eb6a6677e28d56a393094145281e36de.jpg
 bord: starters
 tags: [ham]
-toegevoegd: "2026-10-23T15:31:36Z"
+toegevoegd: "2017-01-14T22:50:06Z"
 ---
 
 > De site liet het automatisch ophalen niet toe. Klik op de bronlink hieronder voor het volledige recept.

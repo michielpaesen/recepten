@@ -6,7 +6,7 @@ porties: 4
 tijd: 35 min
 bord: rijst
 tags: [rijst, vegetarisch]
-toegevoegd: "2026-10-21T05:00:34Z"
+toegevoegd: "2026-05-26T18:51:20Z"
 ---
 
 ## Ingrediënten

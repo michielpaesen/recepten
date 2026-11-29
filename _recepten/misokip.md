@@ -6,7 +6,7 @@ porties: 5
 tijd: 25 min
 bord: vlees
 tags: [kip, gehakt]
-toegevoegd: "2026-10-23T15:31:36Z"
+toegevoegd: "2018-10-30T14:31:52Z"
 ---
 
 > Vertaald uit het Engels; Amerikaanse maten omgerekend.

@@ -6,7 +6,7 @@ porties: 4
 tijd: 60 min
 bord: ovenschotels
 tags: [ovenschotel, rund, varken]
-toegevoegd: "2026-10-21T05:00:34Z"
+toegevoegd: "2000-01-01T00:00:00Z"
 ---
 
 ## Ingrediënten

@@ -6,7 +6,7 @@ porties: 4
 tijd: 70 min
 bord: ravioli
 tags: [vegetarisch]
-toegevoegd: "2026-10-23T15:31:36Z"
+toegevoegd: "2022-06-12T16:22:11Z"
 ---
 
 > Vertaald uit het Engels; Amerikaanse maten omgerekend.

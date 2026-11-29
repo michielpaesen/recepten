@@ -4,7 +4,7 @@ bron: https://www.keukenliefde.nl/recepten/pasta-gratin-met-pompoen-prei-en-kaas
 afbeelding: https://www.keukenliefde.nl/app/uploads/2020/01/Pasta-gratin-met-pompoen-prei-en-kaassaus-5429.jpg
 bord: pasta-ovenschotel
 tags: [vegetarisch]
-toegevoegd: "2026-10-23T15:31:36Z"
+toegevoegd: "2020-10-22T06:07:49Z"
 ---
 
 ## Ingrediënten

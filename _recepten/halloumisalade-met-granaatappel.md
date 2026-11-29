@@ -6,7 +6,7 @@ porties: 2
 tijd: 25 min
 bord: salade
 tags: [vegetarisch]
-toegevoegd: "2026-10-23T15:31:36Z"
+toegevoegd: "2026-05-17T10:06:11Z"
 ---
 
 > Vertaald uit het Duits.

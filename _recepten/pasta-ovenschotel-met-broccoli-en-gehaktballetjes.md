@@ -4,7 +4,7 @@ bron: https://www.lekkerensimpel.com/pasta-ovenschotel-broccoli-en-gehaktballetj
 afbeelding: https://www.lekkerensimpel.com/wp-content/uploads/2016/08/IMG_8180.jpg
 bord: pasta
 tags: [gehakt]
-toegevoegd: "2026-10-23T15:31:36Z"
+toegevoegd: "2017-10-08T13:27:43Z"
 ---
 
 ## Ingrediënten

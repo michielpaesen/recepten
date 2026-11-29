@@ -6,7 +6,7 @@ porties: 2
 tijd: 50 min
 bord: ovenschotels
 tags: [ovenschotel, vegetarisch]
-toegevoegd: "2026-10-21T05:00:34Z"
+toegevoegd: "2020-05-14T09:20:57Z"
 ---
 
 ## Ingrediënten

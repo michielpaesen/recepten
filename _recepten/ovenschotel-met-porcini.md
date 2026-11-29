@@ -4,7 +4,7 @@ bron: https://15gram.be/recepten/ovenschotel-met-porcini
 afbeelding: https://image.15gram.be/uploads/recipes/245_1445588176-1920x1280.jpg
 bord: pasta
 tags: [vegetarisch]
-toegevoegd: "2026-10-23T15:31:36Z"
+toegevoegd: "2017-09-26T14:17:53Z"
 ---
 
 ## Ingrediënten

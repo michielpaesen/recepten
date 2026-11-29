@@ -5,7 +5,7 @@ afbeelding: https://image.15gram.be/uploads/recipes/1840_glaasje-met-bloemkoolcr
 bord: soep
 tags: ["varken & spek"]
 pin: "475200198174969045"
-toegevoegd: "2026-11-06T16:43:10Z"
+toegevoegd: "2000-01-01T00:00:00Z"
 ---
 
 ## Ingrediënten

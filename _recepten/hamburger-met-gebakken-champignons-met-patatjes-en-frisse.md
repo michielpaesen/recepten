@@ -6,7 +6,7 @@ porties: 2
 tijd: 35 min
 bord: aardappelen
 tags: [ham]
-toegevoegd: "2026-10-23T15:31:36Z"
+toegevoegd: "2024-05-07T17:31:48Z"
 ---
 
 ## Ingrediënten

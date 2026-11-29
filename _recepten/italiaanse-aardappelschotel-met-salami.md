@@ -6,7 +6,7 @@ porties: 2
 tijd: 35 min
 bord: aardappelen
 tags: [worst]
-toegevoegd: "2026-10-23T15:31:36Z"
+toegevoegd: "2024-08-11T16:31:05Z"
 ---
 
 ## Ingrediënten

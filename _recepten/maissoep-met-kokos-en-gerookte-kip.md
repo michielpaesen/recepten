@@ -7,7 +7,7 @@ tijd: "20 min"
 bord: soep
 tags: ["kip"]
 pin: "475200198174452443"
-toegevoegd: "2026-11-06T16:43:10Z"
+toegevoegd: "2000-01-01T00:00:00Z"
 ---
 
 ## Ingrediënten

@@ -5,7 +5,7 @@ afbeelding: https://i.pinimg.com/736x/d6/89/52/d68952847f9bf15b9fa49a9a330dd620.
 tijd: 20 min
 bord: orzogriekse-pasta
 tags: [orzo, salade, vegetarisch, burrata]
-toegevoegd: "2026-10-20T19:06:12Z"
+toegevoegd: "2026-05-09T07:10:43Z"
 ---
 
 > Recept uit de beschrijving van de pin (Facebook-post), vertaald uit het Engels.

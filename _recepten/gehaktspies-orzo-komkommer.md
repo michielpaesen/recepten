@@ -6,7 +6,7 @@ porties: 2
 tijd: 35 min
 bord: orzogriekse-pasta
 tags: [orzo, gehakt, salade]
-toegevoegd: "2026-10-20T19:06:12Z"
+toegevoegd: "2025-06-16T19:56:05Z"
 ---
 
 ## Ingrediënten

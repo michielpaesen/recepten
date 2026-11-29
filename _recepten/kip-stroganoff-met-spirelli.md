@@ -4,7 +4,7 @@ bron: https://15gram.be/recepten/kip-stroganoff-met-spirelli
 afbeelding: https://image.15gram.be/uploads/recipes/8737_kip-stroganoff-met-spirelli_1547979725-1920x1280.jpg
 bord: fusilli
 tags: [kip]
-toegevoegd: "2026-10-23T15:31:36Z"
+toegevoegd: "2021-10-29T22:36:25Z"
 ---
 
 ## Ingrediënten

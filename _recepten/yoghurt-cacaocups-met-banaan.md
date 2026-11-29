@@ -6,7 +6,7 @@ porties: 4-6
 tijd: 10 min + 1 uur vriezen
 bord: desserts
 tags: [vegetarisch, dessert]
-toegevoegd: "2026-10-26T06:07:16Z"
+toegevoegd: "2000-01-01T00:00:00Z"
 ---
 
 > Vertaald uit het Engels; Amerikaanse maten omgerekend. De post bevat enkel de ingrediënten; de bereiding staat alleen in de video (bronlink).

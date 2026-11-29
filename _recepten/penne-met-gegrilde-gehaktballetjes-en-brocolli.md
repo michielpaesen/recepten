@@ -4,7 +4,7 @@ bron: https://15gram.be/recepten/penne-met-gegrilde-gehaktballetjes-en-brocolli
 afbeelding: https://image.15gram.be/uploads/recipes/3498_1445189162-1920x1280.jpg
 bord: penne
 tags: [gehakt]
-toegevoegd: "2026-10-23T15:31:36Z"
+toegevoegd: "2018-12-23T09:35:39Z"
 ---
 
 ## Ingrediënten

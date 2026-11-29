@@ -6,7 +6,7 @@ porties: 4
 tijd: 50 min
 bord: couscous
 tags: [couscous, worst]
-toegevoegd: "2026-10-21T05:00:34Z"
+toegevoegd: "2025-07-27T08:48:32Z"
 ---
 
 ## Ingrediënten

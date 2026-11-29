@@ -5,7 +5,7 @@ afbeelding: https://tastecove.com/wp-content/uploads/2024/09/munil0506_httpss.mj
 tijd: 25 min
 bord: wraps
 tags: [kip, gehakt]
-toegevoegd: "2026-10-23T15:31:36Z"
+toegevoegd: "2024-11-17T11:27:18Z"
 ---
 
 > Vertaald uit het Engels; Amerikaanse maten omgerekend.

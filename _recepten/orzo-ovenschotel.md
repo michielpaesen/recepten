@@ -6,7 +6,7 @@ porties: 4
 tijd: 50 min
 bord: orzogriekse-pasta
 tags: [orzo, vegetarisch, oven]
-toegevoegd: "2026-10-20T19:06:12Z"
+toegevoegd: "2025-01-12T18:06:08Z"
 ---
 
 > Parmezaan bevat dierlijk stremsel; gebruik vegetarische kaas voor een 100% vegetarische versie.

@@ -4,7 +4,7 @@ bron: https://www.avogel.nl/gezonde-recepten/recepten/Hetty/salade-met-brie-en-n
 afbeelding: https://www.avogel.nl/gezonde-recepten/afbeeldingen/puur-e/sla-brie-noten_gr.jpg?m=1558611966
 bord: salade
 tags: [vegetarisch]
-toegevoegd: "2026-10-23T15:31:36Z"
+toegevoegd: "2020-10-18T09:19:10Z"
 ---
 
 ## Ingrediënten

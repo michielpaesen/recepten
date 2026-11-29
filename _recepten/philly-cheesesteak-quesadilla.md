@@ -4,7 +4,7 @@ bron: https://natashaskitchen.com/wprm_print/62385/
 afbeelding: https://i.pinimg.com/564x/50/f7/4b/50f74b85e1784bea127d97badb0e7342.jpg
 bord: wraps
 tags: [rund]
-toegevoegd: "2026-10-23T15:31:36Z"
+toegevoegd: "2023-03-21T16:52:28Z"
 ---
 
 > Vertaald uit het Engels; Amerikaanse maten omgerekend.

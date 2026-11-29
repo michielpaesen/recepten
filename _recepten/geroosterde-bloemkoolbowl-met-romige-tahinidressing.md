@@ -6,7 +6,7 @@ porties: 3-4
 tijd: 50 min
 bord: couscous
 tags: [vegan, vegetarisch, couscous, bowl]
-toegevoegd: "2026-10-26T06:07:16Z"
+toegevoegd: "2000-01-01T00:00:00Z"
 ---
 
 ## Ingrediënten

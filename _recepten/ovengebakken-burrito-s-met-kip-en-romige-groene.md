@@ -6,7 +6,7 @@ porties: 6
 tijd: 30 min
 bord: wraps
 tags: [kip, gehakt]
-toegevoegd: "2026-10-23T15:31:36Z"
+toegevoegd: "2023-12-23T09:42:05Z"
 ---
 
 > Vertaald uit het Engels; Amerikaanse maten omgerekend. De kipvulling is een apart recept op de bronsite.

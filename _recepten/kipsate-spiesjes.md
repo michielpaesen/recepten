@@ -4,7 +4,7 @@ bron: https://moribyan.com/chicken-satay-spring-roll-bowls/
 afbeelding: https://moribyan.com/wp-content/uploads/2022/04/chicken-satay-4-scaled-1.jpg
 bord: rijst
 tags: [rijst, vegetarisch]
-toegevoegd: "2026-10-21T05:00:34Z"
+toegevoegd: "2024-06-03T17:00:11Z"
 ---
 
 > Vertaald uit het Engels. Lekker met rijst en groenten.

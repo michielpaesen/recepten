@@ -6,7 +6,7 @@ porties: 2
 tijd: 15 min
 bord: salade-vegetarische
 tags: [kip]
-toegevoegd: "2026-10-23T15:31:36Z"
+toegevoegd: "2017-12-03T15:28:47Z"
 ---
 
 ## Ingrediënten

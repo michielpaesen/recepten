@@ -7,7 +7,7 @@ tijd: "25 min"
 bord: parelcouscous
 tags: []
 pin: "475200198206021973"
-toegevoegd: "2026-11-06T16:43:10Z"
+toegevoegd: "2026-11-02T16:31:29Z"
 ---
 
 ## Ingrediënten

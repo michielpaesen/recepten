@@ -4,7 +4,7 @@ bron: https://www.stjulian.com/summer-farro-salad/
 afbeelding: https://www.stjulian.com/wp-content/uploads/2020/08/shutterstock_262957706_0-e1770302325744.jpg
 bord: ebly-salade
 tags: [gehakt]
-toegevoegd: "2026-10-23T15:31:36Z"
+toegevoegd: "2020-08-25T07:53:35Z"
 ---
 
 > Vertaald uit het Engels; Amerikaanse maten omgerekend.

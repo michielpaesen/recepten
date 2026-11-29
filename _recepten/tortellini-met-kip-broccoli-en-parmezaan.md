@@ -6,7 +6,7 @@ porties: 4
 tijd: 25 min
 bord: tortellini
 tags: [tortellini, kip, gehakt]
-toegevoegd: "2026-10-21T05:00:34Z"
+toegevoegd: "2025-03-09T10:21:24Z"
 ---
 
 > Vertaald uit het Engels. De pin gaf alleen de ingrediënten; de bereiding is een korte eigen samenvatting.

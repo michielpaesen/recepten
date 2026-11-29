@@ -5,7 +5,7 @@ afbeelding: https://i.pinimg.com/564x/a9/5d/ae/a95dae4489623d42672d8cc3a434fda5.
 tijd: 15 min
 bord: brood
 tags: [vegetarisch]
-toegevoegd: "2026-10-23T15:31:36Z"
+toegevoegd: "2023-06-29T16:14:09Z"
 ---
 
 > Vertaald uit het Engels; Amerikaanse maten omgerekend. De pin bevat enkel de ingrediënten, geen bereiding.

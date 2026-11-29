@@ -4,7 +4,7 @@ bron: https://15gram.be/recepten/penne-met-kip-in-ricottasaus-champignons-en-pre
 afbeelding: https://image.15gram.be/uploads/recipes/5435_1725898911-1920x1280.jpg
 bord: penne
 tags: [kip]
-toegevoegd: "2026-10-23T15:31:36Z"
+toegevoegd: "2000-01-01T00:00:00Z"
 ---
 
 ## Ingrediënten

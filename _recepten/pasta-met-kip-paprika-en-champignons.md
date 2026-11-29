@@ -4,7 +4,7 @@ bron: https://15gram.be/recepten/pasta-met-kip-paprika-en-champignons
 afbeelding: https://image.15gram.be/uploads/recipes/1132_1444746182-1920x1280.jpg
 bord: fettucine
 tags: [kip]
-toegevoegd: "2026-10-23T15:31:36Z"
+toegevoegd: "2018-06-05T15:32:36Z"
 ---
 
 ## Ingrediënten

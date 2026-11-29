@@ -4,7 +4,7 @@ bron: https://www.instagram.com/p/ChMCk5lLaTW/
 afbeelding: /recepten/assets/ig/ChMCk5lLaTW.webp
 bord: starters
 tags: [vegetarisch]
-toegevoegd: "2026-10-26T06:07:16Z"
+toegevoegd: "2000-01-01T00:00:00Z"
 ---
 
 > De post bevat niet de volledige bereiding; die komt van [leukerecepten.nl](https://www.leukerecepten.nl/recepten/bruschetta-met-gegrilde-groenten/).

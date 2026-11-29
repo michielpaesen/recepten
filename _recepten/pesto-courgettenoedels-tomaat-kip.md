@@ -6,7 +6,7 @@ porties: 4
 tijd: 25 min
 bord: noodles
 tags: [groentenoedels, kip, glutenvrij]
-toegevoegd: "2026-10-20T18:54:10Z"
+toegevoegd: "2017-01-14T22:33:01Z"
 ---
 
 > Vertaald uit het Engels. Laat de kip weg voor een vegetarische versie.

@@ -7,7 +7,7 @@ tijd: "60 min"
 bord: baking-zoet
 tags: []
 pin: "475200198167067996"
-toegevoegd: "2026-11-06T16:43:10Z"
+toegevoegd: "2017-01-15T19:27:36Z"
 ---
 
 > Vertaald uit het Engels.

@@ -6,7 +6,7 @@ porties: 4
 tijd: 30 min
 bord: pasta
 tags: [vegetarisch]
-toegevoegd: "2026-10-23T15:31:36Z"
+toegevoegd: "2017-02-05T11:15:17Z"
 ---
 
 > Vertaald uit het Engels; Amerikaanse maten omgerekend.

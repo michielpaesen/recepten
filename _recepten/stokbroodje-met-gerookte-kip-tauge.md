@@ -6,7 +6,7 @@ porties: 2
 tijd: 10 min
 bord: burgers
 tags: [kip]
-toegevoegd: "2026-10-23T15:31:36Z"
+toegevoegd: "2024-06-13T16:26:42Z"
 ---
 
 ## Ingrediënten

@@ -6,7 +6,7 @@ porties: 4
 tijd: 110 min
 bord: salade
 tags: [kip]
-toegevoegd: "2026-10-23T15:31:36Z"
+toegevoegd: "2017-01-15T19:25:30Z"
 ---
 
 > Vertaald uit het Engels; Amerikaanse maten omgerekend.

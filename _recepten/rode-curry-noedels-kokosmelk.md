@@ -6,7 +6,7 @@ porties: 2
 tijd: 20 min
 bord: noodles
 tags: [noedels, kip, curry]
-toegevoegd: "2026-10-20T18:54:10Z"
+toegevoegd: "2024-06-04T09:49:02Z"
 ---
 
 ## Ingrediënten

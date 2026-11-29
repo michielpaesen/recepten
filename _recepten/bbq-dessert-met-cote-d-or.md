@@ -5,7 +5,7 @@ afbeelding: https://anneliesbeleeft.be/wp-content/uploads/2020/05/bbqdessertcote
 tijd: 10 min
 bord: baking-zoet
 tags: [bakken]
-toegevoegd: "2026-10-21T05:00:34Z"
+toegevoegd: "2021-05-28T16:28:19Z"
 ---
 
 ## Ingrediënten

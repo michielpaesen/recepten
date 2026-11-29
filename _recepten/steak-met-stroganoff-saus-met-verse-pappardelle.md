@@ -6,7 +6,7 @@ porties: 2
 tijd: 30 min
 bord: tagliatelle
 tags: [rund]
-toegevoegd: "2026-10-23T15:31:36Z"
+toegevoegd: "2021-04-16T20:07:21Z"
 ---
 
 ## Ingrediënten

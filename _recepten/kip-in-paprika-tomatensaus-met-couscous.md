@@ -6,7 +6,7 @@ porties: 2
 tijd: 30 min
 bord: couscous
 tags: [couscous, kip]
-toegevoegd: "2026-10-21T05:00:34Z"
+toegevoegd: "2024-05-22T17:20:56Z"
 ---
 
 > Tip van de bron: een snuifje cayennepeper of currypoeder in de saus.

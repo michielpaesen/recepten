@@ -4,7 +4,7 @@ bron: https://www.burgertrutjes.nl/kippendijen/
 afbeelding: https://www.burgertrutjes.nl/wp-content/uploads/2020/04/wp-15867584513902561967087090092916-scaled.jpg
 bord: vlees
 tags: [kip]
-toegevoegd: "2026-10-23T15:31:36Z"
+toegevoegd: "2000-01-01T00:00:00Z"
 ---
 
 ## Ingrediënten

@@ -6,7 +6,7 @@ porties: 4
 tijd: 20 min
 bord: tagliatelle
 tags: [vegetarisch]
-toegevoegd: "2026-10-23T15:31:36Z"
+toegevoegd: "2025-10-05T16:31:08Z"
 ---
 
 ## Ingrediënten

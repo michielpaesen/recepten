@@ -4,7 +4,7 @@ bron: https://www.donnahay.com.au/recipes/trending/chicken-and-prosciutto-pasta-
 afbeelding: https://i.pinimg.com/564x/54/e0/39/54e039efa9706ad5ea7a11c380af5242.jpg
 bord: rigatoni
 tags: [kip, gehakt]
-toegevoegd: "2026-10-23T15:31:36Z"
+toegevoegd: "2020-11-09T16:41:41Z"
 ---
 
 > Vertaald uit het Engels; Amerikaanse maten omgerekend.

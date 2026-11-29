@@ -6,7 +6,7 @@ porties: 6
 tijd: 30 min
 bord: baking-hartig
 tags: [gehakt, spek]
-toegevoegd: "2026-10-23T15:31:36Z"
+toegevoegd: "2020-10-18T09:20:24Z"
 ---
 
 > Vertaald uit het Engels; Amerikaanse maten omgerekend.

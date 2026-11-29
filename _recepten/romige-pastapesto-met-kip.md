@@ -6,7 +6,7 @@ porties: 4
 tijd: 40 min
 bord: farfalle
 tags: [kip]
-toegevoegd: "2026-10-23T15:31:36Z"
+toegevoegd: "2021-10-30T08:42:35Z"
 ---
 
 > Vertaald uit het Engels; Amerikaanse maten omgerekend.

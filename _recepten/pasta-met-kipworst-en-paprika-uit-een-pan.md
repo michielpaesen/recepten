@@ -6,7 +6,7 @@ porties: 2
 tijd: 30 min
 bord: fusilli
 tags: [kip]
-toegevoegd: "2026-10-23T15:31:36Z"
+toegevoegd: "2025-06-16T19:55:36Z"
 ---
 
 > Vertaald uit het Engels; Amerikaanse maten omgerekend.

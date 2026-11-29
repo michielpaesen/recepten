@@ -7,6 +7,7 @@ tijd: 60 min
 bord: pasta-ovenschotel
 tags: [vegetarisch, ovenschotel, mozzarella]
 link_id: ZjWTWcvgEa3lYExukdsd
+toegevoegd: "2026-11-29T19:38:52Z"
 ---
 
 ## Ingrediënten

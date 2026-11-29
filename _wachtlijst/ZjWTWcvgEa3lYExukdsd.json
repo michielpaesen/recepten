@@ -1,0 +1,357 @@
+{
+ "soort": "pinterest",
+ "pin": {
+  "id": "475200198206213872",
+  "link": "https://www.leukerecepten.nl/recepten/rigatoni-ovenschotel/",
+  "beschrijving": "Rigatoni ovenschotel",
+  "titel": "",
+  "foto": "https://i.pinimg.com/564x/4b/52/91/4b5291eba65ea5434cbc1c45b4094946.jpg",
+  "rich": {
+   "amp_valid": false,
+   "article": {
+    "date_published": null,
+    "type": "articlemetadata",
+    "id": "257314147087520",
+    "authors": [],
+    "name": "Rigatoni ovenschotel",
+    "description": "Een ovenschotel is altijd handig om te maken wanneer er visite komt. Zo ook deze overheerlijke rigatoni ovenschotel met broccoli!"
+   },
+   "recipe": {
+    "instructions": [],
+    "categorized_ingredients": [
+     {
+      "type": "categorizedingredientsmetadata",
+      "id": "257314149071376",
+      "ingredients": [
+       {
+        "quantity": 600.0,
+        "amt": "600 g",
+        "type": "parsedingredientmetadata",
+        "id": "257314149070560",
+        "unit": "g",
+        "name": "Broccoli"
+       }
+      ],
+      "category": "Groenten"
+     },
+     {
+      "type": "categorizedingredientsmetadata",
+      "id": "257309704743312",
+      "ingredients": [
+       {
+        "quantity": 300.0,
+        "amt": "300 g",
+        "type": "parsedingredientmetadata",
+        "id": "257314149070224",
+        "unit": "g",
+        "name": "Rigatoni pasta"
+       }
+      ],
+      "category": "Pasta en granen"
+     },
+     {
+      "type": "categorizedingredientsmetadata",
+      "id": "257314149058032",
+      "ingredients": [
+       {
+        "quantity": 1.0,
+        "amt": "1",
+        "type": "parsedingredientmetadata",
+        "id": "257314149060384",
+        "unit": null,
+        "name": "Bol mozzarella"
+       }
+      ],
+      "category": "Zuivel"
+     },
+     {
+      "type": "categorizedingredientsmetadata",
+      "id": "257314149069552",
+      "ingredients": [
+       {
+        "quantity": 250.0,
+        "amt": "250 g",
+        "type": "parsedingredientmetadata",
+        "id": "257314149063936",
+        "unit": "g",
+        "name": "R cherrytomaatjes"
+       },
+       {
+        "quantity": 1.0,
+        "amt": "1",
+        "type": "parsedingredientmetadata",
+        "id": "257314149060912",
+        "unit": null,
+        "name": "Eetlepel olijfolie"
+       },
+       {
+        "quantity": 350.0,
+        "amt": "350 g",
+        "type": "parsedingredientmetadata",
+        "id": "257314149067968",
+        "unit": "g",
+        "name": "R gehaktballetjes (vega)"
+       },
+       {
+        "quantity": 100.0,
+        "amt": "100 g",
+        "type": "parsedingredientmetadata",
+        "id": "257314149062448",
+        "unit": "g",
+        "name": "R geraspte kaas"
+       },
+       {
+        "quantity": 720.0,
+        "amt": "720 ml",
+        "type": "parsedingredientmetadata",
+        "id": "257314149069024",
+        "unit": "ml",
+        "name": "Passata (gezeefde tomaten)"
+       },
+       {
+        "quantity": 1.0,
+        "amt": "1",
+        "type": "parsedingredientmetadata",
+        "id": "257314149069264",
+        "unit": null,
+        "name": "Snuf peper en zout"
+       },
+       {
+        "quantity": 3.0,
+        "amt": "3",
+        "type": "parsedingredientmetadata",
+        "id": "257314149068064",
+        "unit": null,
+        "name": "Tenen knoflook"
+       },
+       {
+        "quantity": 2.0,
+        "amt": "2",
+        "type": "parsedingredientmetadata",
+        "id": "257314149071760",
+        "unit": null,
+        "name": "Theelepels italiaanse kruiden"
+       },
+       {
+        "quantity": 1.0,
+        "amt": "1",
+        "type": "parsedingredientmetadata",
+        "id": "257314149069744",
+        "unit": null,
+        "name": "Ui"
+       }
+      ],
+      "category": "Anders"
+     }
+    ],
+    "cook_times": {
+     "cook": {
+      "m": 25
+     },
+     "prep": {
+      "m": 35
+     },
+     "total": {
+      "h": 1
+     }
+    },
+    "diets": [],
+    "servings_summary": {
+     "serves": "4",
+     "summary": "Voor 4 personen"
+    },
+    "additional_data": {},
+    "aggregate_rating": null,
+    "from_aggregated_data": false,
+    "display_cook_time": 3600,
+    "steps": [],
+    "type": "recipemetadata",
+    "id": "257313896300416",
+    "name": "Rigatoni ovenschotel"
+   },
+   "locale": "nl_NL",
+   "apple_touch_icon_images": null,
+   "has_price_drop": false,
+   "link_status": 0,
+   "apple_touch_icon_link": null,
+   "favicon_link": "https://s.pinimg.com/images/default_rich_pin_favicon.png",
+   "canonical_url": null,
+   "amp_url": "",
+   "tracker": null,
+   "type": "richpindataview",
+   "url": "https://www.leukerecepten.nl/recepten/rigatoni-ovenschotel/",
+   "favicon_images": {
+    "orig": "https://s.pinimg.com/images/default_rich_pin_favicon.png"
+   },
+   "title": "Rigatoni ovenschotel",
+   "is_accessible_for_free": null,
+   "site_name": "Leuke Recepten",
+   "id": "cb521f90448615972da240bc52be69c2",
+   "description": "Een ovenschotel is altijd handig om te maken wanneer er visite komt. Zo ook deze overheerlijke rigatoni ovenschotel met broccoli!"
+  },
+  "domein": "leukerecepten.nl"
+ },
+ "bron": {
+  "url": "https://www.leukerecepten.nl/recepten/rigatoni-ovenschotel/",
+  "titel": "Rigatoni ovenschotel",
+  "foto": "https://www.leukerecepten.nl/app/uploads/2026/11/rigatoni-schotel.jpg",
+  "recept": {
+   "@context": "http://schema.org",
+   "@type": "Recipe",
+   "author": {
+    "@type": "Person",
+    "name": "Sandra Waterschoot"
+   },
+   "datePublished": "2026-11-16T22:00:27+01:00",
+   "description": "Deze rigatoni ovenschotel met broccoli, gehaktballetjes en lekker veel kaas is een heerlijke maaltijd uit de oven. De grote pastabuisjes worden gemengd met een tomatensaus, Italiaanse kruiden en cherrytomaatjes. Ik gebruik vegetarische gehaktballetjes en maak de ovenschotel extra smeuïg met twee lagen mozzarella en geraspte kaas. Zo krijg je  van die lange kaasdraden als je de pasta opschept!",
+   "keywords": "Pasta, Vegetarische, Mozzarella, Recepten met tomaat",
+   "image": [
+    "https://www.leukerecepten.nl/app/uploads/2026/11/rigatoni-schotel.jpg",
+    "https://www.leukerecepten.nl/app/uploads/2026/11/rigatoni-schotel-v-.jpg"
+   ],
+   "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "750 kcal energie",
+    "fatContent": "31 g vet",
+    "saturatedFatContent": "14 g waarvan verzadigd",
+    "carbohydrateContent": "77 koolhydraten",
+    "sugarContent": "15 g suiker",
+    "fiberContent": "13 g vezels",
+    "proteinContent": "37 g eiwit",
+    "sodiumContent": "2500 mg zout"
+   },
+   "recipeIngredient": [
+    "300 gr rigatoni pasta",
+    "720 ml passata (gezeefde tomaten) ",
+    "250 gr cherrytomaatjes",
+    "1 ui",
+    "3 tenen knoflook",
+    "350 gr gehaktballetjes (vega) ",
+    "2 theelepels Italiaanse kruiden",
+    "1 bol mozzarella",
+    "1 snuf peper en zout",
+    "100 gr geraspte kaas",
+    "600 gr broccoli",
+    "1 eetlepel olijfolie"
+   ],
+   "name": "Rigatoni ovenschotel",
+   "prepTime": "PT0H35M",
+   "cookTime": "PT0H25M",
+   "totalTime": "PT1H0M",
+   "recipeYield": [
+    "4",
+    "4 personen"
+   ],
+   "recipeCategory": "Hoofdgerechten",
+   "recipeCuisine": "Italiaanse recepten",
+   "suitableForDiet": [
+    "https://schema.org/VegetarianDiet"
+   ],
+   "recipeInstructions": [
+    {
+     "@type": "HowToSection",
+     "name": "Bereiding",
+     "itemListElement": [
+      {
+       "@type": "HowToStep",
+       "name": "Verwarm de oven voor op 200 graden boven- en onderwarmte. Breng een grote pan met water en een snuf zout aan de kook. Kook de rigatoni ongeveer 2 minuten korter dan de aangegeven kooktijd op de verpakking. Giet de pasta daarna af.\n",
+       "text": "Verwarm de oven voor op 200 graden boven- en onderwarmte. Breng een grote pan met water en een snuf zout aan de kook. Kook de rigatoni ongeveer 2 minuten korter dan de aangegeven kooktijd op de verpakking. Giet de pasta daarna af.\n",
+       "url": "https://www.leukerecepten.nl/recepten/rigatoni-ovenschotel/#step_1"
+      },
+      {
+       "@type": "HowToStep",
+       "name": "Snijd ondertussen de broccoli in kleine roosjes. Kook deze in een pan met water in ongeveer 3 tot 4 minuten beetgaar. Giet de broccoli af en laat goed uitlekken, zodat de ovenschotel niet te waterig wordt. Halveer ondertussen de cherrytomaatjes.\n",
+       "text": "Snijd ondertussen de broccoli in kleine roosjes. Kook deze in een pan met water in ongeveer 3 tot 4 minuten beetgaar. Giet de broccoli af en laat goed uitlekken, zodat de ovenschotel niet te waterig wordt. Halveer ondertussen de cherrytomaatjes.\n",
+       "url": "https://www.leukerecepten.nl/recepten/rigatoni-ovenschotel/#step_2"
+      },
+      {
+       "@type": "HowToStep",
+       "name": "Snipper de ui en hak de knoflook fijn. Verhit de olijfolie in een ruime hapjespan en fruit de ui ongeveer 3 minuten tot deze zacht begint te worden. Voeg de knoflook toe en bak nog 1 minuut mee.\n",
+       "text": "Snipper de ui en hak de knoflook fijn. Verhit de olijfolie in een ruime hapjespan en fruit de ui ongeveer 3 minuten tot deze zacht begint te worden. Voeg de knoflook toe en bak nog 1 minuut mee.\n",
+       "url": "https://www.leukerecepten.nl/recepten/rigatoni-ovenschotel/#step_3"
+      },
+      {
+       "@type": "HowToStep",
+       "name": "Voeg de vegetarische gehaktballetjes toe en bak ze een paar minuten mee tot ze lichtbruin zijn. Gebruik je gewone gehaktballetjes van vlees? Bak deze dan iets langer tot ze net gaar zijn.\n",
+       "text": "Voeg de vegetarische gehaktballetjes toe en bak ze een paar minuten mee tot ze lichtbruin zijn. Gebruik je gewone gehaktballetjes van vlees? Bak deze dan iets langer tot ze net gaar zijn.\n",
+       "url": "https://www.leukerecepten.nl/recepten/rigatoni-ovenschotel/#step_4"
+      },
+      {
+       "@type": "HowToStep",
+       "name": "Schenk daarna de passata erbij en voeg de Italiaanse kruiden en een snuf peper en zout toe. Roer goed door en laat de saus ongeveer 5 minuten zachtjes pruttelen.\n",
+       "text": "Schenk daarna de passata erbij en voeg de Italiaanse kruiden en een snuf peper en zout toe. Roer goed door en laat de saus ongeveer 5 minuten zachtjes pruttelen.\n",
+       "url": "https://www.leukerecepten.nl/recepten/rigatoni-ovenschotel/#step_5"
+      },
+      {
+       "@type": "HowToStep",
+       "name": "Voeg de gekookte rigatoni, gehalveerde cherrytomaatjes en voorgekookte broccoli toe aan de tomatensaus en schep alles voorzichtig door elkaar. Zorg dat de pasta goed bedekt is met de saus.\n",
+       "text": "Voeg de gekookte rigatoni, gehalveerde cherrytomaatjes en voorgekookte broccoli toe aan de tomatensaus en schep alles voorzichtig door elkaar. Zorg dat de pasta goed bedekt is met de saus.\n",
+       "url": "https://www.leukerecepten.nl/recepten/rigatoni-ovenschotel/#step_6"
+      },
+      {
+       "@type": "HowToStep",
+       "name": "Vet een ruime ovenschaal licht in. Schep de helft van het pastamengsel in de schaal. Scheur de mozzarella in stukjes en verdeel ongeveer de helft over de pasta. Schep de rest van het pastamengsel erover en verdeel de overige mozzarella over de bovenkant. Bestrooi de rigatoni ovenschotel als laatste met de geraspte kaas.\n",
+       "text": "Vet een ruime ovenschaal licht in. Schep de helft van het pastamengsel in de schaal. Scheur de mozzarella in stukjes en verdeel ongeveer de helft over de pasta. Schep de rest van het pastamengsel erover en verdeel de overige mozzarella over de bovenkant. Bestrooi de rigatoni ovenschotel als laatste met de geraspte kaas.\n",
+       "url": "https://www.leukerecepten.nl/recepten/rigatoni-ovenschotel/#step_7"
+      },
+      {
+       "@type": "HowToStep",
+       "name": "Zet de rigatoni ovenschotel ongeveer 25 minuten in de oven, tot de kaas helemaal gesmolten is en de bovenkant licht goudbruin kleurt. Laat de ovenschotel een paar minuten staan voordat je hem opschept.\n",
+       "text": "Zet de rigatoni ovenschotel ongeveer 25 minuten in de oven, tot de kaas helemaal gesmolten is en de bovenkant licht goudbruin kleurt. Laat de ovenschotel een paar minuten staan voordat je hem opschept.\n",
+       "url": "https://www.leukerecepten.nl/recepten/rigatoni-ovenschotel/#step_8"
+      }
+     ]
+    }
+   ],
+   "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "5",
+    "ratingCount": "2"
+   },
+   "interactionStatistic": {
+    "@type": "InteractionCounter",
+    "interactionType": "https://schema.org/SaveAction",
+    "userInteractionCount": 85
+   },
+   "@id": "https://www.leukerecepten.nl/recepten/rigatoni-ovenschotel/#recipe",
+   "isPartOf": {
+    "@id": "https://www.leukerecepten.nl/recepten/rigatoni-ovenschotel/"
+   },
+   "mainEntityOfPage": "https://www.leukerecepten.nl/recepten/rigatoni-ovenschotel/",
+   "inLanguage": "nl",
+   "mainEntity": {
+    "@type": "FAQPage",
+    "mainEntity": [
+     {
+      "@type": "Question",
+      "name": "Kan ik de rigatoni ovenschotel van tevoren maken?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Ja, dat kan heel goed. Ik maak de ovenschotel dan helemaal klaar, inclusief de kaas, en bewaar hem afgedekt in de koelkast. Haal hem ongeveer 20 minuten voor het bakken uit de koelkast en houd rekening met 5 tot 10 minuten extra oventijd als de schaal nog koud is."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Moet je rigatoni voorkoken voor een ovenschotel?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Ja, ik kook de rigatoni eerst kort voor. Ik houd ongeveer 2 minuten minder aan dan de kooktijd op de verpakking, zodat de pasta tijdens het bakken in de oven niet te zacht wordt."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Kan ik andere groenten gebruiken in deze pasta-ovenschotel?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Ja, je kunt de broccoli bijvoorbeeld vervangen door courgette of spinazie. Courgette zou ik eerst even meebakken met de ui en knoflook en spinazie kort laten slinken voordat je de pasta toevoegt."
+      }
+     }
+    ]
+   }
+  },
+  "tekst": "Rigatoni ovenschotel - Heerlijk pasta recept uit de oven - Leuke Recepten\n Ga naar de inhoud\n Ga naar de hoofdnavigatie\n Recept opslaan\n Al\n 85\n keer\n opgeslagen\n Inplannen\n Rigatoni ovenschotel \n Gemaakt door\n Sandra Waterschoot\n Scroll naar Recept\n Beoordeling: 5 van 5 sterren\n 5 / 2 stemmen\n Deze rigatoni ovenschotel met broccoli, gehaktballetjes en lekker veel kaas is een heerlijke maaltijd uit de oven. De grote pastabuisjes worden gemengd met een tomatensaus, Italiaanse kruiden en cherrytomaatjes. Ik gebruik vegetarische gehaktballetjes en maak de ovenschotel extra smeuïg met twee lagen mozzarella en geraspte kaas. Zo krijg je van die lange kaasdraden als je de pasta opschept!\n 35 M + 25 M oventijd\n De moeilijkheidsgraad van dit receptuur is:\n gemiddeld.\n Vegetarisch recept\n Gepost op 16 nov 2026\nRigatoni recept uit de oven\nRigatoni is een van mijn favoriete pastasoorten. Het lijkt op penne, maar de buisjes zijn wat groter en breder. Door de ribbels aan de buitenkant blijft de tomatensaus er goed aan hangen en komt er ook wat saus in de buisjes terecht. Rigatoni heeft meestal een kooktijd van ongeveer 11 tot 13 minuten, afhankelijk van het merk. Voor deze rigatoni ovenschotel kook ik de pasta iets korter, omdat hij nog verder gaart in de oven. Ik gebruikte rigatoni ook al in mijn pasta vodka, een ander lekker pastagerecht met veel smaak. \nTip: voor voor wat extra pit een halve theelepel cayennepeper toe aan de saus of wat gedroogde chilivlokken. \nPerfecte rigatoni ovenschotel voor visite\nDeze rigatoni ovenschotel maakte ik toen mijn zus en haar man bij ons kwamen eten. Ik vind ovenschotels ideaal als ik visite krijg, omdat ik ze makkelijk van tevoren kan voorbereiden. Dan hoef ik de schaal alleen nog maar in de oven te schuiven. Ik gebruikte vegetarische gehaktballetjes en ze proefden niet eens dat er geen vlees in zat! Verder voegde ik lekker veel broccoli toe, want dat doet het altijd goed in een ovenschotel. En met de kaas was ik ook niet zuinig. Ik verdeelde de mozzarella tussen twee lagen pasta én bovenop, samen met de geraspte kaas. Zo krijg je van die heerlijke cheese pulls bij het opscheppen.\nServeer met:\nHapjes en snacks\n Bruschetta: klassiek Italiaans recept\nVoorgerechten\n Courgette carpaccio\nNagerechten\n Citroen panna cotta\n Ingrediënten: Rigatoni ovenschotel\n Minder porties\nVoor\n personen\n Meer porties\n 300\n gr\n rigatoni pasta\n 720\n ml\n passata\n ( gezeefde tomaten )\n 250\n gr\n cherrytomaatjes\n 1\n ui\n 3\n tenen\n knoflook\n 350\n gr\n gehaktballetjes\n ( vega )\n 2\n theelepels\n Italiaanse kruiden\n 1\n bol\n mozzarella\n 1\n snuf\n peper en zout\n 100\n gr\n geraspte kaas\n 600\n gr\n broccoli\n 1\n eetlepel\n olijfolie\n Merknamen in de ingrediëntenlijst kunnen het gevolg zijn van een betaalde samenwerking. Sommige\n linkjes\n op\n deze pagina kunnen affiliate links zijn.\n Lees meer: disclaimer.\nKookstand\n Zet de kookstand aan zodat je scherm niet uit gaat tijdens het koken.\n De kookstand aanzetten zodat je scherm niet uit gaat tijdens het koken wordt niet ondersteund.\n Probeer een andere browser zoals Google Chrome.\n Kookstand aanzetten\n Raak dit recept niet kwijt!\n Recept opslaan\nBewaar in je LeukeRecepten account\nOf deel via:\n Whatsapp\n Whatsapp\n Facebook\n Facebook\n Pinterest\n Pinterest\n Print recept\n Alles\n Zonder afbeeldingen\n Alleen ingrediënten\n Print\n Bereiding: Rigatoni ovenschotel\nVerwarm de oven voor op 200 graden boven- en onderwarmte. Breng een grote pan met water en een snuf zout aan de kook. Kook de rigatoni ongeveer 2 minuten korter dan de aangegeven kooktijd op de verpakking. Giet de pasta daarna af.\nSnijd ondertussen de broccoli in kleine roosjes. Kook deze in een pan met water in ongeveer 3 tot 4 minuten beetgaar. Giet de broccoli af en laat goed uitlekken, zodat de ovenschotel niet te waterig wordt. Halveer ondertussen de cherrytomaatjes.\nSnipper de ui en hak de knoflook fijn. Verhit de olijfolie in een ruime hapjespan en fruit de ui ongeveer 3 minuten tot deze zacht begint te worden. Voeg de knoflook toe en bak nog 1 minuut mee.\nVoeg de vegetarische gehaktballetjes toe en bak ze een paar minuten mee tot ze lichtbruin zijn. Gebruik je gewone gehaktballetjes van vlees? Bak deze dan iets langer tot ze net gaar zijn.\nSchenk daarna de passata erbij en voeg de Italiaanse kruiden en een snuf peper en zout toe. Roer goed door en laat de saus ongeveer 5 minuten zachtjes pruttelen.\nVoeg de gekookte rigatoni, gehalveerde cherrytomaatjes en voorgekookte broccoli toe aan de tomatensaus en schep alles voorzichtig door elkaar. Zorg dat de pasta goed bedekt is met de saus.\nVet een ruime ovenschaal licht in. Schep de helft van het pastamengsel in de schaal. Scheur de mozzarella in stukjes en verdeel ongeveer de helft over de pasta. Schep de rest van het pastamengsel erover en verdeel de overige mozzarella over de bovenkant. Bestrooi de rigatoni ovenschotel als laatste met de geraspte kaas.\nZet de rigatoni ovenschotel ongeveer 25 minuten in de oven, tot de kaas helemaal gesmolten is en de bovenkant licht goudbruin kleurt. Laat de ovenschotel een paar minuten staan voordat je hem opschept.\nTips\n Kan ik de rigatoni ovenschotel van tevoren maken?\nJa, dat kan heel goed. Ik maak de ovenschotel dan helemaal klaar, inclusief de kaas, en bewaar hem afgedekt in de koelkast. Haal hem ongeveer 20 minuten voor het bakken uit de koelkast en houd rekening met 5 tot 10 minuten extra oventijd als de schaal nog koud is.\n Moet je rigatoni voorkoken voor een ovenschotel?\nJa, ik kook de rigatoni eerst kort voor. Ik houd ongeveer 2 minuten minder aan dan de kooktijd op de verpakking, zodat de pasta tijdens het bakken in de oven niet te zacht wordt.\n Kan ik andere groenten gebruiken in deze pasta-ovenschotel?\nJa, je kunt de broccoli bijvoorbeeld vervangen door courgette of spinazie. Courgette zou ik eerst even meebakken met de ui en knoflook en spinazie kort laten slinken voordat je de pasta toevoegt.\nHandig bij dit recept\n ↻ Refresh\nBeoordelingen\nHeeft het gesmaakt? \n Dit recept krijgt een score van\n 5 van de 5\n sterren\n Op basis van\n 2\n reviews\nLaat een\n beoordeling achter.\nDoor het invullen van bovenstaande velden geef je toestemming om je reactie openbaar te\n tonen.\n Je reactie wordt\n beoordeeld door de redactie en kan, indien nodig, worden gebruikt om het recept te verbeteren.\nReviews\nJanneke - \n22 november 2026\nWe hebben gesmuld van dit recept! En makkelijk te maken\nGerdien - \n21 november 2026\nMakkelijk en lekker! Ik heb er blokjes courgette in gedaan ipv cherrytomaatjes,. En omdat wij juist niet van die kaas-draden houden, heb ik er geraspte kaas overheen gedaan ipv mozzarella erdoor/erover en dat was ook prima. Voor herhaling vatbaar!\nAntwoord van Marlon - LeukeRecepten\nWat leuk om te horen dat je je eigen draai aan het recept hebt gegeven en het zo lekker smaakte!\nVoedingswaarden per persoon/stuk\n kcal 750\n vet 31 gr\n verzadigd vet 14 gr\n koolhydraten 77 gr\n w.v. suikers 15 gr\n vezels 13 gr\n eiwit 37 gr\n zout 2,5 gr\n Hoofdgerechten\n Vegetarische recepten\n Italiaanse recepten\n Pasta recepten\n Gemaakt door\n Sandra Waterschoot\nMet liefde gekookt en uiteraard geproefd door Sandra, oprichtster van LeukeRecepten. Kookt het liefst makkelijk en snel, maar wel met een leuke twist. Geen gekke ingrediënten of moeilijke technieken! Ovenschotels zijn mijn specialiteit!\nMet liefde gekookt en uiteraard geproefd door Sandra, oprichtster van LeukeRecepten. Kookt het liefst makkelijk en snel, maar wel met een leuke twist. Geen gekke ingrediënten of moeilijke technieken! Ovenschotels zijn mijn specialiteit!\n Ook lekker\n Recept opslaan\n Snelle gnocchi ovenschotel in 5 minuten\n 5 M + 25 M oventijd\n Recept opslaan\n Macaroni ovenschotel\n 35 M + 35 M oventijd\n Recept opslaan\n Orzo ovenschotel\n 25 M + 25 M oventijd\n Meer over\n ons\nTip: maak een gratis account aan voor vele\n extra’s:\n Sla al je favoriete recepten op in eigen collecties\n Maak een eigen eetplanning voor elke week\n Krijg persoonlijke recepten op basis van jouw voorkeuren\n Maak eigen notities bij recepten\n Krijg hulp in je keuken van Pepper, onze AI-assistent\n Welkom op LeukeRecepten\nWelkom op de grootste foodblog van Nederland sinds 2011! Hier vind je lekkere, snelle en makkelijke recepten, stap voor stap uitgelegd door Sandra. Alle recepten zijn met veel liefde bereid en geproefd zodat je altijd een betrouwbaar recept hebt dat klopt. Of je nu een student bent of een gezin met kinderen, bij ons vind je altijd de perfecte maaltijd. En ik probeer met weinig ingrediënten en tijd iets lekkers op tafel te toveren. LeukeRecepten in de media. Mijn missie: plezier in de keuken & genieten aan tafel! Groetjes Sandra\n Lees meer over ons\n 12 x stoofschotels\nIn dit overzicht vind je mijn favoriete stoofschotels. Van klassiekers zoals hachee, goulash en boeuf bourguignon tot vegetarische stoofgerechten met paddenstoelen, pompoen of andere groenten.\n Bekijk recepten\nNieuwe blogs\n Recept opslaan\n 20 x Kerst dessert\n Recept opslaan\n 12 x bakrecepten voor Kerst\n Recept opslaan\n 16 x salade recepten: verrassend lekker\n Alle blogs\n De ideale snijplank zonder microplastics\nDeze snijplanken van Bitbybit zijn van biologisch afbreekbaar materiaal, die ook nog eens gewoon in de vaatwasser kan. Met mijn code SANDRA10 krijg je nu 10% korting op een BitByBit snijplank. #aff\n Bekijk en bestel\nPopulair\n Pasta recepten\n Kerstrecepten 2026\n Sinterklaas recepten\n Stamppot recepten\n Recepten in 20 minuten\n Stoofschotels\n Recepten index\n Inloggen of account aanmaken\nMet een gratis account kun je favorieten opslaan en collecties aanmaken.\n Inloggen of registreren\nNieuwste Recepten\n Recept opslaan\n Sticky toffee pudding\n Recept opslaan\n Kerstcocktail\n Recept opslaan\n Steak tartaar\n Recept opslaan\n Mini pavlova met kersen\n Recept opslaan\n Stoofperen maken\n Recept opslaan\n Aardappelgratin recept\n Recepten in de AH bonus \nGoedkoop koken met de AH bonus? Ontdek elke week lekkere recepten met aanbiedingen uit de AH folder van deze week.\n Koken met aanbiedingen\n Wat eten we vandaag?\n Eetplanning voor maandag t/m zondag!\n Menu van deze week\n Top Recepten\n Recept opslaan\n Pannenkoeken: het beste basis recept\n Recept opslaan\n Poké bowl recept\n Recept opslaan\n Pasta carbonara: romige klassieker\n Recept opslaan\n Chili con carne\n Recept opslaan\n Pompoensoep\n Recept opslaan\n Hollands pannetje met jachtsaus\n Herfst recepten\n Van paddenstoelen, rode kool en pompoen tot braam en peer: proef de herfst met de lekkerste herfstrecepten. Maak de recepten makkelijk en snel zelf en geniet van een heerlijke kom paddenstoelensoep, ovenschotel of een quiche met pompoen bijvoorbeeld.\n Recept opslaan\n Appelkruimeltaart\n 30 M + 40 M oventijd + 30 M wachttijd\n Recept opslaan\n Paddenstoelen risotto\n 40 M \n Recept opslaan\n Pompoensoep\n 10 M + 30 M kooktijd\n Meer Herfstrecepten\n Maak een gratis LeukeRecepten account aan en:\nBewaar al je favoriete recepten\nMaak elke week een eetplanning\nKrijg persoonlijke recept suggesties\nMaak eigen notities\nKookhulp van onze AI chatbot\nOf log in op je bestaande account:\n Maak account / log in\nInplannen\nRigatoni ovenschotel\nLaden…\n Vorige week\n Volgende week\nKies een dag. Het recept komt op de eerste vrije plek.\n Deze dag is vol"
+ },
+ "id": "ZjWTWcvgEa3lYExukdsd",
+ "url": "https://pin.it/216U0tfsO",
+ "opgehaald": "2026-11-29T00:47:45+00:00"
+}

@@ -7,6 +7,7 @@ tijd: 45 min
 bord: one-pan
 tags: [kip, feta, oven]
 link_id: cMGVYgRXOIzEid8ioA2x
+toegevoegd: "2026-11-28T19:39:31Z"
 ---
 
 ## Ingrediënten

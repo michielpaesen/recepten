@@ -7,6 +7,7 @@ tijd: 45 min
 bord: gevulde-paprikas
 tags: [orzo, vegetarisch, feta, oven]
 link_id: UvvBmQJBWUMS47slfKxg
+toegevoegd: "2026-11-28T19:39:31Z"
 ---
 
 ## Ingrediënten

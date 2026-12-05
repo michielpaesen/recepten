@@ -1,0 +1,519 @@
+{
+ "soort": "pinterest",
+ "pin": {
+  "id": "475200198206260989",
+  "link": "https://www.happyveggiekitchen.com/tomato-mascarpone-one-pot-pasta/",
+  "beschrijving": "This one pot pasta has a luxurious tomato and mascarpone sauce, spinach and fresh basil. A 30 minute vegetarian dinner- perfect for #meatlessmonday",
+  "titel": "",
+  "foto": "https://i.pinimg.com/564x/fd/15/f5/fd15f5593f73f9b2de0b7ccde6fbdc83.jpg",
+  "rich": {
+   "type": "richpindataview",
+   "canonical_url": null,
+   "tracker": null,
+   "description": "A quick and easy one pot pasta. Packed with nutritious greens and a thick, luxurious tomato &amp; mascarpone sauce. Excellent midweek dinner!",
+   "title": "One Pot Pasta with Tomato &amp; Mascarpone Sauce",
+   "id": "e2ef7c4197e0be972a421383b1623173",
+   "recipe": {
+    "categorized_ingredients": [
+     {
+      "ingredients": [
+       {
+        "quantity": 3.0,
+        "type": "parsedingredientmetadata",
+        "name": "Basil, fresh",
+        "id": "261316764623616",
+        "amt": "3 handfuls",
+        "unit": "handfuls"
+       },
+       {
+        "quantity": 5.0,
+        "type": "parsedingredientmetadata",
+        "name": "Garlic cloves",
+        "id": "261316764622272",
+        "amt": "5",
+        "unit": null
+       },
+       {
+        "quantity": 1.0,
+        "type": "parsedingredientmetadata",
+        "name": "Italian herbs, dried",
+        "id": "261316764618048",
+        "amt": "1 tbsp",
+        "unit": "tbsp"
+       },
+       {
+        "quantity": 1.0,
+        "type": "parsedingredientmetadata",
+        "name": "Red onion, medium",
+        "id": "261319565971088",
+        "amt": "1",
+        "unit": null
+       },
+       {
+        "quantity": 250.0,
+        "type": "parsedingredientmetadata",
+        "name": "Spinach, fresh",
+        "id": "261312566345360",
+        "amt": "250 g",
+        "unit": "g"
+       },
+       {
+        "quantity": 2.0,
+        "type": "parsedingredientmetadata",
+        "name": "Tomatoes",
+        "id": "261312566344352",
+        "amt": "2 cans",
+        "unit": "cans"
+       }
+      ],
+      "type": "categorizedingredientsmetadata",
+      "id": "261316764615936",
+      "category": "Groenten"
+     },
+     {
+      "ingredients": [
+       {
+        "quantity": 140.0,
+        "type": "parsedingredientmetadata",
+        "name": "Tomato paste/puree",
+        "id": "261312566333216",
+        "amt": "140 g",
+        "unit": "g"
+       }
+      ],
+      "type": "categorizedingredientsmetadata",
+      "id": "261316764615072",
+      "category": "Ingeblikt voedsel"
+     },
+     {
+      "ingredients": [
+       {
+        "quantity": 1.0,
+        "type": "parsedingredientmetadata",
+        "name": "Balsamic vinegar",
+        "id": "261312566335232",
+        "amt": "1 tbsp",
+        "unit": "tbsp"
+       }
+      ],
+      "type": "categorizedingredientsmetadata",
+      "id": "261316764618288",
+      "category": "Specerijen"
+     },
+     {
+      "ingredients": [
+       {
+        "quantity": 500.0,
+        "type": "parsedingredientmetadata",
+        "name": "Fusilli, dried",
+        "id": "261312566343872",
+        "amt": "500 g",
+        "unit": "g"
+       }
+      ],
+      "type": "categorizedingredientsmetadata",
+      "id": "261312566333744",
+      "category": "Pasta en granen"
+     },
+     {
+      "ingredients": [
+       {
+        "quantity": 2.0,
+        "type": "parsedingredientmetadata",
+        "name": "Salt",
+        "id": "261312566345600",
+        "amt": "2 tsp",
+        "unit": "tsp"
+       }
+      ],
+      "type": "categorizedingredientsmetadata",
+      "id": "261312566335712",
+      "category": "Bakken en specerijen"
+     },
+     {
+      "ingredients": [
+       {
+        "quantity": 1.0,
+        "type": "parsedingredientmetadata",
+        "name": "Olive oil",
+        "id": "261316753974400",
+        "amt": "1 tbsp",
+        "unit": "tbsp"
+       }
+      ],
+      "type": "categorizedingredientsmetadata",
+      "id": "261312566339696",
+      "category": "Olie en azijn"
+     },
+     {
+      "ingredients": [
+       {
+        "quantity": 30.0,
+        "type": "parsedingredientmetadata",
+        "name": "Butter",
+        "id": "261316753977664",
+        "amt": "30 g",
+        "unit": "g"
+       },
+       {
+        "quantity": 3.0,
+        "type": "parsedingredientmetadata",
+        "name": "Mascarpone",
+        "id": "261316753975120",
+        "amt": "3 heaping spoonfuls",
+        "unit": "heaping spoonfuls"
+       }
+      ],
+      "type": "categorizedingredientsmetadata",
+      "id": "261312566333168",
+      "category": "Zuivel"
+     },
+     {
+      "ingredients": [
+       {
+        "quantity": 950.0,
+        "type": "parsedingredientmetadata",
+        "name": "Water",
+        "id": "261316753968736",
+        "amt": "950 ml",
+        "unit": "ml"
+       }
+      ],
+      "type": "categorizedingredientsmetadata",
+      "id": "261316753978240",
+      "category": "Vloeistoffen"
+     }
+    ],
+    "cook_times": {
+     "cook": {
+      "m": 20
+     },
+     "prep": {
+      "m": 10
+     },
+     "total": {
+      "m": 30
+     }
+    },
+    "type": "recipemetadata",
+    "instructions": [],
+    "additional_data": {},
+    "name": "One Pot Pasta with Tomato &amp; Mascarpone Sauce",
+    "display_cook_time": 1800,
+    "diets": [
+     "Vegetarian"
+    ],
+    "steps": [],
+    "aggregate_rating": {
+     "type": "aggregateratingmetadata",
+     "rating_count": 329,
+     "name": null,
+     "rating_distribution": [],
+     "rating_value": "4.7",
+     "review_count": 26,
+     "id": "261316764628128"
+    },
+    "servings_summary": {
+     "serves": "5",
+     "summary": "Voor 5 personen"
+    },
+    "id": "261316764623712",
+    "from_aggregated_data": false
+   },
+   "article": {
+    "authors": [
+     {
+      "type": "personmetadata",
+      "name": "Christine Melanson",
+      "id": "261316753980160"
+     }
+    ],
+    "type": "articlemetadata",
+    "date_published": "Sat, 24 Jan 2015 00:00:00 +0000",
+    "description": "A quick and easy one pot pasta. Packed with nutritious greens and a thick, luxurious tomato &amp; mascarpone sauce. Excellent midweek dinner!",
+    "name": "One Pot Pasta with Tomato &amp; Mascarpone Sauce",
+    "id": "261316764619104"
+   },
+   "amp_url": "",
+   "has_price_drop": false,
+   "site_name": "Happy Veggie Kitchen",
+   "is_accessible_for_free": null,
+   "amp_valid": false,
+   "locale": "en",
+   "favicon_images": {
+    "orig": "https://s.pinimg.com/images/default_rich_pin_favicon.png"
+   },
+   "url": "https://www.happyveggiekitchen.com/tomato-mascarpone-one-pot-pasta/",
+   "apple_touch_icon_images": null,
+   "aggregate_rating": {
+    "type": "aggregateratingmetadata",
+    "rating_count": 329,
+    "name": null,
+    "rating_distribution": [],
+    "rating_value": "4.7",
+    "review_count": 26,
+    "id": "261316764628128"
+   },
+   "apple_touch_icon_link": null,
+   "link_status": 0,
+   "favicon_link": "https://s.pinimg.com/images/default_rich_pin_favicon.png"
+  },
+  "domein": "happyveggiekitchen.com"
+ },
+ "bron": {
+  "url": "https://www.happyveggiekitchen.com/tomato-mascarpone-one-pot-pasta/",
+  "titel": "One Pot Pasta with Tomato & Mascarpone Sauce",
+  "foto": "https://www.happyveggiekitchen.com/wp-content/uploads/2023/02/Tomato-Mascarpone-Pasta24.jpg",
+  "recept": {
+   "@type": "Recipe",
+   "name": "One Pot Pasta with Tomato & Mascarpone Sauce",
+   "author": {
+    "@type": "Person",
+    "name": "Christine Melanson"
+   },
+   "description": "A quick and easy one pot pasta packed with nutritious greens and a thick, luxurious tomato &amp; mascarpone sauce. Excellent midweek dinner!",
+   "datePublished": "2015-01-24T18:30:02+00:00",
+   "image": [
+    "https://www.happyveggiekitchen.com/wp-content/uploads/2023/02/Tomato-Mascarpone-Pasta24.jpg",
+    "https://www.happyveggiekitchen.com/wp-content/uploads/2023/02/Tomato-Mascarpone-Pasta24-500x500.jpg",
+    "https://www.happyveggiekitchen.com/wp-content/uploads/2023/02/Tomato-Mascarpone-Pasta24-500x375.jpg",
+    "https://www.happyveggiekitchen.com/wp-content/uploads/2023/02/Tomato-Mascarpone-Pasta24-480x270.jpg"
+   ],
+   "recipeYield": [
+    "5",
+    "5 portions"
+   ],
+   "prepTime": "PT10M",
+   "cookTime": "PT20M",
+   "totalTime": "PT30M",
+   "recipeIngredient": [
+    "500 g dried fusilli",
+    "1 Tbsp Olive oil",
+    "1 medium red onion (chopped (you can also use 1/2 of a large one or a couple of shallots))",
+    "5 garlic cloves (crushed)",
+    "1 Tbsp dried Italian herbs",
+    "2 tsp salt",
+    "2 cans chopped tomatoes (400g / 14oz cans -I like to use one can of cherry tomatoes + one can of regular chopped tomatoes)",
+    "140 g tomato paste/puree (you may want more or less depending on how watery your canned tomatoes are )",
+    "1 Tbsp balsamic vinegar",
+    "950 ml boiling water (or vegetable stock - see notes)",
+    "A few handfuls of fresh basil",
+    "250 g fresh spinach (try adding some rocket/arugula too!)",
+    "30 g butter (you can use up to double this amount for extra richness if you like)",
+    "3 heaping spoonfuls of mascarpone"
+   ],
+   "recipeInstructions": [
+    {
+     "@type": "HowToStep",
+     "text": "In a large pot, heat some olive oil and gently saute your onions until soft.",
+     "name": "In a large pot, heat some olive oil and gently saute your onions until soft.",
+     "url": "https://www.happyveggiekitchen.com/tomato-mascarpone-one-pot-pasta/#wprm-recipe-11238-step-0-0",
+     "image": "https://www.happyveggiekitchen.com/wp-content/uploads/2023/02/5F9A2191.jpg"
+    },
+    {
+     "@type": "HowToStep",
+     "text": "Add the garlic and herbs, and saute on a very low heat for a further 1-2 minutes until fragrant.",
+     "name": "Add the garlic and herbs, and saute on a very low heat for a further 1-2 minutes until fragrant.",
+     "url": "https://www.happyveggiekitchen.com/tomato-mascarpone-one-pot-pasta/#wprm-recipe-11238-step-0-1",
+     "image": "https://www.happyveggiekitchen.com/wp-content/uploads/2023/02/5F9A2203.jpg"
+    },
+    {
+     "@type": "HowToStep",
+     "text": "Add the canned tomatoes, tomato paste, salt and balsamic vinegar. Cook for 5 minutes, until bubbling.",
+     "name": "Add the canned tomatoes, tomato paste, salt and balsamic vinegar. Cook for 5 minutes, until bubbling.",
+     "url": "https://www.happyveggiekitchen.com/tomato-mascarpone-one-pot-pasta/#wprm-recipe-11238-step-0-2",
+     "image": "https://www.happyveggiekitchen.com/wp-content/uploads/2023/02/5F9A2215.jpg"
+    },
+    {
+     "@type": "HowToStep",
+     "text": "Now add the fusilli along with the boiling water. The sauce will be very watery and runny but don't worry- the pasta will absorb all the excess water as it cooks.",
+     "name": "Now add the fusilli along with the boiling water. The sauce will be very watery and runny but don't worry- the pasta will absorb all the excess water as it cooks.",
+     "url": "https://www.happyveggiekitchen.com/tomato-mascarpone-one-pot-pasta/#wprm-recipe-11238-step-0-3",
+     "image": "https://www.happyveggiekitchen.com/wp-content/uploads/2023/06/Tomato-Mascarpone-Pasta7.jpg"
+    },
+    {
+     "@type": "HowToStep",
+     "text": "Bring to the boil, and then simmer for 10 to 12 minutes, stirring often, until the pasta has cooked and the sauce has thickened back up. If it goes too dry, add some more water. It's hard to say how much you'll need because some pasta brands are thicker than others.",
+     "name": "Bring to the boil, and then simmer for 10 to 12 minutes, stirring often, until the pasta has cooked and the sauce has thickened back up. If it goes too dry, add some more water. It's hard to say how much you'll need because some pasta brands are thicker than others.",
+     "url": "https://www.happyveggiekitchen.com/tomato-mascarpone-one-pot-pasta/#wprm-recipe-11238-step-0-4",
+     "image": "https://www.happyveggiekitchen.com/wp-content/uploads/2023/02/5F9A2427.jpg"
+    },
+    {
+     "@type": "HowToStep",
+     "text": "Now add the spinach, basil and butter, and stir over a low heat until it's cooked down.",
+     "name": "Now add the spinach, basil and butter, and stir over a low heat until it's cooked down.",
+     "url": "https://www.happyveggiekitchen.com/tomato-mascarpone-one-pot-pasta/#wprm-recipe-11238-step-0-5",
+     "image": "https://www.happyveggiekitchen.com/wp-content/uploads/2023/02/5F9A2539.jpg"
+    },
+    {
+     "@type": "HowToStep",
+     "text": "Finally, stir in the mascarpone until melted. You should have a deliciously thick, creamy sauce.",
+     "name": "Finally, stir in the mascarpone until melted. You should have a deliciously thick, creamy sauce.",
+     "url": "https://www.happyveggiekitchen.com/tomato-mascarpone-one-pot-pasta/#wprm-recipe-11238-step-0-6",
+     "image": "https://www.happyveggiekitchen.com/wp-content/uploads/2023/02/5F9A2602.jpg"
+    },
+    {
+     "@type": "HowToStep",
+     "text": "Serve immediately.",
+     "name": "Serve immediately.",
+     "url": "https://www.happyveggiekitchen.com/tomato-mascarpone-one-pot-pasta/#wprm-recipe-11238-step-0-7",
+     "image": "https://www.happyveggiekitchen.com/wp-content/uploads/2023/02/5F9A2934.jpg"
+    }
+   ],
+   "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.66",
+    "ratingCount": "329",
+    "reviewCount": "26"
+   },
+   "review": [
+    {
+     "@type": "Review",
+     "reviewRating": {
+      "@type": "Rating",
+      "ratingValue": "5"
+     },
+     "reviewBody": "Thank you so much for sharing  your recipe, it turned put really easy to cook with handy ingredients and everyone loved it ! Bless you ✨",
+     "author": {
+      "@type": "Person",
+      "name": "Dani"
+     },
+     "datePublished": "2024-02-21"
+    },
+    {
+     "@type": "Review",
+     "reviewRating": {
+      "@type": "Rating",
+      "ratingValue": "3"
+     },
+     "reviewBody": "Tastes delicious however some of the instructions are missing - no mention of when to add mascarpone spinach or butter! So I made it up……",
+     "author": {
+      "@type": "Person",
+      "name": "Amanda Glen"
+     },
+     "datePublished": "2023-04-08"
+    },
+    {
+     "@type": "Review",
+     "reviewRating": {
+      "@type": "Rating",
+      "ratingValue": "5"
+     },
+     "reviewBody": "I’m making this for a cooking competition in class, it’s so delicious!!!",
+     "author": {
+      "@type": "Person",
+      "name": "Hejedhndnsnn"
+     },
+     "datePublished": "2022-12-15"
+    },
+    {
+     "@type": "Review",
+     "reviewRating": {
+      "@type": "Rating",
+      "ratingValue": "5"
+     },
+     "reviewBody": "I used this recipe tonight and ohhh my days!  This recipe was absolutely delicious, no need for me to be buying the shop bought stuff again! I will definitely be booking marking. Thank You very much",
+     "author": {
+      "@type": "Person",
+      "name": "Danielle"
+     },
+     "datePublished": "2022-02-07"
+    },
+    {
+     "@type": "Review",
+     "reviewRating": {
+      "@type": "Rating",
+      "ratingValue": "5"
+     },
+     "reviewBody": "Love this recipe, thank you so much! Made it last week and remade it this week to check I didn't just fluke it! We've used tagliatelle instead and it works well too.",
+     "author": {
+      "@type": "Person",
+      "name": "Becky"
+     },
+     "datePublished": "2022-02-01"
+    },
+    {
+     "@type": "Review",
+     "reviewRating": {
+      "@type": "Rating",
+      "ratingValue": "5"
+     },
+     "reviewBody": "Love this recipe I added carrots celery courgette and mushrooms just to get some veggies into the kids so tasty 😋 thank you. \r\nI also tried it warmed up but It wasn’t as nice do you have any advice on how to warm up again?",
+     "author": {
+      "@type": "Person",
+      "name": "marianna hughes"
+     },
+     "datePublished": "2022-01-03"
+    },
+    {
+     "@type": "Review",
+     "reviewRating": {
+      "@type": "Rating",
+      "ratingValue": "5"
+     },
+     "reviewBody": "Absolutely delicious! I make this regularly and it is always a crowd pleaser!",
+     "author": {
+      "@type": "Person",
+      "name": "Erina"
+     },
+     "datePublished": "2021-12-07"
+    },
+    {
+     "@type": "Review",
+     "reviewRating": {
+      "@type": "Rating",
+      "ratingValue": "5"
+     },
+     "reviewBody": "Tasty, easy midweek dinner. No strange ingredients. Thank you so much x",
+     "author": {
+      "@type": "Person",
+      "name": "Julie"
+     },
+     "datePublished": "2020-12-01"
+    },
+    {
+     "@type": "Review",
+     "reviewRating": {
+      "@type": "Rating",
+      "ratingValue": "5"
+     },
+     "reviewBody": "Hi! This looks AMAZING!! I am planning on making this meal for this coming weekend but was thinking about adding sausage or kielbasa in it. What do you think? Does it go?",
+     "author": {
+      "@type": "Person",
+      "name": "Natasha Wood"
+     },
+     "datePublished": "2020-08-07"
+    }
+   ],
+   "recipeCategory": [
+    "Pasta"
+   ],
+   "recipeCuisine": [
+    "Italian"
+   ],
+   "keywords": "mascarpone pasta, tomato and mascarpone sauce",
+   "nutrition": {
+    "@type": "NutritionInformation",
+    "calories": "582 kcal",
+    "carbohydrateContent": "87.4 g",
+    "proteinContent": "27.6 g",
+    "fatContent": "15.1 g",
+    "saturatedFatContent": "6.3 g",
+    "cholesterolContent": "25.4 mg",
+    "sodiumContent": "1059 mg",
+    "fiberContent": "7.1 g",
+    "sugarContent": "3.9 g",
+    "servingSize": "1 serving"
+   },
+   "@id": "https://www.happyveggiekitchen.com/tomato-mascarpone-one-pot-pasta/#recipe",
+   "isPartOf": {
+    "@id": "https://www.happyveggiekitchen.com/tomato-mascarpone-one-pot-pasta/#article"
+   },
+   "mainEntityOfPage": "https://www.happyveggiekitchen.com/tomato-mascarpone-one-pot-pasta/"
+  },
+  "tekst": "One Pot Pasta with Tomato & Mascarpone Sauce - Happy Veggie Kitchen\nSkip to Main Content\n Mobile Menu Trigger\n Mobile Search Trigger\nHome\nRecipes\n30 Minute Meals\nOne Pot / One Pan\nDinner Ideas\nSoups & Stews\nPasta\nSalads\nHalloumi Recipes\nVegan\nBudget Friendly\nRecipe Index\nBaby, Toddler & Kids\nAbout\nWelcome to Happy Veggie Kitchen\nContact\nPrivacy Policy\nSubscribe\nSubscribe and receive my free email series: the Best Vegetarian One Pot Dinners subscribe now » \n Pasta \n January 24, 2015 (updated Oct 3, 2025) \nOne Pot Pasta with Tomato & Mascarpone Sauce\nA quick and easy one pot pasta packed with nutritious greens and a thick, luxurious tomato & mascarpone sauce. Excellent midweek dinner!\n4.66 from 329 ratings\n30 minutes mins\nJump to Recipe\nA quick and easy one pot pasta packed with nutritious greens and a thick, luxurious tomato & mascarpone sauce. One of our most popular recipes here at Happy Veggie Kitchen, it makes a perfect midweek dinner and is ideal for Meatless Monday.\nUPDATE : This post was updated in February 2023 with brand new photos including step by step instructional photos, and some updates to the introductory text. The recipe itself has not changed.\nThis one pot pasta is a winner! If you’ve never tried it before, cooking your pasta directly in its sauce can be quite the perfect situation. Less effort, better texture. The finishing touch that makes some simple pasta recipes just fall into place. \nThere was a time when I was skeptical about this idea. I mean, it’s not exactly hard to make your pasta and sauce separately. But when I kept hearing how cooking the pasta in the sauce results in more starch hanging around, creating a thicker, creamier and silkier sauce, well… that did sound pretty good.\nAnd yes, it’s ALL TRUE. \nCooking pasta this way is definitely easier. No draining, only one pot to stir and wash. You do need to keep an eye on it, but when it’s all contained into one pot it just feels so simple.\nThis is a budget friendly alternative to meal deals\nThis recipe was created to replace an old convenient friend, the freshly made tomato and mascarpone sauce that you can get in the supermarket. The sauce features in just about every UK supermarket’s “fresh pasta + sauce” meal deals. \nThose deals can be decent value but this recipe beats them hands down. You get a huge pot of pasta with lots more portions for a similar price, plus you’ll have leftover mascarpone for another meal (I have some ideas for you coming up.) \nAlso… ever notice that when you buy those meal deals, there is always enough sauce for the pasta, but not enough leftover to mop up with garlic bread? So I’ve tipped that balance for you here.  This is incredibly saucy. So the garlic bread is not optional. \nFor those who haven’t routinely fallen for the British supermarket meal deals, and have never experienced the sheer joy of tomato and mascarpone sauce, please allow me to win you over. It is the. best. sauce. Mascarpone is the perfect accompaniment to tomato sauce. It adds a rich, sweet and creamy texture that is so much better than normal cream.\n(Sorry, normal cream.)\nIngredient & Shopping Notes\nMascarpone: The supermarket’s own brand will do nicely here. \nFusilli: Or any other short pasta shape should work just fine.\nCanned tomatoes: Two cans. My recommendation is to use one can of normal chopped tomatoes + one can of cherry tomatoes. It is fine to just use the normal tomatoes if needs be though.\nTomato paste (tomato puree): Definitely pushes the tomato vibes up, and helps make the sauce richer. \nBalsamic vinegar: A great flavor enhancer.\nOnions, garlic and dried herbs: Because of course. I use a red onion but any onion, or some shallots, will do nicely.\nFresh basil: Or swap in parsley if you need to.\nSpinach and/or rocket (arugula): It’s a pretty decadent sauce so, for a midweek meal, I like to add some more nutrients with a few handfuls of leaves. This is optional of course.\nButter: This is optional but it’s nice to add a little salted butter for extra flavor at the end.\nOther Ideas:\nI’ve heard from a lot of readers who have made this pasta with additional veggies and loved the results. If this is what you wish to do, just sautee your veggies at the start alongside your onions and garlic, then proceed with the recipe as written. Keep an eye on liquid levels if you do this. You may need a little more.\nPro Tips for Making One Pot Pasta\nYou want a something in the region of 5 litre / 5 quart sizes pot or saucepan for this recipe.\nThe number one thing to remember here is that you need to regularly keep an eye on the liquid levels while the pasta is cooking. Stir regularly, and check that it’s not drying out before the pasta is al dente. Add more water as needed.\nYour cook time will vary a little depending on your pasta. Thicker pastas with longer cook times will drink up more water than the more inexpensive, thinner pastas. \nIf your pasta is cooked through but your sauce still seems a little too runny, don’t worry! Let it sit for a couple of minutes. You’ll be surprised how quickly it thickens up off the heat.\nOn that note however, one pot pastas tend to be best eaten straight away. Don’t let it sit around too long. At some point, all the starch that gives you a silky, creamy feel will start to turn more gloopy (for lack of a better word).\nLeftovers of this recipe are still great, but you will want to add some water when reheating to restore the sauciness. \nWhat to do with your leftover mascarpone\nThese recipes will help you use up that tub of mascarpone you’re left with!\nTomato & Mascarpone Pizza\nMascarpone Mac & Cheese\nCreamy Mushroom Enchiladas\nCreamy Red Pepper Pesto Pasta\nLove one pot pastas?\nSince this recipe was such a success, I ended up making several more pasta recipes in this style!\nOne Pot Tortellini with Mushrooms\nOne Pot Angel Hair Pomodoro\nOne Pot Pasta with Cheesy Lentil Sauce\nParma Rosa One Pot Pasta\nOne Pot Pasta with Tomato & Mascarpone Sauce\nA quick and easy one pot pasta packed with nutritious greens and a thick, luxurious tomato & mascarpone sauce. Excellent midweek dinner!\n5 portions\nPrep Time: 10 minutes mins\nCook Time: 20 minutes mins\nTotal Time: 30 minutes mins \n4.66 from 329 ratings\nPrint Recipe\nPin Recipe\nLeave a Review\nIngredients\n500 g (18 oz) dried fusilli\n1 Tbsp Olive oil\n1 medium red onion, chopped (you can also use 1/2 of a large one or a couple of shallots)\n5 garlic cloves, crushed\n1 Tbsp dried Italian herbs\n2 tsp salt\n2 cans chopped tomatoes, 400g / 14oz cans -I like to use one can of cherry tomatoes + one can of regular chopped tomatoes\n140 g (5 oz) tomato paste/puree , you may want more or less depending on how watery your canned tomatoes are \n1 Tbsp balsamic vinegar\n950 ml (4 cups) boiling water , or vegetable stock – see notes\n A few handfuls of fresh basil\n250 g (9 oz) fresh spinach , try adding some rocket/arugula too!\n30 g (2 tbsp) butter , you can use up to double this amount for extra richness if you like\n3 heaping spoonfuls of mascarpone\nInstructions \nIn a large pot, heat some olive oil and gently saute your onions until soft.\n1 Tbsp Olive oil, 1 medium red onion\nAdd the garlic and herbs, and saute on a very low heat for a further 1-2 minutes until fragrant.\n5 garlic cloves, 1 Tbsp dried Italian herbs\nAdd the canned tomatoes, tomato paste, salt and balsamic vinegar. Cook for 5 minutes, until bubbling.\n2 tsp salt, 2 cans chopped tomatoes, 140 g tomato paste/puree , 1 Tbsp balsamic vinegar\nNow add the fusilli along with the boiling water. The sauce will be very watery and runny but don’t worry- the pasta will absorb all the excess water as it cooks.\n500 g dried fusilli, 950 ml boiling water \nBring to the boil, and then simmer for 10 to 12 minutes, stirring often, until the pasta has cooked and the sauce has thickened back up. If it goes too dry, add some more water. It’s hard to say how much you’ll need because some pasta brands are thicker than others.\nNow add the spinach, basil and butter, and stir over a low heat until it’s cooked down.\nA few handfuls of fresh basil, 250 g fresh spinach , 30 g butter \nFinally, stir in the mascarpone until melted. You should have a deliciously thick, creamy sauce.\n3 heaping spoonfuls of mascarpone\nServe immediately.\nNotes\nIf you want to use vegetable stock instead of water, you can omit the salt. \nCuisine: Italian\nCourse: Pasta\nAuthor: Christine Melanson\nCalories: 582kcal, Carbohydrates: 87.4g, Protein: 27.6g, Fat: 15.1g, Saturated Fat: 6.3g, Cholesterol: 25.4mg, Sodium: 1059mg, Fiber: 7.1g, Sugar: 3.9g\nEquipment\nProCook Cast Iron Induction Casserole Dish\nOne-Hour Cheese: Fresh and Simple Cheeses You Can Make in an Hour or Less!\nInspiration: The first one-pot pasta I tried was Kitchen Nostalgia’s recipe for one pot spaghetti  and I borrowed their proportions when developing this recipe.\n 30 Minute Meals Baby / Toddler Friendly Budget Friendly Main Course Pasta \n posted by Christine Melanson\n on January 24, 2015 (last updated Oct 3, 2025) \n 93 comments\n Leave a comment »\n« Previous PostPurple Green Smoothie For Kids\nNext Post »\n My Best Vegetarian Shepherd’s Pie Recipe\n 93 comments on “One Pot Pasta with Tomato & Mascarpone Sauce” \n Leave a comment »\n hipfoodiemom — \n February 17, 2015 @ 10:59 pm \n Reply \nI just saw this on Pinterest and had to stop by. . oh my gawd, this pasta is gorgeous!!! I love one pot pastas so I am definitely trying this!!!\n Christine — \n February 18, 2015 @ 8:36 am \n Reply \nYay! Thanks so much (and for sharing on FB!). I hope you love it as much as we do!\n themuffinmyth — \n February 21, 2015 @ 5:33 pm \n Reply \nOooooh, this looks lush! I’ve never used mascarpone in pasta sauce before but now I’m wondering why not?! Have pinned and will be making this asap!\n Christine — \n February 21, 2015 @ 5:51 pm \n Reply \nThank you so much! And can I just say how much I enjoy your nutrition posts on Oh My Veggies! I really hope you keep going with those 🙂\n Alex — \n April 10, 2015 @ 7:55 pm \n Reply \nMaking this tonight! Was thinking about adding mushrooms, think that would taste good? If so, any recommendations on when I should add them in? Thanks\n Christine — \n April 11, 2015 @ 5:43 am \n Reply \nHi! I think mushrooms would be great in this! I’d add them at the same time as the garlic so that they saute a little bit before the liquid is added- it will give the best flavor that way. Let me know how it turns out! 🙂\n Bo — \n April 11, 2015 @ 6:40 pm \n Reply \nI’ve made this twice already, delicious both times! There are only two of us, so this feeds us for the better part of week 🙂 Thank you!\n Christine — \n April 12, 2015 @ 5:44 am \n Reply \nYAY! That’s awesome, so glad you’re enjoying it!\nPingback: Menu Monday #47 | Cup of Tea\nPingback: Menu Monday #55 | Cooking for Others | Cup of Tea\n gillian — \n February 8, 2016 @ 9:54 pm \n Reply \nthis looks great! i’ve found so many great recipes from your site! thanks for sharing!\n Christine — \n February 9, 2016 @ 8:11 pm \n Reply \nYay! A kindred spirit! Thank you for your lovely comments 🙂\n marianna hughes — \n January 3, 2022 @ 9:49 pm \n Reply \nLove this recipe I added carrots celery courgette and mushrooms just to get some veggies into the kids so tasty 😋 thank you. \nI also tried it warmed up but It wasn’t as nice do you have any advice on how to warm up again?\n Christine Melanson — \n January 4, 2022 @ 8:53 pm \n Reply \nYeah one pot pasta recipes which cook in starch are never as good reheated because the starch thickens so much and goes a little gloopy, for lack of a better word. You’d want to add a good amount of water or even milk when reheating to think it out again. So pleased to hear your family is enjoying it and that you’re managing to sneak extra veggies in too! 🙂\nPingback: week 3 – what we ate\n Jess — \n June 19, 2016 @ 6:23 pm \n Reply \nMade this tonight. Ingredients are not costly and it tastes delicious. Makes loads too, do you know if this can be frozen? Thanks so much, a well recommended recipe X\n Christine — \n June 19, 2016 @ 7:30 pm \n Reply \nOh that’s great to hear, so happy you liked it! Yes it can be frozen! 🙂\nPingback: Autumn Meal Plans - Life by Naomi\n Connie — \n November 10, 2016 @ 11:07 pm \n Reply \nI’m making this tonight! This is probably a stupid question, but is there really 2 red onions in this? In the US red onion are large and almost never in pasta, we have shallots usually. Is there a different name for this onion? Sorry stupid question but it’s just a lot of onion!!!\n Christine — \n November 19, 2016 @ 5:32 pm \n Reply \nSo sorry for the delayed reply – I hope this turned out well for you! You’re right, the red onions in the US are huuuuge! I get bags of much smaller ones in the UK. I will update to clarify! Shallots would work great too.\nPingback: Day 40 – Hygge Mania – A Thought A Day…\n Anne — \n January 28, 2017 @ 11:39 pm \n Reply \nThis was amazing. So easy. Even my picky eater loved it\n Joanne Walker — \n February 28, 2017 @ 12:19 pm \n Reply \nHi there. Is there a big need for salt at all? I want to make this for my family including whizzing some up for my 8month old twins but they cant have salt at their age..\nThanks!\n Christine — \n February 28, 2017 @ 12:44 pm \n Reply \nYou can totally skip the salt if you like. It just adds a little flavor – maybe add extra dried herbs or basil if you feel like it lacks flavor (if they are OK for your little one – I have no idea but I will soon since we will start introducing solids to our little girl in a couple months!). Hope you all enjoy it!\n karaterzis — \n May 15, 2017 @ 8:40 am \n Reply \nMade this tonight — DELICIOUS! Thanks so much for the recipe. If anyone is interested, I served with grated cheese, and it went together really, really nicely. Also, if people are comfortable with a non-vegetation option, I imagine that bacon would cut through the tomato flavor and be quite nice. 🙂\n Sarah — \n October 12, 2017 @ 3:23 pm \n Reply \nWonderfully easy and delicious! I was skeptical of the whole ‘one pot pasta’ idea, but this recipe has converted me. We loved it!\n Sarah — \n October 12, 2017 @ 3:23 pm \n Reply \nWonderfully easy and delicious! I was skeptical of the whole ‘one pot pasta’ idea, but this recipe has converted me. We loved it!\n Sarah — \n October 13, 2017 @ 7:23 pm \n Reply \nWonderfully easy and delicious! I was skeptical of the whole ‘one pot pasta’ idea, but this recipe has converted me. We loved it!\n Graeme Wakerley — \n December 23, 2017 @ 10:43 am \n Reply \nLove this recipe which I intend to make as my new year resolution is to quit eating meat. My only question is can this be frozen and stored ok and what is it like when thawed\n Christine — \n January 1, 2018 @ 1:22 pm \n Reply \nHi Graeme, that’s lovely to hear, I hope you enjoy the recipe! Sorry for the delayed response. Yes freezing it is fine, the pasta tends to go a bit more chewy but that is always the case with reheated pasta and not just when it’s frozen.\n Rebecca Johnson — \n October 6, 2020 @ 5:43 pm \n Reply \nI was just about to ask the same question!!! I’ve made SO much of it! But it is delicious and I feel like I’ve stepped into Italy! Thank you 😍😍😍🥘🍲\n Graeme Wakerley — \n December 23, 2017 @ 10:43 am \n Reply \nLove this recipe which I intend to make as my new year resolution is to quit eating meat. My only question is can this be frozen and stored ok and what is it like when thawed\n Graeme Wakerley — \n December 23, 2017 @ 10:43 am \n Reply \nLove this recipe which I intend to make as my new year resolution is to quit eating meat. My only question is can this be frozen and stored ok and what is it like when thawed\n Sam — \n January 14, 2018 @ 2:45 pm \n Reply \nWould I be able to bake this in the oven? I don’t think I have a pot big enough!!\n Christine — \n January 15, 2018 @ 10:07 am \n Reply \nI don’t see why not! I wouldn’t be able to advise on cooking times but just keep an eye on it? Maybe reduce the liquid to start with and just add more as needed because I am not sure as much liquid would escape in the oven as it does on the stovetop. Let me know how it goes if you do try it!\n Sam — \n January 14, 2018 @ 2:45 pm \n Reply \nWould I be able to bake this in the oven? I don’t think I have a pot big enough!!\n Sam — \n January 14, 2018 @ 2:45 pm \n Reply \nWould I be able to bake this in the oven? I don’t think I have a pot big enough!!\n Catherina — \n January 24, 2018 @ 11:12 am \n Reply \nHi there, may I ask how many servings are in this pasta?\n Christine — \n January 24, 2018 @ 11:44 am \n Reply \nHi! If you’re having a bowl of this for dinner without a side dish, I’d say 4 adult portions. It could be 6 portions if you are having salad and garlic bread too.\n nlowe — \n February 13, 2018 @ 2:03 pm \n Reply \nI would love to add some zucchini to this…can you advise me on how much to add and when to add it? Thanks a ton, can’t wait to make!\n Christine — \n February 13, 2018 @ 2:12 pm \n Reply \nHmmm, I think I would sautee the zucchini right at the start, alongside the onions! One zucchini would probably be about right but if you really love zucchini I am sure you could get away with more.\nPingback: One Pot Stuffed Pepper Casserole - Chocolate with Grace\n Katy — \n July 18, 2018 @ 9:16 pm \n Reply \nThanks very much for this recipe! It was delicious and so easy and convenient doing it all in one pan – you have definitely converted me to this method. I had some mascarpone to use up and was looking for a new idea for a pasta sauce and this was perfect. Can’t wait to make it again.\n Christine — \n July 19, 2018 @ 1:05 pm \n Reply \nSo glad you enjoyed it Katy! Thank you very much for the lovely feedback 🙂\n Katy — \n July 18, 2018 @ 9:16 pm \n Reply \nThanks very much for this recipe! It was delicious and so easy and convenient doing it all in one pan – you have definitely converted me to this method. I had some mascarpone to use up and was looking for a new idea for a pasta sauce and this was perfect. Can’t wait to make it again.\n Katy — \n July 18, 2018 @ 9:16 pm \n Reply \nThanks very much for this recipe! It was delicious and so easy and convenient doing it all in one pan – you have definitely converted me to this method. I had some mascarpone to use up and was looking for a new idea for a pasta sauce and this was perfect. Can’t wait to make it again.\n Maria Petraglia — \n August 23, 2018 @ 1:12 am \n Reply \nQuick and delicious! I was wary of the one pot so made sauce separately. We both loved it and I can’t wait to make it for guests.\nThank you.\n Maria Petraglia — \n August 23, 2018 @ 1:12 am \n Reply \nQuick and delicious! I was wary of the one pot so made sauce separately. We both loved it and I can’t wait to make it for guests.\nThank you.\n Maria Petraglia — \n August 23, 2018 @ 1:12 am \n Reply \nQuick and delicious! I was wary of the one pot so made sauce separately. We both loved it and I can’t wait to make it for guests.\nThank you.\n Daniella — \n August 24, 2018 @ 4:44 pm \n Reply \nDelicious! I didnt add the basil because it wasnt doing it for me, but definitely restaurant quality!\n Daniella — \n August 24, 2018 @ 4:44 pm \n Reply \nDelicious! I didnt add the basil because it wasnt doing it for me, but definitely restaurant quality!\n Daniella — \n August 24, 2018 @ 4:44 pm \n Reply \nDelicious! I didnt add the basil because it wasnt doing it for me, but definitely restaurant quality!\nPingback: One Pot Spinach Artichoke Pasta - A Tasty Spinach And Artichoke Recipe\nPingback: Perfect Food for the Fall Mood – MOSICE\nPingback: 15 cenas que realmente requieren cero esfuerzo, pero parecen salidas de un restaurante 5 estrellas – Upsocl\nPingback: 30 Stress-Free Dinners That Come Together In 30 Minutes | Nutrition & food\n Sarah — \n December 17, 2018 @ 11:16 pm \n Reply \nOops, I realized after I made this that I forgot to add the butter!! It was delicious anyway and I can’t wait to make it again WITH the butter!\n Christine — \n December 18, 2018 @ 10:50 am \n Reply \nYeah the butter is totally optional but when is butter ever not good?!?! So happy you enjoyed this! Thanks so much for the feedback! 🙂\n Sarah — \n December 17, 2018 @ 11:16 pm \n Reply \nOo"
+ },
+ "id": "hhZ8ZiQIMGl4oNd6ijB7",
+ "url": "https://pin.it/2XiCl2cMn",
+ "opgehaald": "2026-12-05T14:12:34+00:00"
+}

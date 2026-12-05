@@ -7,6 +7,7 @@ tijd: 30 min
 bord: pasta
 tags: [vegetarisch, eenpansgerecht]
 link_id: hhZ8ZiQIMGl4oNd6ijB7
+toegevoegd: "2026-12-05T19:39:07Z"
 ---
 
 > Vertaald uit het Engels.

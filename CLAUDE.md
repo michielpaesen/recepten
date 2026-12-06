@@ -11,7 +11,7 @@ Je neemt het werk aan mijn receptensite over. Communiceer altijd in het Nederlan
 - Site: https://michielpaesen.github.io/recepten/ (Jekyll op GitHub Pages; push naar main = publiceren, build duurt ±2 min)
 - Repo: michielpaesen/recepten. NOOIT de repo "test" gebruiken.
 - Lokale kopie staat in OneDrive (04 Claude\recepten): niet tegelijk op twee computers in deze map werken.
-- Firebase-project recepten-d1c0a (Firestore, publiek leesbaar). Het schoolaccount staat in de console op /u/1/ (u/0 = gmail, geen toegang). De ingebouwde browser van de Claude-app is aangemeld in de console (Michiels schoolaccount); is die sessie verlopen, dan meldt Michiel zelf opnieuw aan. Claude vult nooit wachtwoorden in.
+- Firebase-project recepten-d1c0a (Firestore, publiek leesbaar). Sinds 06-12-2026 is Michiels persoonlijke gmail de enige eigenaar van het project (het schoolaccount is verwijderd). De ingebouwde browser van de Claude-app moet in de console met die gmail aangemeld zijn (het nummer /u/<n>/ in de console-URL kan verschillen: kies het account met toegang). Is de sessie verlopen of staat er een ander account, dan meldt Michiel zelf aan. Claude vult nooit wachtwoorden in.
 
 ## Werkafspraken
 - Michiel wil zo weinig mogelijk zelf doen: wat Claude zelf kan (pushen na akkoord, Firebase-regels publiceren, controleren) doet Claude zelf, en vraagt Michiel enkel wat echt niet anders kan (aanmelden, keuzes, goedkeuring).

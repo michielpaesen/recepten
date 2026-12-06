@@ -255,3 +255,16 @@ body.kassaopen { overflow:hidden; }
 .pdfbestand .pdflabel { margin-right:0; }
 .pdfbalk { height:6px; margin-top:8px; background:var(--line); border-radius:99px; overflow:hidden; }
 .pdfbalk i { display:block; height:100%; width:0; background:var(--accent); transition:width .3s; }
+
+/* winkellijstjes (tabs op het boodschappenlijstje) */
+.winkeltabs { display:flex; gap:8px; flex-wrap:wrap; margin:0 0 14px; }
+.winkeltabs a { border:1px solid var(--line); background:var(--card); color:var(--fg); border-radius:999px; padding:8px 16px; font-weight:600; text-decoration:none; }
+.winkeltabs a.actief { background:var(--accent); color:#fff; border-color:var(--accent); }
+
+/* recept naar ander bord verplaatsen */
+.verplaats { position:absolute; top:52px; right:8px; width:34px; height:34px; border-radius:50%; border:0; background:rgba(255,255,255,.9); font-size:1rem; line-height:1; cursor:pointer; box-shadow:0 1px 4px rgba(0,0,0,.2); }
+.bordkeuze { display:grid; gap:10px; }
+.bordkeuze select { padding:11px 12px; font-size:1rem; border:1px solid var(--line); border-radius:10px; background:var(--card); color:var(--fg); }
+.nieuwrij h2 { font-size:1.15rem; margin:0 0 8px; }
+.nieuwrij .kaarten { grid-auto-flow:column; grid-auto-columns:42%; grid-template-columns:none; overflow-x:auto; padding-bottom:8px; }
+@media (min-width:700px) { .nieuwrij .kaarten { grid-auto-columns:200px; } }

@@ -6,6 +6,10 @@ layout: default
   <a href="{{ '/' | relative_url }}" id="terugnaar">← Alle borden</a>
   <h1 id="lijsttitel"></h1>
 </div>
+<section id="nieuwrij" class="nieuwrij" hidden>
+  <h2>🆕 Laatst toegevoegd</h2>
+  <ul class="kaarten" id="nieuwkaarten"></ul>
+</section>
 <div id="borden">
   {% for g in site.groepen %}<section class="bgroep-start" data-groep="{{ g.slug }}">
     <h2><a href="#groep-{{ g.slug }}">{{ g.naam }}</a> <span class="aantal" data-groep="{{ g.slug }}"></span></h2>
@@ -28,6 +32,15 @@ layout: default
   </li>
   {% endfor %}
 </ul>
+<dialog id="bordvenster" class="sheet">
+  <form method="dialog" class="kieskop"><strong id="bvtitel">Verplaats recept</strong><button class="tag" value="x" aria-label="Sluiten">✕</button></form>
+  <div class="bordkeuze">
+    <p class="uitleg" id="bvhuidig"></p>
+    <select id="bvselect" aria-label="Nieuw bord">{% for g in site.groepen %}<optgroup label="{{ g.naam }}">{% for s in g.borden %}{% assign b = site.borden | where: 'slug', s | first %}<option value="{{ s }}">{{ b.naam }}</option>{% endfor %}</optgroup>{% endfor %}</select>
+    <button class="knop" id="bvok">Verplaats naar dit bord</button>
+    <button class="knop licht" id="bvterug" hidden>↩ Terug naar oorspronkelijk bord</button>
+  </div>
+</dialog>
 <p id="leeg" hidden>Geen recepten gevonden.</p>
 <p id="geenfav" hidden>Je hebt nog geen favorieten. Tik op het hartje bij een recept om het hier te bewaren.</p>
 <p class="center"><a href="#verwijderd" id="wegknop" class="tag" hidden>🗑️ Verwijderde recepten <span class="aantal"></span></a></p>
@@ -39,11 +52,14 @@ layout: default
   const DEFINITIEF = new Set({{ site.recepten | map: 'eigen_id' | compact | jsonify }});
   // weergave: null = startpagina met bordtegels; anders { borden: [...] | null, fav, weg, titel }
   let weergave = null;
+  // bord van een kaart: de verplaatsing van Michiel (zie Bord in lijst.js) of het oorspronkelijke bord
+  const bordVan = k => Bord.van(k.dataset.id, k.dataset.bord);
 
   function toon() {
     const q = zoek.value.toLowerCase().trim();
     const lijst = !!weergave || !!q;
     $('borden').hidden = lijst;
+    $('nieuwrij').hidden = lijst || !$('nieuwkaarten').children.length;
     $('kaarten').hidden = !lijst;
     $('lijstkop').hidden = !weergave;
     $('wegknop').hidden = lijst || !Weg.size;
@@ -53,7 +69,7 @@ layout: default
     const w = weergave || {};
     let n = 0;
     kaarten.forEach(k => {
-      const ok = Weg.has(k.dataset.id) === !!w.weg && (!w.fav || Fav.has(k.dataset.id)) && (!w.borden || w.borden.includes(k.dataset.bord)) && (!q || k.dataset.tekst.includes(q));
+      const ok = Weg.has(k.dataset.id) === !!w.weg && (!w.fav || Fav.has(k.dataset.id)) && (!w.borden || w.borden.includes(bordVan(k))) && (!q || k.dataset.tekst.includes(q));
       k.hidden = !ok; if (ok) n++;
     });
     const geenFav = !!w.fav && !Fav.size;
@@ -78,28 +94,40 @@ layout: default
   $('terugnaar').addEventListener('click', e => { e.preventDefault(); zoek.value = ''; history.pushState(null, '', location.pathname); leesHash(); });
 
   // foto per bord: een topper als die er is, anders het eerste recept (alfabetisch) met een foto
-  const foto = {};
-  kaarten.forEach(k => { const img = k.querySelector('img'); if (!img) return; const b = k.dataset.bord, f = foto[b];
-    if (!f || (!f.top && k.hasAttribute('data-topper'))) foto[b] = { src: img.getAttribute('src'), top: k.hasAttribute('data-topper') }; });
-  document.querySelectorAll('.bordtegel').forEach(t => { const f = foto[t.dataset.bord]; if (!f) return;
-    t.classList.remove('leeg'); t.insertAdjacentHTML('afterbegin', '<img src="' + f.src + '" alt="" loading="lazy">'); });
+  function zetFotos() {
+    const foto = {};
+    kaarten.forEach(k => { const img = k.querySelector('img'); if (!img || Weg.has(k.dataset.id)) return; const b = bordVan(k), f = foto[b];
+      if (!f || (!f.top && k.hasAttribute('data-topper'))) foto[b] = { src: img.getAttribute('src'), top: k.hasAttribute('data-topper') }; });
+    document.querySelectorAll('.bordtegel').forEach(t => { const f = foto[t.dataset.bord], oud = t.querySelector(':scope > img');
+      if (oud && f && oud.getAttribute('src') === f.src) return;
+      if (oud) oud.remove();
+      t.classList.toggle('leeg', !f);
+      if (f) t.insertAdjacentHTML('afterbegin', '<img src="' + f.src + '" alt="" loading="lazy">'); });
+  }
   // nieuwste recepten bovenaan (veld "toegevoegd", zie scripts/datum_toevoegen.py); zonder datum = net toegevoegd; zelfde datum blijft alfabetisch
   const datum = k => k.dataset.toegevoegd || '9';
   kaarten.sort((a, b) => datum(a) < datum(b) ? 1 : datum(a) > datum(b) ? -1 : 0);
   $('kaarten').append(...kaarten);
+  // rij "Laatst toegevoegd": de 12 nieuwste (zonder verwijderde en zonder recepten zonder datum-onderaan)
+  function zetNieuw() {
+    const nieuw = kaarten.filter(k => !Weg.has(k.dataset.id) && datum(k) > '2001').slice(0, 12);
+    $('nieuwkaarten').replaceChildren(...nieuw.map(k => { const c = k.cloneNode(true); c.querySelectorAll('.hart, .terug, .verplaats').forEach(x => x.remove()); return c; }));
+  }
   // aantallen op de tegels (zonder verwijderde recepten)
-  kaarten.forEach(k => k.insertAdjacentHTML('beforeend', '<button class="terug" data-id="' + k.dataset.id + '">↩ Terugzetten</button>'));
+  kaarten.forEach(k => k.insertAdjacentHTML('beforeend', '<button class="terug" data-id="' + k.dataset.id + '">↩ Terugzetten</button><button class="verplaats" data-id="' + k.dataset.id + '" aria-label="Verplaats naar ander bord" title="Verplaats naar ander bord">✏️</button>'));
   document.querySelectorAll('.terug').forEach(t => t.addEventListener('click', () => Weg.toggle(t.dataset.id, false)));
   function tel() {
     const per = {};
-    kaarten.forEach(k => { if (!Weg.has(k.dataset.id)) per[k.dataset.bord] = (per[k.dataset.bord] || 0) + 1; });
+    kaarten.forEach(k => { if (!Weg.has(k.dataset.id)) per[bordVan(k)] = (per[bordVan(k)] || 0) + 1; });
     document.querySelectorAll('.aantal[data-bord]').forEach(s => { const n = per[s.dataset.bord] || 0; s.textContent = n + (n === 1 ? ' recept' : ' recepten'); });
     document.querySelectorAll('.aantal[data-groep]').forEach(s => s.textContent = GROEPEN.find(g => g.slug === s.dataset.groep).borden.reduce((t, b) => t + (per[b] || 0), 0));
     $('wegknop').querySelector('.aantal').textContent = Weg.size;
     if (weergave && weergave.weg && !Weg.size) { history.replaceState(null, '', location.pathname); weergave = null; }
+    zetFotos(); zetNieuw();
     toon();
   }
   Weg.onChange(tel);
+  Bord.onChange(tel);
   // zelf toegevoegde recepten die nog niet als bestand in de repo staan (zie toevoegen.html en eigen.html)
   window.dbKlaar.then(async d => {
     if (!d) return;
@@ -109,11 +137,26 @@ layout: default
       const r = doc.data(); if (DEFINITIEF.has(doc.id) || !r.titel) return;
       const url = '{{ "/eigen/" | relative_url }}#' + doc.id;
       $('kaarten').insertAdjacentHTML('afterbegin', '<li class="kaart" data-id="' + esc(url) + '" data-bord="' + esc(r.bord) + '" data-tekst="' + esc((r.titel + ' ' + r.ingredienten + ' ' + r.bereiding).toLowerCase()) + '"><a href="' + esc(url) + '">'
-        + (r.foto ? '<img src="' + esc(r.foto) + '" alt="">' : '<div class="placeholder">🍽️</div>') + '<span class="kaart-titel">' + esc(r.titel) + '</span></a></li>');
+        + (r.foto ? '<img src="' + esc(r.foto) + '" alt="">' : '<div class="placeholder">🍽️</div>') + '<span class="kaart-titel">' + esc(r.titel) + '</span></a><button class="verplaats" data-id="' + esc(url) + '" aria-label="Verplaats naar ander bord" title="Verplaats naar ander bord">✏️</button></li>');
       kaarten.unshift($('kaarten').firstElementChild);
     });
     tel();
   }).catch(e => console.warn('Eigen recepten niet geladen', e));
+  // recept naar een ander bord verplaatsen
+  let verplaatsId = null;
+  $('kaarten').addEventListener('click', e => {
+    const b = e.target.closest('.verplaats'); if (!b) return;
+    e.preventDefault(); e.stopPropagation();
+    const k = kaarten.find(x => x.dataset.id === b.dataset.id); if (!k) return;
+    verplaatsId = k.dataset.id;
+    $('bvtitel').textContent = k.querySelector('.kaart-titel').textContent;
+    $('bvhuidig').textContent = 'Nu op bord: ' + (BORDNAAM[bordVan(k)] || bordVan(k));
+    $('bvselect').value = bordVan(k);
+    $('bvterug').hidden = !Bord.verplaatst(verplaatsId);
+    $('bordvenster').showModal();
+  });
+  $('bvok').addEventListener('click', () => { Bord.zet(verplaatsId, $('bvselect').value); $('bordvenster').close(); });
+  $('bvterug').addEventListener('click', () => { Bord.terug(verplaatsId); $('bordvenster').close(); });
   // favorieten (zie assets/lijst.js)
   document.querySelectorAll('.hart').forEach(h => h.addEventListener('click', () => Fav.toggle(h.dataset.id)));
   Fav.onChange(() => {

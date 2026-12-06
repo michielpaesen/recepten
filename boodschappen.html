@@ -3,7 +3,12 @@ layout: default
 title: Boodschappenlijstje
 permalink: /boodschappen/
 ---
-<h1>🛒 Boodschappenlijstje</h1>
+<h1 id="titel">🛒 Boodschappenlijstje</h1>
+<nav class="winkeltabs" aria-label="Winkellijstjes">
+  <a href="#" data-w="gedeeld">🛒 Boodschappen</a>
+  <a href="#kruidvat" data-w="kruidvat">Kruidvat</a>
+  <a href="#action" data-w="action">Action</a>
+</nav>
 <p id="fout" class="melding fout" hidden>Het lijstje kon niet online bewaard worden, dus wijzigingen staan voorlopig enkel op dit toestel.</p>
 
 <form id="nieuw" class="lijstvoeg" autocomplete="off">
@@ -40,6 +45,14 @@ permalink: /boodschappen/
   </form>
 </dialog>
 
+<script>
+  // welk lijstje: #kruidvat, #action, anders het gewone boodschappenlijstje
+  window.LIJST_NAAM = ({ kruidvat: 'kruidvat', action: 'action' })[location.hash.slice(1)] || 'gedeeld';
+  document.querySelectorAll('.winkeltabs a').forEach(a => { a.classList.toggle('actief', a.dataset.w === window.LIJST_NAAM);
+    a.addEventListener('click', e => { e.preventDefault(); location.href = a.getAttribute('href') === '#' ? location.pathname : location.pathname + a.getAttribute('href'); location.reload(); }); });
+  const WINKELNAAM = { gedeeld: 'Boodschappenlijstje', kruidvat: 'Kruidvat', action: 'Action' }[window.LIJST_NAAM];
+  if (window.LIJST_NAAM !== 'gedeeld') document.getElementById('titel').textContent = '🛍️ ' + WINKELNAAM;
+</script>
 <script src="{{ '/assets/boodschappen.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
 <script src="{{ '/assets/lijstje.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
 <script>
@@ -60,10 +73,14 @@ permalink: /boodschappen/
     $('fout').hidden = !L.fout;
     const open = L.open();
     const groepen = {};
-    open.forEach(([k, it]) => (groepen[L.catVan(it.naam, it)] = groepen[L.catVan(it.naam, it)] || []).push([k, it]));
-    $('lijst').innerHTML = Boodschappen.VOLGORDE.filter(c => groepen[c]).map(c => '<section class="bgroep"><h2>' + esc(c) + ' <span class="aantal">' + groepen[c].length + '</span></h2><ul class="tegels">'
+    const winkel = window.LIJST_NAAM !== 'gedeeld';
+    const catKey = it => winkel ? WINKELNAAM : L.catVan(it.naam, it);
+    open.forEach(([k, it]) => (groepen[catKey(it)] = groepen[catKey(it)] || []).push([k, it]));
+    $('lijst').innerHTML = (winkel ? [WINKELNAAM] : Boodschappen.VOLGORDE).filter(c => groepen[c]).map(c => '<section class="bgroep"><h2>' + esc(c) + ' <span class="aantal">' + groepen[c].length + '</span></h2><ul class="tegels">'
       + groepen[c].sort((a, b) => a[1].naam.localeCompare(b[1].naam) || a[1].spec.localeCompare(b[1].spec)).map(([k, it]) => tegel(k, it, false)).join('') + '</ul></section>').join('');
     $('leeg').hidden = open.length > 0;
+    $('leeg').textContent = winkel ? 'Dit lijstje is leeg. Voeg hierboven iets toe.' : $('leeg').textContent;
+    $('bcat').closest('label').hidden = winkel;
     const recent = L.recent();
     $('recentblok').hidden = !recent.length;
     $('recent').innerHTML = recent.map(([k, it]) => tegel(k, it, true)).join('');
@@ -129,8 +146,9 @@ permalink: /boodschappen/
 
   $('kopieer').addEventListener('click', async () => {
     const groepen = {};
-    L.open().forEach(([, it]) => (groepen[L.catVan(it.naam, it)] = groepen[L.catVan(it.naam, it)] || []).push(it));
-    const tekst = 'Boodschappenlijstje\n' + Boodschappen.VOLGORDE.filter(c => groepen[c]).map(c => '\n' + c + '\n' + groepen[c].map(it => '- ' + hoofd(it.naam) + (it.spec ? ' (' + it.spec + ')' : '') + (L.hoeveel(it) ? ': ' + L.hoeveel(it) : '')).join('\n')).join('\n') + '\n';
+    const winkel = window.LIJST_NAAM !== 'gedeeld';
+    L.open().forEach(([, it]) => { const c = winkel ? WINKELNAAM : L.catVan(it.naam, it); (groepen[c] = groepen[c] || []).push(it); });
+    const tekst = WINKELNAAM + '\n' + (winkel ? [WINKELNAAM] : Boodschappen.VOLGORDE).filter(c => groepen[c]).map(c => '\n' + c + '\n' + groepen[c].map(it => '- ' + hoofd(it.naam) + (it.spec ? ' (' + it.spec + ')' : '') + (L.hoeveel(it) ? ': ' + L.hoeveel(it) : '')).join('\n')).join('\n') + '\n';
     try {
       if (navigator.share) await navigator.share({ text: tekst }); else { await navigator.clipboard.writeText(tekst); $('kopieer').textContent = '✓ Gekopieerd'; setTimeout(() => $('kopieer').textContent = '📋 Kopieer lijst', 2000); }
     } catch (e) {}

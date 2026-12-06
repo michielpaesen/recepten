@@ -3,7 +3,8 @@
 // Zelfde naam + zelfde specificatie = één regel; hoeveelheden worden opgeteld via Boodschappen.toon.
 (() => {
   const B = window.Boodschappen;
-  const LS = 'lijstje';
+  const WINKEL = window.LIJST_NAAM || 'gedeeld'; // 'gedeeld' = boodschappenlijstje; 'kruidvat' en 'action' zijn aparte lijstjes
+  const LS = WINKEL === 'gedeeld' ? 'lijstje' : 'lijstje-' + WINKEL;
   const MAX_RECENT = 30;
   let staat = { items: {}, cats: {} };
   try { const x = JSON.parse(localStorage.getItem(LS) || 'null'); if (x && x.items) staat = { items: x.items, cats: x.cats || {} }; } catch (e) {}
@@ -134,7 +135,7 @@
   window.dbKlaar.then(d => {
     if (!d) return;
     const { fs, db } = d;
-    const ref = fs.doc(db, 'lijstje', 'gedeeld');
+    const ref = fs.doc(db, 'lijstje', WINKEL);
     online = fn => fs.runTransaction(db, async tx => {
       const snap = await tx.get(ref);
       const s = { items: (snap.exists() && snap.data().items) || {}, cats: (snap.exists() && snap.data().cats) || {} };

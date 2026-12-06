@@ -30,7 +30,8 @@ layout: default
   <p class="bron">Bron: <a href="{{ page.bron }}" target="_blank" rel="noopener">{% if page.bron contains 'pinterest' %}Pinterest{% elsif page.bron contains 'instagram' %}Instagram{% else %}origineel recept{% endif %} ↗</a></p>
   {% endif %}
   <p><button class="knop licht" id="verwijder">🗑️ Verwijder dit recept</button></p>
-  <p>{% assign b = site.borden | where: 'slug', page.bord | first %}{% if b %}<a href="{{ '/' | relative_url }}#{{ b.slug }}">← {{ b.naam }}</a> · {% endif %}<a href="{{ '/' | relative_url }}">Alle recepten</a></p>
+  <p class="opmenu"><select id="bordsel" aria-label="Bord">{% for g in site.groepen %}<optgroup label="{{ g.naam }}">{% for s in g.borden %}{% assign bb = site.borden | where: 'slug', s | first %}<option value="{{ s }}">{{ bb.naam }}</option>{% endfor %}</optgroup>{% endfor %}</select> <button class="knop licht" id="bordzet">✏️ Verplaats naar dit bord</button> <button class="knop licht" id="bordterug" hidden>↩ Oorspronkelijk bord</button></p>
+  <p id="terugrij"></p>
 </article>
 <script src="{{ '/assets/boodschappen.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
 <script src="{{ '/assets/lijstje.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
@@ -46,6 +47,21 @@ layout: default
         document.getElementById('lijstok').innerHTML = n + ' op je lijstje · <a href="{{ '/boodschappen/' | relative_url }}">Bekijk</a>';
       }));
     }
+  })();
+  (() => {
+    // bord van dit recept (kan door Michiel verplaatst zijn, zie Bord in lijst.js)
+    const id = {{ page.url | jsonify }}, oorspr = {{ page.bord | jsonify }};
+    const NAMEN = Object.fromEntries({{ site.borden | jsonify }}.map(b => [b.slug, b.naam]));
+    const sel = document.getElementById('bordsel');
+    const toon = () => {
+      const b = Bord.van(id, oorspr);
+      sel.value = b;
+      document.getElementById('bordterug').hidden = !Bord.verplaatst(id);
+      document.getElementById('terugrij').innerHTML = (NAMEN[b] ? '<a href="{{ '/' | relative_url }}#' + b + '">← ' + NAMEN[b] + '</a> · ' : '') + '<a href="{{ '/' | relative_url }}">Alle recepten</a>';
+    };
+    document.getElementById('bordzet').addEventListener('click', () => { Bord.zet(id, sel.value); });
+    document.getElementById('bordterug').addEventListener('click', () => { Bord.terug(id); });
+    Bord.onChange(toon);
   })();
   (() => {
     const h = document.querySelector('.hart');

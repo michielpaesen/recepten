@@ -25,11 +25,20 @@ service cloud.firestore {
                            && request.resource.data.middag.size() == 7));
     }
 
-    match /lijstje/gedeeld {
+    // boodschappenlijstje (gedeeld) en de aparte winkellijstjes
+    match /lijstje/{naam} {
       allow read: if true;
-      allow write: if request.resource.data.keys().hasOnly(['items', 'cats'])
+      allow write: if naam in ['gedeeld', 'kruidvat', 'action']
+                   && request.resource.data.keys().hasOnly(['items', 'cats'])
                    && request.resource.data.items is map
                    && request.resource.data.cats is map;
+    }
+
+    // recepten die Michiel naar een ander bord verplaatst heeft: { map: { <receptlink>: <bordslug> } }
+    match /bordwissel/gedeeld {
+      allow read: if true;
+      allow write: if request.resource.data.keys().hasOnly(['map'])
+                   && request.resource.data.map is map;
     }
 
     match /eigen/{id} {

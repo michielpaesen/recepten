@@ -46,3 +46,44 @@
   window.Fav = maakLijst('favorieten', 'favorieten');
   window.Weg = maakLijst('verborgen', 'verborgen');
 })();
+
+// Verplaatste recepten: { <receptlink>: <bordslug> }, gedeeld via Firestore bordwissel/gedeeld (anders enkel in deze browser).
+(() => {
+  const LS = 'bordwissel';
+  let map = {};
+  try { map = JSON.parse(localStorage.getItem(LS) || '{}') || {}; } catch (e) {}
+  const luisteraars = [];
+  const melden = () => luisteraars.forEach(f => f());
+  const bewaarLokaal = () => { try { localStorage.setItem(LS, JSON.stringify(map)); } catch (e) {} };
+  let ref = null, fs = null;
+  window.dbKlaar.then(d => {
+    if (!d) return;
+    fs = d.fs; ref = fs.doc(d.db, 'bordwissel', 'gedeeld');
+    let eerste = true;
+    fs.onSnapshot(ref, snap => {
+      const gedeeld = (snap.exists() && snap.data().map) || {};
+      if (eerste) {
+        eerste = false;
+        const enkelHier = Object.entries(map).filter(([k, v]) => gedeeld[k] !== v);
+        if (enkelHier.length) fs.setDoc(ref, { map: Object.fromEntries(enkelHier) }, { merge: true }).catch(e => console.warn(e));
+        Object.assign(map, gedeeld);
+      } else map = { ...gedeeld };
+      bewaarLokaal(); melden();
+    }, e => console.warn('Verplaatste recepten niet bereikbaar', e));
+  });
+  const sleutel = id => id.replace(/[\/.#$\[\]]/g, '|');
+  window.Bord = {
+    // bord van dit recept: de verplaatsing als die er is, anders het oorspronkelijke bord
+    van: (id, oorspr) => map[sleutel(id)] || oorspr,
+    verplaatst: id => !!map[sleutel(id)],
+    onChange: f => { luisteraars.push(f); f(); },
+    zet(id, bord) {
+      map[sleutel(id)] = bord; bewaarLokaal(); melden();
+      return ref ? fs.setDoc(ref, { map: { [sleutel(id)]: bord } }, { merge: true }).catch(e => console.warn('Verplaatsing niet online bewaard', e)) : Promise.resolve();
+    },
+    terug(id) {
+      delete map[sleutel(id)]; bewaarLokaal(); melden();
+      return ref ? fs.setDoc(ref, { map: { [sleutel(id)]: fs.deleteField() } }, { merge: true }).catch(e => console.warn(e)) : Promise.resolve();
+    }
+  };
+})();

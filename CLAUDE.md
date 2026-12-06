@@ -1,4 +1,4 @@
-# Receptensite Michiel – overdracht (stand 11-11-2026)
+# Receptensite Michiel – overdracht (stand 06-12-2026)
 
 Je neemt het werk aan mijn receptensite over. Communiceer altijd in het Nederlands, ook na lang technisch werk.
 
@@ -11,7 +11,7 @@ Je neemt het werk aan mijn receptensite over. Communiceer altijd in het Nederlan
 - Site: https://michielpaesen.github.io/recepten/ (Jekyll op GitHub Pages; push naar main = publiceren, build duurt ±2 min)
 - Repo: michielpaesen/recepten. NOOIT de repo "test" gebruiken.
 - Lokale kopie staat in OneDrive (04 Claude\recepten): niet tegelijk op twee computers in deze map werken.
-- Firebase-project recepten-d1c0a (Firestore, publiek leesbaar). De ingebouwde browser van de Claude-app is aangemeld in de console (Michiels schoolaccount); is die sessie verlopen, dan meldt Michiel zelf opnieuw aan. Claude vult nooit wachtwoorden in.
+- Firebase-project recepten-d1c0a (Firestore, publiek leesbaar). Het schoolaccount staat in de console op /u/1/ (u/0 = gmail, geen toegang). De ingebouwde browser van de Claude-app is aangemeld in de console (Michiels schoolaccount); is die sessie verlopen, dan meldt Michiel zelf opnieuw aan. Claude vult nooit wachtwoorden in.
 
 ## Werkafspraken
 - Michiel wil zo weinig mogelijk zelf doen: wat Claude zelf kan (pushen na akkoord, Firebase-regels publiceren, controleren) doet Claude zelf, en vraagt Michiel enkel wat echt niet anders kan (aanmelden, keuzes, goedkeuring).
@@ -27,7 +27,7 @@ Je neemt het werk aan mijn receptensite over. Communiceer altijd in het Nederlan
 - Eén recept = _recepten/<slug>.md met front matter: title, bron, afbeelding, porties, tijd, tags, bord, toegevoegd (+ optioneel pin, eigen_id, link_id), daarna "## Ingrediënten" (lijst) en "## Bereiding" (genummerd).
 - _config.yml: borden: (slug + naam), groepen: (8 groepen met hun borden), filters: (enkel nog voor het weekmenu). Nieuw bord = toevoegen aan borden: EN aan een groep. Nu 75 borden.
 - Bestandsnamen/URL's van bestaande recepten niet wijzigen (weekmenu en favorieten verwijzen ernaar).
-- Firestore: favorieten/gedeeld, verborgen/gedeeld, weekmenu/<maandag> (dagen + optioneel middag), lijstje/gedeeld, eigen/<id> (formulier), links/<id> (geplakte links), pdfs/<id> + pdfdelen/<id>-<nr> (geüploade pdf's, base64 in stukjes van max 750 000 tekens, max 10 MB). Aanpassen/wissen van eigen, links, pdfs en pdfdelen mag niet volgens de regels. Gewijzigde firestore.rules publiceert Claude zelf, mee met de push: in de ingebouwde browser naar de console → Firestore → tabblad Rules (rechtstreekse URL's verwijzen door naar het overzicht, dus via Data → Rules klikken), alles selecteren, nieuwe regels plakken als paste-event (niet typen: de editor zet anders extra inspringingen), controleren dat de tekst gelijk is aan het bestand, Publish. Daarna nakijken met de REST-API (nieuwe verzameling leesbaar = 200).
+- Firestore: favorieten/gedeeld, verborgen/gedeeld, bordwissel/gedeeld, lijstje/{gedeeld|kruidvat|action}, weekmenu/<maandag> (dagen + optioneel middag), lijstje/gedeeld, eigen/<id> (formulier), links/<id> (geplakte links), pdfs/<id> + pdfdelen/<id>-<nr> (geüploade pdf's, base64 in stukjes van max 750 000 tekens, max 10 MB). Aanpassen/wissen van eigen, links, pdfs en pdfdelen mag niet volgens de regels. Gewijzigde firestore.rules publiceert Claude zelf, mee met de push: in de ingebouwde browser naar de console → Firestore → tabblad Rules (rechtstreekse URL's verwijzen door naar het overzicht, dus via Data → Rules klikken), alles selecteren, nieuwe regels plakken als paste-event (niet typen: de editor zet anders extra inspringingen), controleren dat de tekst gelijk is aan het bestand, Publish. Daarna nakijken met de REST-API (nieuwe verzameling leesbaar = 200).
 - Belangrijke bestanden: index.html (startpagina), weekmenu.html, boodschappen.html, toevoegen.html, eigen.html, klantenkaarten.html, _layouts/default.html (kop + menu), assets/style.css, assets/lijstje.js, week.js, db.js.
 - Dit bestand (CLAUDE.md) staat in exclude: van _config.yml en komt dus niet op de site.
 
@@ -36,6 +36,9 @@ Je neemt het werk aan mijn receptensite over. Communiceer altijd in het Nederlan
 - Startpagina: zoekbalk + per groep fototegels per bord met aantal (bordfoto wordt in de browser gekozen: topper eerst). Tik op tegel → #<bord>. Ook #groep-<slug>, #favorieten, #verwijderd.
 - Menu (☰ Menu, tegels MET symbolen): In huis, Weekmenu, Boodschappenlijstje, Klantenkaarten, Favorieten, Verwijderde recepten, Recept toevoegen.
 - Weekmenu: standaard enkel avond, "+ Middag" optioneel, 🎲, zelf ingetypte gerechten (tellen niet mee in top 20/historiek). De knop naar het boodschappenlijstje neemt enkel recepten MET ingrediënten mee.
+- Winkellijstjes (06-12-2026): op /boodschappen/ drie tabs: Boodschappen (lijstje/gedeeld), Kruidvat en Action (lijstje/kruidvat, lijstje/action; één groep, geen categorieën, geen receptkoppeling). Tab = #kruidvat / #action, window.LIJST_NAAM stuurt lijstje.js.
+- Recept verplaatsen (06-12-2026): ✏️-knop op elke kaart + keuzelijst op de receptpagina. Opslag in Firestore bordwissel/gedeeld ({map: {receptlink met | i.p.v. / en .: bordslug}}), via window.Bord in assets/lijst.js. Receptbestanden blijven ongewijzigd; index.html gebruikt bordVan(k).
+- Startpagina: rij "Laatst toegevoegd" (12 nieuwste, op `toegevoegd`) boven de bordtegels.
 - Boodschappenlijstje: tegels in Bring!-stijl (rood = te kopen, groen = recent), enkel tekst, geen symbolen; elk woord op een eigen regel, nooit afgebroken (een te lang woord wordt kleiner gezet).
 - Klantenkaarten: enkel Aldi (QR uit screenshot, groot op wit scherm, scherm blijft aan).
 - Recept toevoegen: bovenaan "Plak een link", daaronder "of" + knop "Kies een pdf" (één recept of een heel boekje), dan de wachtlijst (pdf's met label PDF); daaronder inklapbaar formulier om zelf een recept in te vullen.

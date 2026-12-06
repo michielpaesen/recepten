@@ -5,7 +5,7 @@ permalink: /boodschappen/
 ---
 <h1 id="titel">🛒 Boodschappenlijstje</h1>
 <nav class="winkeltabs" aria-label="Winkellijstjes">
-  <a href="#" data-w="gedeeld">🛒 Boodschappen</a>
+  <a href="#gedeeld" data-w="gedeeld">🛒 Boodschappen</a>
   <a href="#kruidvat" data-w="kruidvat">Kruidvat</a>
   <a href="#action" data-w="action">Action</a>
 </nav>
@@ -49,7 +49,7 @@ permalink: /boodschappen/
   // welk lijstje: #kruidvat, #action, anders het gewone boodschappenlijstje
   window.LIJST_NAAM = ({ kruidvat: 'kruidvat', action: 'action' })[location.hash.slice(1)] || 'gedeeld';
   document.querySelectorAll('.winkeltabs a').forEach(a => { a.classList.toggle('actief', a.dataset.w === window.LIJST_NAAM);
-    a.addEventListener('click', e => { e.preventDefault(); location.href = a.getAttribute('href') === '#' ? location.pathname : location.pathname + a.getAttribute('href'); location.reload(); }); });
+    a.addEventListener('click', e => { e.preventDefault(); location.hash = a.getAttribute('href'); location.reload(); }); });
   const WINKELNAAM = { gedeeld: 'Boodschappenlijstje', kruidvat: 'Kruidvat', action: 'Action' }[window.LIJST_NAAM];
   if (window.LIJST_NAAM !== 'gedeeld') document.getElementById('titel').textContent = '🛍️ ' + WINKELNAAM;
 </script>

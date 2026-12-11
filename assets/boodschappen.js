@@ -19,7 +19,9 @@
     plak: ['plak', 1], plakje: ['plak', 1], plakjes: ['plak', 1], plakken: ['plak', 1],
     takje: ['takje', 1], takjes: ['takje', 1], stengel: ['stengel', 1], stengels: ['stengel', 1], blaadjes: ['blaadje', 1], blaadje: ['blaadje', 1],
     snuf: ['vaag', 0], snufje: ['vaag', 0], snufjes: ['vaag', 0], mespunt: ['vaag', 0], mespuntje: ['vaag', 0], scheut: ['vaag', 0], scheutje: ['vaag', 0], scheutjes: ['vaag', 0],
-    handje: ['handje', 1], handjes: ['handje', 1], handvol: ['handje', 1], handjevol: ['handje', 1]
+    handje: ['handje', 1], handjes: ['handje', 1], handvol: ['handje', 1], handjevol: ['handje', 1], handen: ['handje', 1],
+    milliliter: ['ml', 1], centiliter: ['ml', 10], deciliter: ['ml', 100], lepel: ['ml', 15], lepels: ['ml', 15],
+    druppel: ['vaag', 0], druppels: ['vaag', 0], draai: ['vaag', 0], draaien: ['vaag', 0]
   };
 
   // ---- namen ----
@@ -89,6 +91,15 @@
   const DICHTHEID = { bloem: 0.6, suiker: 0.85, 'bruine suiker': 0.8, poedersuiker: 0.55, boter: 0.95, havermout: 0.4, rijst: 0.85, couscous: 0.7, paneermeel: 0.45, panko: 0.3, parmezaan: 0.4, 'geraspte kaas': 0.4, honing: 1.4, cacaopoeder: 0.45, maizena: 0.6, bakpoeder: 0.9, kokosrasp: 0.35 };
 
   const CATEGORIE = [
+    // eerst de uitzonderingen die anders in "Overige" of in de verkeerde groep vielen
+    ['Diepvries', /diepvries/],
+    ['Groenten & fruit', /^(chili|jalapeño|jalapeno|taugé|witloof|mesclun|salie|salieblaadjes|dragon|oesterzwammen|butternut|artisjokharten)$/],
+    ['Zuivel, kaas & eieren', /(boursin|philadelphia)|^(brie|camembert|pecorino|provolone|cottage cheese)$/],
+    ['Snacks & zoet', /^(rozijnen|dadels|pindas|amandelen|amandelschaafsel|cashewnoten|cashewstukjes|pijnboompitten|zonnebloempitten|pompoenpitten)$/],
+    ['Voorraadkast & kruiden', /(meel|sesamzaad|sesamzaadjes)$|^(soepbolletjes|soepparels|gomasio|kappertjes|bakspray|tamari|kokosrasp|chiazaad|baking soda|edelgistvlokken|kookwater|bbq-rub|balsamicocrème|balsamicoglazuur|kokosbloesemsuiker|neutrale olie)$/],
+    ['Pasta, rijst & granen', /^(linguini|casarecce|spirelli|havervlokken)$/],
+    ['Brood & deeg', /^(tacos?|taco shells?|tacoschelpen)$/],
+    ['Dranken', /^((droge )?(witte|rode) wijn|rosé wijn)$/],
     ['Voorraadkast & kruiden', /^(zout|peper|olie|olijfolie|zonnebloemolie|sesamolie|kokosolie|arachideolie|frituurolie|.*azijn|.*poeder|komijn|kaneel|kurkuma|nootmuskaat|oregano|tijm|rozemarijn|.*kruiden.*|.*kruidenmix|ras el hanout|chilivlokken|cayennepeper|laurier.*|suiker|bruine suiker|poedersuiker|bloem|maizena|bakpoeder|bakingsoda|zuiveringszout|vanille.*|sojasaus|ketjap manis|vissaus|oestersaus|worcestersaus|tabasco|sriracha|.*bouillon|mosterd|dijonmosterd|honing|ketchup|mayonaise|tomatenpuree|sesamzaad|paneermeel|panko|water|gochujang|harissa|sambal.*|teriyakisaus|.*chilisaus|.*saus|ahornsiroop|siroop.*|gist)$/],
     ['Voorraadkast & kruiden', /^(pindakaas|kokosmelk|kokosroom)$/],
     ['Pasta, rijst & granen', /^(pesto|rode pesto|groene pesto|tapenade|passata|tomatenblokjes|tomatensaus|pastasaus|kikkererwten|linzen)$/],
@@ -156,6 +167,9 @@
     const keer = s.match(/^(?:x|×|keer)\s*(\d+(?:[.,]\d+)?)\s*/); // "2 x 180 g"
     if (keer && n !== null) { n *= getal(keer[1]); s = s.slice(keer[0].length); }
     s = s.trim() + ' ';
+    // "paar handjes", "volle lepels", "flinke hand": het woordje ervoor hoort niet bij de naam
+    if (/^paar /.test(s)) { s = s.slice(5); if (n === null || n === 1) n = 2; }
+    s = s.replace(/^flink wat /, '').replace(/^(volle|flinke|royale|afgestreken) (?=(el|tl|eetlepels?|theelepels?|lepels?|hand|handen|handjes?|snuf|snufjes?|scheut|scheutjes?) )/, '');
     while (true) { const w = s.match(/^([a-zë.]+) /); if (w && WEG_WOORDEN.has(w[1]) && !/^(gedroogde|gerookte)$/.test(w[1])) s = s.slice(w[0].length); else break; }
     // eenheid (ook "200g")
     const e = s.match(/^([a-zë]+)\.?\s+/);

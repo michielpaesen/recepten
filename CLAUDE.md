@@ -59,6 +59,7 @@ Je neemt het werk aan mijn receptensite over. Communiceer altijd in het Nederlan
 - Pinterest zonder login geeft max ±50 pins per bord. Alle pins ophalen kan ingelogd via /resource/BoardFeedResource/get/ (Britts account). Op 06-11 zijn alle 1101 pins van de 81 eetborden nagekeken.
 
 ## Open punten
+- Boodschappenlijstje gebruiksvriendelijker (11-12): voorbeeld wacht op goedkeuring (https://claude.ai/artifact/KoA4sm8zR6AyiXh8unGtuP): eigen voorstelknoppen zodat het toetsenbord blijft staan + invulveld altijd in beeld. Fix voor namen/categorieën (assets/boodschappen.js) is gepubliceerd. Niet gekozen: één invulveld, ongedaan maken, offline afvinken, sneller van winkel wisselen.
 0. Pdf-upload (11-11): regels staan live. Nog te doen: één echte test-pdf uploaden en de avondverwerking nakijken.
 1. Voorstel wacht op goedkeuring: in het venster "Op boodschappenlijstje" (vanuit het weekmenu) een geel blok "Niet meegenomen (geen ingrediënten)" met per gerecht de reden (zelf ingetypt / enkel een link). Voorbeeld: https://claude.ai/artifact/PopxHsBU4P84Q4ut6nMQxn
 2. De Aldi-kaart aan de kassa testen.

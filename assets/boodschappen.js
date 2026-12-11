@@ -213,7 +213,8 @@
     if (stuk && (heeft('stuk') || heeft('teen') || naam === 'knoflook' || SAP_ML[naam])) {
       let g = 0;
       for (const k of Object.keys(rest)) { if (k === 'vaag') continue; const x = gram(naam, rest[k], k); if (x !== null) { g += x; delete rest[k]; } }
-      if (naam === 'knoflook') { const t = Math.ceil(g / 5); delen.push(t + (t > 1 ? ' teentjes' : ' teentje') + (t >= 8 ? ' (± ' + rond(t / 10, 0.5).toString().replace('.', ',') + ' bol)' : '')); }
+      if (g <= 0) { /* geen hoeveelheid bekend: niets tonen, dus geen "0 teentje" */ }
+      else if (naam === 'knoflook') { const t = Math.ceil(g / 5); delen.push(t + (t > 1 ? ' teentjes' : ' teentje') + (t >= 8 ? ' (± ' + rond(t / 10, 0.5).toString().replace('.', ',') + ' bol)' : '')); }
       else { const s = rond(g / stuk, naam === 'ei' || stuk >= 100 ? 1 : 0.5); delen.push(String(s).replace('.', ',') + ' stuk' + (s > 1 ? 's' : '') + (stuk >= 20 && g >= 50 && (heeft('g') || sommen.g) ? ' (± ' + rond(g, 10) + ' g)' : '')); }
     } else if (heeft('g') || (heeft('ml') && heeft('stuk'))) {
       // gewicht als basis; ml enkel omrekenen als we de dichtheid kennen. Verpakkingen (blik, pot, pak…) blijven apart staan: liever "400 g + 1 pak" dan een verkeerd totaal.

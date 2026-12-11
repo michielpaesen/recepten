@@ -103,9 +103,19 @@ dialog::backdrop { background:rgba(0,0,0,.4); }
 .blijst li.af .bnaam, .blijst li.af .bhoeveel { text-decoration:line-through; color:var(--muted); font-weight:400; }
 a.knop { display:inline-block; text-decoration:none; margin-bottom:20px; }
 /* boodschappenlijstje */
-.lijstvoeg { display:grid; grid-template-columns:2fr 1fr 1fr auto; gap:8px; margin-bottom:8px; }
-.lijstvoeg input, .bform input, .bform select { min-width:0; padding:11px 12px; font-size:1rem; border:1px solid var(--line); border-radius:10px; background:var(--card); color:var(--fg); }
-@media (max-width:560px) { .lijstvoeg { grid-template-columns:1fr 1fr; } .lijstvoeg #nnaam { grid-column:1 / -1; } .lijstvoeg .knop { grid-column:1 / -1; } }
+/* invulveld blijft bovenaan staan, met eigen voorstelknoppen */
+.invoerbalk { position:sticky; top:0; z-index:10; background:var(--bg); padding:8px 0; margin-bottom:8px; border-bottom:1px solid var(--line); }
+.invoerrij { display:flex; gap:8px; }
+.invoerrij input { flex:1; }
+.plus { flex:none; width:52px; border:0; border-radius:10px; background:var(--accent); color:#fff; font-size:1.7rem; line-height:1; cursor:pointer; touch-action:manipulation; }
+.voorstellen { display:flex; align-items:center; gap:6px; height:52px; overflow-x:auto; scrollbar-width:none; }
+.voorstellen::-webkit-scrollbar { display:none; }
+.voorstel { flex:none; height:40px; padding:0 14px; border:1px solid var(--line); border-radius:10px; background:var(--card); color:var(--fg); font:inherit; font-weight:600; white-space:nowrap; cursor:pointer; touch-action:manipulation; user-select:none; -webkit-user-select:none; }
+.voorstel.eigennaam { border:2px dashed var(--accent); }
+.invoerdetail { display:grid; grid-template-columns:1fr 1fr; gap:8px; }
+.tegel.flits { animation:flits 1s; }
+@keyframes flits { 0%, 60% { box-shadow:0 0 0 4px #f2b632; } 100% { box-shadow:0 0 0 0 transparent; } }
+.invoerbalk input, .bform input, .bform select { min-width:0; padding:11px 12px; font-size:1rem; border:1px solid var(--line); border-radius:10px; background:var(--card); color:var(--fg); }
 .litem { display:flex; align-items:center; gap:12px; transition:opacity .18s; }
 .litem.weg { opacity:.25; }
 .lvink { flex:none; width:24px; height:24px; border:2px solid var(--accent); border-radius:50%; background:none; cursor:pointer; padding:0; color:var(--accent); font-size:.85rem; line-height:1; }
@@ -257,8 +267,8 @@ body.kassaopen { overflow:hidden; }
 .pdfbalk i { display:block; height:100%; width:0; background:var(--accent); transition:width .3s; }
 
 /* winkellijstjes (tabs op het boodschappenlijstje) */
-.winkeltabs { display:flex; gap:8px; flex-wrap:wrap; margin:0 0 14px; }
-.winkeltabs a { border:1px solid var(--line); background:var(--card); color:var(--fg); border-radius:999px; padding:8px 16px; font-weight:600; text-decoration:none; }
+.winkeltabs { display:grid; grid-template-columns:1.5fr 1fr 1fr; gap:6px; max-width:520px; }
+.winkeltabs a { text-align:center; border:1px solid var(--line); background:var(--card); color:var(--fg); border-radius:999px; padding:6px 4px; font-weight:600; font-size:.95rem; white-space:nowrap; text-decoration:none; }
 .winkeltabs a.actief { background:var(--accent); color:#fff; border-color:var(--accent); }
 
 /* recept naar ander bord verplaatsen */

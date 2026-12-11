@@ -36,6 +36,7 @@ Je neemt het werk aan mijn receptensite over. Communiceer altijd in het Nederlan
 - Startpagina: zoekbalk + per groep fototegels per bord met aantal (bordfoto wordt in de browser gekozen: topper eerst). Tik op tegel → #<bord>. Ook #groep-<slug>, #favorieten, #verwijderd.
 - Menu (☰ Menu, tegels MET symbolen): In huis, Weekmenu, Boodschappenlijstje, Klantenkaarten, Favorieten, Verwijderde recepten, Recept toevoegen.
 - Weekmenu: standaard enkel avond, "+ Middag" optioneel, 🎲, zelf ingetypte gerechten (tellen niet mee in top 20/historiek). De knop naar het boodschappenlijstje neemt enkel recepten MET ingrediënten mee.
+- Invulveld boodschappenlijstje (11-12-2026): blijft bovenaan staan (sticky), eigen voorstelknoppen i.p.v. de datalist van de browser (preventDefault op pointerdown/mousedown houdt het toetsenbord open); Soort en Hoeveel verschijnen zodra het veld actief is. Geen zichtbare paginatitel, tabs op één rij.
 - Winkellijstjes (06-12-2026): op /boodschappen/ drie tabs: Boodschappen (lijstje/gedeeld), Kruidvat en Action (lijstje/kruidvat, lijstje/action; één groep, geen categorieën, geen receptkoppeling). Tab = #kruidvat / #action, window.LIJST_NAAM stuurt lijstje.js.
 - Recept verplaatsen (06-12-2026): ✏️-knop op elke kaart + keuzelijst op de receptpagina. Opslag in Firestore bordwissel/gedeeld ({map: {receptlink met | i.p.v. / en .: bordslug}}), via window.Bord in assets/lijst.js. Receptbestanden blijven ongewijzigd; index.html gebruikt bordVan(k).
 - Startpagina: rij "Laatst toegevoegd" (12 nieuwste, op `toegevoegd`) boven de bordtegels.
@@ -59,7 +60,7 @@ Je neemt het werk aan mijn receptensite over. Communiceer altijd in het Nederlan
 - Pinterest zonder login geeft max ±50 pins per bord. Alle pins ophalen kan ingelogd via /resource/BoardFeedResource/get/ (Britts account). Op 06-11 zijn alle 1101 pins van de 81 eetborden nagekeken.
 
 ## Open punten
-- Boodschappenlijstje gebruiksvriendelijker (11-12): voorbeeld wacht op goedkeuring (https://claude.ai/artifact/KoA4sm8zR6AyiXh8unGtuP): eigen voorstelknoppen zodat het toetsenbord blijft staan + invulveld altijd in beeld. Fix voor namen/categorieën (assets/boodschappen.js) is gepubliceerd. Niet gekozen: één invulveld, ongedaan maken, offline afvinken, sneller van winkel wisselen.
+- Boodschappenlijstje (11-12): nog op de gsm nakijken of het toetsenbord blijft staan bij het tikken op een voorstel en of het invulveld bovenaan blijft. Voorgesteld maar niet gekozen: één invulveld, ongedaan maken, offline afvinken, sneller van winkel wisselen.
 0. Pdf-upload (11-11): regels staan live. Nog te doen: één echte test-pdf uploaden en de avondverwerking nakijken.
 1. Voorstel wacht op goedkeuring: in het venster "Op boodschappenlijstje" (vanuit het weekmenu) een geel blok "Niet meegenomen (geen ingrediënten)" met per gerecht de reden (zelf ingetypt / enkel een link). Voorbeeld: https://claude.ai/artifact/PopxHsBU4P84Q4ut6nMQxn
 2. De Aldi-kaart aan de kassa testen.

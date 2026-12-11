@@ -3,19 +3,26 @@ layout: default
 title: Boodschappenlijstje
 permalink: /boodschappen/
 ---
-<h1 id="titel">🛒 Boodschappenlijstje</h1>
+<h1 id="titel" class="verborgen">🛒 Boodschappenlijstje</h1>
 <nav class="winkeltabs" aria-label="Winkellijstjes">
-  <a href="#gedeeld" data-w="gedeeld">🛒 Boodschappen</a>
+  <a href="#gedeeld" data-w="gedeeld">Boodschappen</a>
   <a href="#kruidvat" data-w="kruidvat">Kruidvat</a>
   <a href="#action" data-w="action">Action</a>
 </nav>
 <p id="fout" class="melding fout" hidden>Het lijstje kon niet online bewaard worden, dus wijzigingen staan voorlopig enkel op dit toestel.</p>
 
-<form id="nieuw" class="lijstvoeg" autocomplete="off">
-  <input id="nnaam" list="namen" placeholder="Wat moet er in huis? (bv. boter)" aria-label="Naam" required>
-  <input id="nspec" placeholder="Specificatie (bv. rood)" aria-label="Specificatie">
-  <input id="nhoev" placeholder="Hoeveel (bv. 250 g)" aria-label="Hoeveelheid">
-  <button class="knop">Toevoegen</button>
+<form id="nieuw" class="invoerbalk" autocomplete="off">
+  <div class="invoerrij">
+    <input id="nnaam" placeholder="Wat moet er in huis?" aria-label="Naam" enterkeyhint="done" autocapitalize="sentences">
+    <button class="plus" aria-label="Toevoegen">+</button>
+  </div>
+  <div id="invoerextra" hidden>
+    <div id="voorstellen" class="voorstellen"></div>
+    <div class="invoerdetail">
+      <input id="nspec" placeholder="Soort (bv. rood)" aria-label="Specificatie">
+      <input id="nhoev" placeholder="Hoeveel (bv. 2)" aria-label="Hoeveelheid">
+    </div>
+  </div>
 </form>
 <datalist id="namen"></datalist>
 
@@ -64,7 +71,7 @@ permalink: /boodschappen/
 
   function tegel(k, it, recent) {
     const h = L.hoeveel(it), cat = L.catVan(it.naam, it);
-    return '<li><button class="tegel' + (recent ? ' recent' : '') + '" data-k="' + esc(k) + '" aria-label="' + esc(hoofd(it.naam) + (it.spec ? ' ' + it.spec : '') + (h ? ', ' + h : '')) + (recent ? ' – terug op lijstje' : ' – afvinken') + '">'
+    return '<li><button class="tegel' + (recent ? ' recent' : '') + (k === flits ? ' flits' : '') + '" data-k="' + esc(k) + '" aria-label="' + esc(hoofd(it.naam) + (it.spec ? ' ' + it.spec : '') + (h ? ', ' + h : '')) + (recent ? ' – terug op lijstje' : ' – afvinken') + '">'
       + '<span class="tnaam">' + hoofd(it.naam).split(/\s+/).filter(Boolean).map(w => '<span>' + esc(w) + '</span>').join('') + '</span>'
       + (!recent && (it.spec || h) ? '<span class="tsub">' + esc([it.spec, h].filter(Boolean).join(' · ')) + '</span>' : '') + '</button></li>';
   }
@@ -100,14 +107,52 @@ permalink: /boodschappen/
       });
     });
   }
-  addEventListener('resize', pas);
+  // enkel bij een andere breedte: het openen van het toetsenbord verandert alleen de hoogte
+  let breedte = innerWidth;
+  addEventListener('resize', () => { if (innerWidth !== breedte) { breedte = innerWidth; pas(); } });
 
-  $('nieuw').addEventListener('submit', e => {
-    e.preventDefault();
-    L.voegToeTekst($('nnaam').value, $('nspec').value, $('nhoev').value);
-    $('nnaam').value = $('nspec').value = $('nhoev').value = '';
-    $('nnaam').focus();
-  });
+  // ---- invullen met eigen voorstelknoppen ----
+  // veelgekochte producten, zodat er ook voorstellen zijn voor wat nog nooit op het lijstje stond
+  const GEWOON = {
+    gedeeld: 'aardappel appel aubergine banaan basilicum bloem boter broccoli brood champignons chips chocolade citroen courgette eieren feta frieten fruit gehakt ham hagelslag kaas kipfilet knoflook koeken koffie komkommer melk mozzarella olijfolie paprika parmezaan pasta passata pesto rijst room sla slagroom spinazie suiker tomaat ui wortel wraps yoghurt zalm',
+    kruidvat: 'conditioner deo douchegel maandverband scheermesjes shampoo tampons tandenborstel tandpasta wattenstaafjes zeep zonnecrème',
+    action: 'batterijen kaarsen schoonmaakdoekjes sponsjes vuilniszakken'
+  }[window.LIJST_NAAM].split(' ');
+  function voorstellen() {
+    const q = $('nnaam').value.toLowerCase().trim();
+    let r = L.recent().map(([, it]) => it.naam);
+    if (q) {
+      const alle = [...new Set([...r, ...L.alleNamen(), ...GEWOON])];
+      r = [...alle.filter(n => n.startsWith(q)), ...alle.filter(n => !n.startsWith(q) && n.includes(q))];
+    }
+    r = [...new Set(r)].slice(0, 12);
+    let h = r.map(n => '<button type="button" class="voorstel" data-n="' + esc(n) + '">' + esc(hoofd(n)) + '</button>').join('');
+    if (q && !r.includes(q)) h += '<button type="button" class="voorstel eigennaam" data-n="' + esc(q) + '">+ ' + esc(hoofd(q)) + '</button>';
+    if ($('voorstellen').innerHTML !== h) { $('voorstellen').innerHTML = h; $('voorstellen').scrollLeft = 0; }
+  }
+  let flits = null, flitsTimer = null;
+  function voegToe(naam) {
+    const n = Boodschappen.enkelvoud(naam);
+    if (n) {
+      const spec = $('nspec').value, hoev = $('nhoev').value;
+      flits = L.sleutel(n, spec);
+      clearTimeout(flitsTimer); flitsTimer = setTimeout(() => flits = null, 1200);
+      $('nnaam').value = $('nspec').value = $('nhoev').value = '';
+      L.voegToeTekst(naam, spec, hoev);
+      $('nnaam').placeholder = '✓ ' + hoofd(n) + ' staat erop';
+      voorstellen();
+    }
+    $('nnaam').focus({ preventScroll: true });
+  }
+  // tikken op een voorstel of op + haalt de cursor niet uit het veld, zo blijft het toetsenbord staan
+  ['pointerdown', 'mousedown'].forEach(ev => $('nieuw').addEventListener(ev, e => { if (e.target.closest('button')) e.preventDefault(); }));
+  $('voorstellen').addEventListener('click', e => { const b = e.target.closest('button'); if (b) voegToe(b.dataset.n); });
+  $('nieuw').addEventListener('submit', e => { e.preventDefault(); voegToe($('nnaam').value); });
+  $('nnaam').addEventListener('input', voorstellen);
+  $('nieuw').addEventListener('focusin', () => { if ($('invoerextra').hidden) { $('invoerextra').hidden = false; voorstellen(); } });
+  $('nieuw').addEventListener('focusout', () => setTimeout(() => {
+    if (!$('nieuw').contains(document.activeElement)) { $('invoerextra').hidden = true; $('nnaam').placeholder = 'Wat moet er in huis?'; }
+  }, 150));
 
   // tikken = afvinken (of terugzetten), lang indrukken of rechtsklikken = aanpassen
   let bezig = null, lang = false, timer = null, start = null;
@@ -154,5 +199,5 @@ permalink: /boodschappen/
     } catch (e) {}
   });
 
-  L.onChange(teken);
+  L.onChange(() => { teken(); if (!$('invoerextra').hidden) voorstellen(); });
 </script>

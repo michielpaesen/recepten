@@ -18,7 +18,7 @@ permalink: /weekmenu/
 
 <section class="picker">
   <h2>🎲 Random kiezen</h2>
-  <p class="uitleg">Kiest uit alle hoofdgerechten. Duid labels aan om enkel daaruit te kiezen. Gerechten van de afgelopen 3 weken worden overgeslagen; zelf kiezen kan altijd. Voor de middag kiest 🎲 uit alle gerechten. Zelf ingetypte gerechten blijven altijd staan.</p>
+  <p class="uitleg">Kiest uit alle hoofdgerechten. Duid labels aan om enkel daaruit te kiezen. Gerechten die in de 3 weken ervoor of erna op het menu staan, worden overgeslagen; zelf kiezen kan altijd. Voor de middag kiest 🎲 uit alle gerechten. Zelf ingetypte gerechten blijven altijd staan.</p>
   <div id="pgroepen" class="tags">
     {% for g in site.groepen %}{% unless g.slug == 'zoet' or g.slug == 'hapjes-lunch' %}<button class="tag" data-groep="{{ g.slug }}">{{ g.naam }}</button>{% endunless %}{% endfor %}
   </div>
@@ -64,7 +64,7 @@ permalink: /weekmenu/
   const GROEPEN = {{ site.groepen | jsonify }};
   const BASIS = {{ '' | relative_url | jsonify }};
   const DAGEN = ['Maandag', 'Dinsdag', 'Woensdag', 'Donderdag', 'Vrijdag', 'Zaterdag', 'Zondag'];
-  const PAUZE = 3; // zoveel weken terug niet meer random kiezen
+  const PAUZE = 3; // zoveel weken ervoor en erna niet random opnieuw kiezen
 
   const perUrl = {}; R.forEach(r => perUrl[r.u] = r);
   const groepVan = {}; GROEPEN.forEach(g => g.borden.forEach(b => groepVan[b] = g.slug));
@@ -89,7 +89,7 @@ permalink: /weekmenu/
     const groepen = [...document.querySelectorAll('#pgroepen .actief')].map(b => b.dataset.groep);
     const tags = [...document.querySelectorAll('#pfilters .actief')].flatMap(b => b.dataset.tag.split('|'));
     const recent = new Set();
-    for (let n = 1; n <= PAUZE; n++) opMenu(Week.plus(week, -n)).forEach(u => recent.add(u));
+    for (let n = 1; n <= PAUZE; n++) [-n, n].forEach(w => opMenu(Week.plus(week, w)).forEach(u => recent.add(u)));
     return hoofd.filter(r => (!groepen.length || groepen.includes(groepVan[r.b])) && (!tags.length || r.g.some(t => tags.includes(t))) && !recent.has(r.u) && !Weg.has(r.u));
   };
   // middag: uit alle gerechten, zonder labels of pauze
@@ -110,7 +110,7 @@ permalink: /weekmenu/
       if (!r) { tekort = true; return; }
       bezet.add(r.u); rij(p)[p.i] = r.u;
     });
-    $('pinfo').textContent = tekort ? 'Er waren niet genoeg gerechten met deze labels die de laatste weken niet al op het menu stonden.' : '';
+    $('pinfo').textContent = tekort ? 'Er waren niet genoeg gerechten met deze labels die niet al in de weken ervoor of erna op het menu staan.' : '';
     Week.zet(week, dagen, middag);
   }
   document.querySelectorAll('.picker .tags .tag').forEach(b => b.addEventListener('click', () => { b.classList.toggle('actief'); toonPool(); }));

@@ -72,7 +72,7 @@ layout: default
     weg.addEventListener('click', () => { if (confirm('Dit recept verwijderen? Het verdwijnt uit de lijst en uit de random picker. Je kan het later terugzetten.')) { weg.disabled = true; Weg.toggle(h.dataset.id, true).finally(() => location.href = '{{ '/' | relative_url }}'); } });
     document.getElementById('terugzet').addEventListener('click', () => Weg.toggle(h.dataset.id, false));
     Weg.onChange(() => { const w = Weg.has(h.dataset.id); document.getElementById('isweg').hidden = !w; weg.hidden = w; });
-    // weekmenu: deze en volgende week
+    // weekmenu: deze week en de 3 volgende
     const DAGEN = ['Maandag', 'Dinsdag', 'Woensdag', 'Donderdag', 'Vrijdag', 'Zaterdag', 'Zondag'];
     const sel = document.getElementById('wmdag'), ok = document.getElementById('wmok'), id = h.dataset.id;
     const vandaag = Week.sleutel(new Date());
@@ -85,9 +85,9 @@ layout: default
     }));
     const vulDagen = () => {
       const keuze = sel.value;
-      sel.innerHTML = [0, 1].map(n => {
+      sel.innerHTML = [0, 1, 2, 3].map(n => {
         const k = Week.plus(Week.deze(), n), dagen = rij(k);
-        return '<optgroup label="' + (n ? 'Volgende week' : 'Deze week') + '">' + DAGEN.map((d, i) => {
+        return '<optgroup label="' + (n === 0 ? 'Deze week' : n === 1 ? 'Volgende week' : 'Week van ' + Week.datum(k).toLocaleDateString('nl-BE', { day: 'numeric', month: 'short' })) + '">' + DAGEN.map((d, i) => {
           const dt = Week.plusDagen(Week.datum(k), i), s = Week.sleutel(dt);
           if (s < vandaag) return '';
           return '<option value="' + k + '|' + i + '">' + d + ' ' + dt.toLocaleDateString('nl-BE', { day: 'numeric', month: 'short' }) + (dagen[i] === id ? ' ✓' : dagen[i] ? ' (vervangt ander gerecht)' : '') + '</option>';

@@ -1,8 +1,9 @@
-# Controleert elk halfuur of de site geen lege bestanden geeft en laat ze dan opnieuw opbouwen.
+# Controleert na elke publicatie of de site geen lege bestanden geeft en laat ze dan opnieuw opbouwen.
+# Pushes van andere workflows starten dit niet vanzelf: die roepen het zelf op (gh workflow run).
 name: Controle site
 on:
-  schedule:
-    - cron: "17,47 * * * *"
+  push:
+    branches: [main]
   workflow_dispatch:
     inputs:
       herbouw:
@@ -12,7 +13,9 @@ on:
 permissions:
   contents: read
   pages: write
-concurrency: controle-site
+concurrency:
+  group: controle-site
+  cancel-in-progress: true   # een nieuwere publicatie neemt het over
 jobs:
   controleer:
     runs-on: ubuntu-latest

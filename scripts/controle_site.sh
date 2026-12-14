@@ -26,6 +26,17 @@ controleer() {
 
 laatste_build() { gh api "repos/$GITHUB_REPOSITORY/pages/builds/latest" --jq "$1"; }
 
+# Eerst wachten tot de net gepushte versie (GITHUB_SHA) gepubliceerd is.
+if [ -n "${GITHUB_SHA:-}" ]; then
+  for _ in $(seq 1 40); do
+    case "$(laatste_build '.commit + " " + .status')" in
+      "$GITHUB_SHA built"|"$GITHUB_SHA errored") break ;;
+    esac
+    sleep "$PAUZE"
+  done
+  sleep "$PAUZE"
+fi
+
 controleer
 if [ ${#LEEG[@]} -gt 0 ]; then printf 'Leeg: %s\n' "${LEEG[@]}"
 elif [ "${FORCEER:-}" = true ]; then echo "Niets leeg, maar herbouwen is gevraagd."

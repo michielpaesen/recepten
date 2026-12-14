@@ -1,0 +1,26 @@
+# Controleert elk halfuur of de site geen lege bestanden geeft en laat ze dan opnieuw opbouwen.
+name: Controle site
+on:
+  schedule:
+    - cron: "17,47 * * * *"
+  workflow_dispatch:
+    inputs:
+      herbouw:
+        description: Ook herbouwen als niets leeg is (test)
+        type: boolean
+        default: false
+permissions:
+  contents: read
+  pages: write
+concurrency: controle-site
+jobs:
+  controleer:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Geen lege pagina's?
+        env:
+          GH_TOKEN: ${{ github.token }}
+          FORCEER: ${{ inputs.herbouw }}
+        run: bash scripts/controle_site.sh

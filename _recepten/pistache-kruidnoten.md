@@ -1,15 +1,14 @@
 ---
 title: "Pistache kruidnoten"
 bron: https://www.leukerecepten.nl/recepten/pistache-kruidnoten/
-afbeelding: /recepten/assets/ig/DgUcupZh0SP.jpg
-porties: 70
+afbeelding: https://www.leukerecepten.nl/app/uploads/2026/11/pistache-kruidnoten.jpg
 tijd: 1 u 55 min
 bord: baking-zoet
 tags: [vegetarisch, bakken]
 link_id: 98bsjfOV2JDphzHyJEms
 ---
 
-> Gedeeld via [Instagram](https://www.instagram.com/reel/DgUcupZh0SP/); het recept komt van leukerecepten.nl.
+> Gedeeld via [Instagram](https://www.instagram.com/reel/DgUcupZh0SP/); het recept komt van leukerecepten.nl. Goed voor ongeveer 70 stuks.
 
 ## Ingrediënten
 

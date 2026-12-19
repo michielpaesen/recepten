@@ -61,6 +61,7 @@ Je neemt het werk aan mijn receptensite over. Communiceer altijd in het Nederlan
 - Pinterest zonder login geeft max ±50 pins per bord. Alle pins ophalen kan ingelogd via /resource/BoardFeedResource/get/ (Britts account). Op 06-11 zijn alle 1101 pins van de 81 eetborden nagekeken.
 
 ## Open punten
+- Instagram (19-12): eerste avondrun van de lokale taak instagram-recepten-verwerken nakijken. De oude cloudtaak op claude.ai wissen (niet terug aanzetten, anders verwerken twee taken dezelfde links).
 - Boodschappenlijstje (11-12): nog op de gsm nakijken of het toetsenbord blijft staan bij het tikken op een voorstel en of het invulveld bovenaan blijft. Voorgesteld maar niet gekozen: één invulveld, ongedaan maken, offline afvinken, sneller van winkel wisselen.
 0. Pdf-upload (11-11): regels staan live. Nog te doen: één echte test-pdf uploaden en de avondverwerking nakijken.
 1. Voorstel wacht op goedkeuring: in het venster "Op boodschappenlijstje" (vanuit het weekmenu) een geel blok "Niet meegenomen (geen ingrediënten)" met per gerecht de reden (zelf ingetypt / enkel een link). Voorbeeld: https://claude.ai/artifact/PopxHsBU4P84Q4ut6nMQxn

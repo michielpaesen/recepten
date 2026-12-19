@@ -6,6 +6,7 @@ porties: 4
 bord: desserts
 tags: [vegetarisch, dessert]
 link_id: dQNRPBgnFiH8vNQamND8
+toegevoegd: "2026-12-19T08:37:42Z"
 ---
 
 ## Ingrediënten

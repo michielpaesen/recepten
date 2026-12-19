@@ -6,6 +6,7 @@ tijd: 1 u 55 min
 bord: baking-zoet
 tags: [vegetarisch, bakken]
 link_id: 98bsjfOV2JDphzHyJEms
+toegevoegd: "2026-12-19T08:37:42Z"
 ---
 
 > Gedeeld via [Instagram](https://www.instagram.com/reel/DgUcupZh0SP/); het recept komt van leukerecepten.nl. Goed voor ongeveer 70 stuks.

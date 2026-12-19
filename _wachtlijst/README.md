@@ -34,7 +34,7 @@ Werkinstructie voor Claude (geplande taak, elke avond rond 21 uur). Communiceer 
 - **Tags**: gebruik bestaande tags (vegetarisch, kip, gehakt, rund, varken & spek, vis, ovenschotel, …) waar ze kloppen.
 - **Foto**:
   - Pinterest/website: de URL van `pin.foto` of `bron.foto` mag rechtstreeks in `afbeelding`.
-  - Instagram: zet de foto om naar `assets/ig/<code>.webp` (480×360, bijgesneden) en gebruik `afbeelding: /recepten/assets/ig/<code>.webp`.
+  - Instagram: zet de foto om naar `assets/ig/<code>.webp` (480×360, bijgesneden) en gebruik `afbeelding: /recepten/assets/ig/<code>.webp`. Kan de pc geen webp maken, dan `.jpg` (zelfde maat).
 - Dubbel (zelfde bron al op de site)? Geen nieuw bestand; zet de status op `klaar` met `recept` naar het bestaande recept.
 
 ## Pdf's (`soort: pdf`)

@@ -14,19 +14,19 @@ toegevoegd: "2000-01-01T00:00:00Z"
 
 ## Ingrediënten
 
-- 1/2 cup olijfolie
-- 1/3 cup rodewijnazijn
+- 120 ml olijfolie
+- 80 ml rodewijnazijn
 - 2 teentjes look (fijngehakt)
 - 1 citroen (rasp)
 - 1 tl gedroogde oregano
 - zout en versgemalen zwarte peper
-- 1 pound fusilli (of andere kleine pasta)
+- 455 g fusilli (of andere kleine pasta)
 - 1 komkommer (in blokjes)
-- 1/3 cup paprika (in blokjes)
-- 1/4 cup rode ui (in ringen)
+- 80 ml paprika (in blokjes)
+- 60 ml rode ui (in ringen)
 - 1 pint druiventomaatjes (in de lengte gehalveerd)
-- 8 oz feta (in blokjes)
-- 1/2 cup kalamata-olijven (of een mix van olijven)
+- 225 g feta (in blokjes)
+- 120 ml kalamata-olijven (of een mix van olijven)
 
 ## Bereiding
 

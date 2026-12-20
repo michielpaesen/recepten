@@ -14,15 +14,15 @@ toegevoegd: "2017-09-03T16:40:54Z"
 
 ## Ingrediënten
 
-- 3 cups droge orecchiette of andere kleine pasta (of 4 1/2 cups gekookte pasta)
-- 1/3 cup pesto, of meer naar smaak
+- 720 ml droge orecchiette of andere kleine pasta (of 1080 ml gekookte pasta)
+- 80 ml pesto, of meer naar smaak
 - 2 el extra vierge olijfolie
 - 1/2 tl zout, of meer naar smaak
 - 1/4 tl knoflookpoeder
 - 1/4 tl gemalen zwarte peper
 - 1 tl balsamicoazijn, meer naar smaak
-- 1 1/2 cups gehalveerde kers- of druiventomaatjes
-- 1 1/2 cups kleine verse mozzarellabolletjes (of gehalveerde ciliegine)
+- 360 ml gehalveerde kers- of druiventomaatjes
+- 360 ml kleine verse mozzarellabolletjes (of gehalveerde ciliegine)
 - 6 blaadjes verse basilicum, fijngesneden
 - (optioneel) balsamicoglazuur
 

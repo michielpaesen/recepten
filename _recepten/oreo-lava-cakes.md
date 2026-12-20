@@ -14,18 +14,18 @@ toegevoegd: "2017-01-14T20:45:09Z"
 
 ## Ingrediënten
 
-- 1 cup halfpure chocolade (gehakt)
-- 3/4 cup magere of halfvolle melk
-- 1/2 cup bloem
+- 240 ml halfpure chocolade (gehakt)
+- 180 ml magere of halfvolle melk
+- 120 ml bloem
 - 1 tl bakpoeder
 - 2 el plantaardige olie
-- 1/4 cup Oreo-instantpuddingpoeder
-- 1/2 cup koude halfvolle melk
+- 60 ml Oreo-instantpuddingpoeder
+- 120 ml koude halfvolle melk
 
 ## Bereiding
 
 1. Meng in een kleine kom het puddingpoeder en de koude melk. Klop met een garde tot het helemaal glad is en er geen klontjes meer zijn. Laat ongeveer 5 minuten staan op kamertemperatuur. Het wordt dikker tot een pudding.
-2. Verwarm de oven voor op 350 °F (ca. 175 °C). Bespuit vier ramekins (4 oz) met bakspray met bloem. Heb je geen bakspray met bloem, vet de ramekins dan in, bestrooi ruim met bloem en tik ze ondersteboven uit om de overtollige bloem te verwijderen.
+2. Verwarm de oven voor op 350 °F (ca. 175 °C). Bespuit vier ramekins (van 120 ml) met bakspray met bloem. Heb je geen bakspray met bloem, vet de ramekins dan in, bestrooi ruim met bloem en tik ze ondersteboven uit om de overtollige bloem te verwijderen.
 3. Doe de gehakte chocolade en de melk in een grote mengkom. Verwarm ongeveer 1 minuut in de microgolfoven (dek de kom af met microgolfbestendig keukenpapier). Roer met een garde tot de chocolade grotendeels gesmolten is. Verwarm nog 1 minuut en roer tot de gesmolten chocolade helemaal egaal is. Je kan de chocolade met de melk ook au bain-marie smelten.
 4. Voeg de rest van de cakeingrediënten toe. Klop tot het beslag helemaal glad is.
 5. Vul de ramekins ongeveer half met beslag. Doe 2 el Oreo-pudding in het midden van elke ramekin. Verdeel de rest van het beslag over de vier ramekins en zorg dat de Oreo-vulling helemaal bedekt is. De cakes rijzen niet veel, dus 2/3 tot 3/4 vol is goed.

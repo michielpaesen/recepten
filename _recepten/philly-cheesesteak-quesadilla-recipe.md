@@ -15,11 +15,11 @@ toegevoegd: "2023-03-16T19:45:15Z"
 ## Ingrediënten
 
 - 2 bloemtortilla's (middelgroot/burrito-formaat)
-- 1/2 lb rundvlees (ribeye of topside), in dunne reepjes of blokjes
+- 225 g rundvlees (ribeye of topside), in dunne reepjes of blokjes
 - 1/2 middelgrote ui (gehakt)
 - 1/2 rode paprika (in blokjes)
 - 1/2 groene paprika (in blokjes)
-- 6 oz champignons (in blokjes)
+- 170 g champignons (in blokjes)
 - 3 sneetjes provolone (geen belegen kaas), gehalveerd
 - 1 el lichte olijfolie (verdeeld)
 - 1 teentje look (fijngehakt)

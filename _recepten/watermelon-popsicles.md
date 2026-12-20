@@ -14,9 +14,9 @@ toegevoegd: "2000-01-01T00:00:00Z"
 
 ## Ingrediënten
 
-- 3 cups watermeloen in blokjes
-- 1/2 cup Griekse yoghurt (natuur)
-- 1/4 cup kristalsuiker
+- 720 ml watermeloen in blokjes
+- 120 ml Griekse yoghurt (natuur)
+- 60 ml kristalsuiker
 - 1 el citroensap
 
 ## Bereiding

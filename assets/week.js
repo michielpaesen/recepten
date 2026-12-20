@@ -30,10 +30,15 @@
     onChange: f => { luisteraars.push(f); f(weken); },
     // middag weglaten = de middagen van die week blijven zoals ze zijn
     zet(k, dagen, middag) {
-      weken[k] = dagen.slice(0, 7);
-      if (middag) middagen[k] = middag.slice(0, 7);
+      const oudD = weken[k] || [], oudM = middagen[k] || [];
+      const nieuwD = dagen.slice(0, 7), nieuwM = middag ? middag.slice(0, 7) : null;
+      // enkel de aangepaste plekken gaan online, zodat een wijziging op het andere toestel blijft staan
+      const wijzD = nieuwD.map((v, i) => [i, v]).filter(([i, v]) => v !== (oudD[i] ?? null));
+      const wijzM = nieuwM ? nieuwM.map((v, i) => [i, v]).filter(([i, v]) => v !== (oudM[i] ?? null)) : [];
+      weken[k] = nieuwD;
+      if (nieuwM) middagen[k] = nieuwM;
       bewaarLokaal(); melden();
-      if (online) online.zet(k, weken[k], middagen[k]);
+      if (online && (wijzD.length || wijzM.length)) online.wijzig(k, wijzD, wijzM, weken[k], middagen[k]);
     }
   };
 
@@ -41,9 +46,19 @@
     if (!d) return;
     const { fs, db } = d;
     const col = fs.collection(db, 'weekmenu');
+    const gelukt = () => { if (fout) { fout = null; melden(); } };
     online = {
+      wijzig: (k, wijzD, wijzM, dagen, middag) => fs.runTransaction(db, async tx => {
+        const ref = fs.doc(col, k), snap = await tx.get(ref), oud = snap.exists() ? snap.data() : {};
+        const d = Array.isArray(oud.dagen) ? oud.dagen.slice() : Array(7).fill(null);
+        const m = Array.isArray(oud.middag) ? oud.middag.slice() : Array(7).fill(null);
+        wijzD.forEach(([i, v]) => d[i] = v); wijzM.forEach(([i, v]) => m[i] = v);
+        tx.set(ref, m.some(v => v !== null) ? { dagen: d, middag: m } : { dagen: d });
+      }).then(gelukt)
+        // zonder bereik lukt een transactie niet: dan de hele week, die Firestore verstuurt zodra er weer verbinding is
+        .catch(() => online.zet(k, dagen, middag)),
       zet: (k, dagen, middag) => fs.setDoc(fs.doc(col, k), middag && middag.some(v => v !== null) ? { dagen, middag } : { dagen })
-        .then(() => { if (fout) { fout = null; melden(); } })
+        .then(gelukt)
         .catch(e => { console.warn('Weekmenu niet online bewaard', e); fout = e; melden(); })
     };
     let eerste = true;

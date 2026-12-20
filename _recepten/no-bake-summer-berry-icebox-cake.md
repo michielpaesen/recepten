@@ -14,20 +14,20 @@ toegevoegd: "2017-01-23T21:53:49Z"
 
 ## Ingrediënten
 
-- 19 oz grahamcrackers
-- 8 oz roomkaas (zacht)
-- 2 pakjes vanille-instantpudding van 3,4 oz
-- 2 1/2 cups koude melk
-- 12 oz Cool Whip (of zelfgemaakte slagroom)
-- 3 cups verse aardbeien (in plakjes)
-- 1 1/2 cups verse blauwe bessen
-- 2 oz witte chocoladedruppels
+- 540 g grahamcrackers
+- 225 g roomkaas (zacht)
+- 2 pakjes vanille-instantpudding van 95 g
+- 600 ml koude melk
+- 340 g Cool Whip (of zelfgemaakte slagroom)
+- 720 ml verse aardbeien (in plakjes)
+- 360 ml verse blauwe bessen
+- 55 g witte chocoladedruppels
 
 ## Bereiding
 
 1. Klop de roomkaas en het droge puddingpoeder met een mixer in een grote kom tot een glad geheel.
 2. Klop er geleidelijk de melk door.
-3. Spatel er voorzichtig de Cool Whip of zelfgemaakte slagroom door; houd 1/2 cup apart.
+3. Spatel er voorzichtig de Cool Whip of zelfgemaakte slagroom door; houd 120 ml apart.
 4. Smeer een dun laagje Cool Whip in een vorm van 9x13 inch (ca. 23x33 cm), net genoeg om de bodem te bedekken.
 5. Leg 5 grahamcrackers in het midden van de vorm en nog 2 erbij, breek ze waar nodig zodat ze langs de randen passen.
 6. Smeer een laag puddingmengsel over de crackers en leg er een laag blauwe bessen en aardbeienplakjes op.

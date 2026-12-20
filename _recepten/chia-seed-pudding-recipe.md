@@ -17,7 +17,7 @@ toegevoegd: "2000-01-01T00:00:00Z"
 - 3 el chiazaad
 - 1 el ahornsiroop (of een andere zoetstof)
 - 1 tl vanille
-- 3/4 cup melk naar keuze
+- 180 ml melk naar keuze
 
 ## Bereiding
 

@@ -14,16 +14,16 @@ toegevoegd: "2026-07-03T15:28:01Z"
 
 ## Ingrediënten
 
-- 15 oz kikkererwten uit blik (afgespoeld en uitgelekt)
+- 425 g kikkererwten uit blik (afgespoeld en uitgelekt)
 - olijfoliespray
 - 1 el kruiden-knoflookmix
-- 8 oz farfalle (ongekookt)
+- 225 g farfalle (ongekookt)
 - zeezout (voor het pastawater)
 - 1 krop romainesla (gehakt)
 - 1 gegrilde kipfilet
 - 1 portie caesardressing met Griekse yoghurt
 - 2 avocado's (in plakjes)
-- 1/2 cup Parmezaanse kaas (vers geraspt, verdeeld)
+- 120 ml Parmezaanse kaas (vers geraspt, verdeeld)
 
 ## Bereiding
 
@@ -31,8 +31,8 @@ toegevoegd: "2026-07-03T15:28:01Z"
 2. Verwarm ondertussen de oven voor op 200 °C. Spoel de kikkererwten af, laat uitlekken en dep droog.
 3. Leg ze op een kleine bakplaat met opstaande rand. Bespuit met olijfolie en bestrooi met een paar snuifjes zout. Rooster 40 minuten in het midden van de oven, tot ze krokant zijn.
 4. Bespuit ze na het roosteren nog licht met olijfolie en meng ze met 1 el van de knoflook-kruidenmix tot ze bedekt zijn. Zo blijven de kruiden aan de geroosterde kikkererwten plakken.
-5. Doe daarna de uitgelekte [afgekoelde] pasta, gehakte romaine, 1/4 cup Parmezaanse kaas en de gesneden gegrilde kip in een grote mengkom.
-6. Voeg naar wens caesardressing met Griekse yoghurt toe; ongeveer 1/2 cup (min of meer) is goed.
+5. Doe daarna de uitgelekte [afgekoelde] pasta, gehakte romaine, 60 ml Parmezaanse kaas en de gesneden gegrilde kip in een grote mengkom.
+6. Voeg naar wens caesardressing met Griekse yoghurt toe; ongeveer 120 ml (min of meer) is goed.
 7. Breng op smaak met zout en versgemalen zwarte peper en meng alles.
 8. Doe de pastasalade in een serveerschaal en leg een paar plakjes avocado langs de rand.
 9. Werk af met de krokante gekruide kikkererwten en de kruiden die niet bleven plakken, en strooi de rest van de Parmezaanse kaas erover.

@@ -19,12 +19,12 @@ toegevoegd: "2000-01-01T00:00:00Z"
 - 3 teentjes look (fijngehakt)
 - 5 wortels (geschild, in stukjes van 1/2 inch)
 - 2 stengels selder (in stukjes van 1/2 inch)
-- 1 hele kip van 5 pound (zonder ingewanden)
+- 1 hele kip van 2270 g (zonder ingewanden)
 - 2 el sojasaus
-- 8 cups water
+- 1920 ml water
 - koosjer zout en versgemalen peper
-- 4 oz extra brede eiernoedels
-- 1/4 cup fijngehakte verse platte peterselie
+- 115 g extra brede eiernoedels
+- 60 ml fijngehakte verse platte peterselie
 
 ## Bereiding
 

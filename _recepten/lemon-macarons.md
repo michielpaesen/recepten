@@ -16,14 +16,14 @@ toegevoegd: "2017-02-05T12:37:22Z"
 
 - 2 siliconen macaronmatten
 - spuitzak met ronde spuitmond (of knip in nood een hoekje van een klein diepvrieszakje)
-- 3/4 cup poedersuiker
-- 3/4 cup gemalen amandelen
+- 180 ml poedersuiker
+- 180 ml gemalen amandelen
 - 1 tl fijn geraspte citroenschil
 - 2 grote eiwitten, op kamertemperatuur
-- 1/2 cup kristalsuiker
+- 120 ml kristalsuiker
 - 6 druppels gele voedingskleurstof
-- 3/4 cup poedersuiker (vulling)
-- 1/4 cup zachte boter
+- 180 ml poedersuiker (vulling)
+- 60 ml zachte boter
 - 1 el citroensap
 - 1 tl vanille
 

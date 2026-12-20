@@ -1,0 +1,7 @@
+---
+layout: null
+permalink: /zoek.json
+---
+{% comment %}Zoektekst per recept (titel + inhoud), pas opgehaald als er op de startpagina gezocht wordt.{% endcomment %}{
+{% for r in site.recepten %}{{ r.url | jsonify }}:{{ r.title | append: ' ' | append: r.content | strip_html | downcase | jsonify }}{% unless forloop.last %},{% endunless %}
+{% endfor %}}

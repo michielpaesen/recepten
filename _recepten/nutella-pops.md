@@ -14,13 +14,13 @@ toegevoegd: "2000-01-01T00:00:00Z"
 
 ## Ingrediënten
 
-- 1 cup opgeklopte topping (Cool Whip)
-- 1/2 cup melk
-- 1/4 cup plus 2 el Nutella
+- 240 ml opgeklopte topping (Cool Whip)
+- 120 ml melk
+- 60 ml plus 2 el Nutella
 
 ## Bereiding
 
-1. Klop in een middelgrote kom de Cool Whip, ½ cup melk en ¼ cup Nutella door elkaar. Meng in een aparte kleine kom de 2 el Nutella met 1 tl melk. (Dit is de Nutella-swirl.)
-2. Smeer een royale theelepel Nutella in een gelijke laag op de bodem van 6 kartonnen bekertjes (3 oz). Verdeel het Cool Whip-mengsel over de bekertjes.
+1. Klop in een middelgrote kom de Cool Whip, 120 ml melk en 60 ml Nutella door elkaar. Meng in een aparte kleine kom de 2 el Nutella met 1 tl melk. (Dit is de Nutella-swirl.)
+2. Smeer een royale theelepel Nutella in een gelijke laag op de bodem van 6 kartonnen bekertjes (van 90 ml). Verdeel het Cool Whip-mengsel over de bekertjes.
 3. Dek elk bekertje af met een klein vierkantje aluminiumfolie. Maak met een schilmesje een klein sneetje in het midden en steek er een houten stokje door. Vries 3 uur in of tot ze hard zijn.
 4. Knip bij het serveren een stukje van het bekertje af en trek het ijsje eruit.

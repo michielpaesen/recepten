@@ -23,7 +23,7 @@ layout: default
 <ul class="kaarten" id="kaarten" hidden>
   {% assign recepten = site.recepten | sort: 'title' %}
   {% for r in recepten %}
-  <li class="kaart" data-id="{{ r.url }}" data-bord="{{ r.bord }}" data-toegevoegd="{{ r.toegevoegd }}"{% if r.tags contains 'topper' %} data-topper{% endif %} data-tekst="{{ r.title | append: ' ' | append: r.content | strip_html | downcase | escape }}">
+  <li class="kaart" data-id="{{ r.url }}" data-bord="{{ r.bord }}" data-toegevoegd="{{ r.toegevoegd }}"{% if r.tags contains 'topper' %} data-topper{% endif %} data-tekst="{{ r.title | downcase | escape }}">
     <a href="{{ r.url | relative_url }}">
       {% if r.afbeelding %}<img src="{{ r.afbeelding }}" alt="" loading="lazy">{% else %}<div class="placeholder">🍽️</div>{% endif %}
       <span class="kaart-titel">{{ r.title }}</span>
@@ -55,8 +55,32 @@ layout: default
   // bord van een kaart: de verplaatsing van Michiel (zie Bord in lijst.js) of het oorspronkelijke bord
   const bordVan = k => Bord.van(k.dataset.id, k.dataset.bord);
 
+  // zoeken: accenten tellen niet, elk woord moet voorkomen, heel korte woorden ("ui", "ei") enkel als los woord
+  const norm = s => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+  function zoeker(q) {
+    const tests = q.split(/\s+/).filter(Boolean).map(w => {
+      if (w.length > 2) return t => t.includes(w);
+      const re = new RegExp('(^|[^a-z0-9])' + w.replace(/[^a-z0-9]/g, '\\$&') + '(s|en|er|eren)?($|[^a-z0-9])');
+      return t => re.test(t);
+    });
+    return t => tests.every(f => f(t));
+  }
+  const genormd = new Map(); // tekst per kaart, één keer genormaliseerd
+  const tekstVan = k => { let t = genormd.get(k); if (t === undefined) genormd.set(k, t = norm(k.dataset.tekst)); return t; };
+  // de volledige recepttekst staat apart (zoek.json) en komt pas binnen als er gezocht wordt
+  let zoektekst = null;
+  function laadZoektekst() {
+    if (zoektekst) return;
+    zoektekst = fetch('{{ "/zoek.json" | relative_url }}?v={{ site.time | date: "%s" }}')
+      .then(x => { if (!x.ok) throw new Error(x.status); return x.json(); })
+      .then(data => { kaarten.forEach(k => { const t = data[k.dataset.id]; if (t) k.dataset.tekst = t; }); genormd.clear(); toon(); })
+      .catch(e => { console.warn('Zoeken in ingrediënten niet geladen', e); zoektekst = null; });
+  }
+
   function toon() {
-    const q = zoek.value.toLowerCase().trim();
+    const q = norm(zoek.value).trim();
+    if (q) laadZoektekst();
+    const past = zoeker(q);
     const lijst = !!weergave || !!q;
     $('borden').hidden = lijst;
     $('nieuwrij').hidden = lijst || !$('nieuwkaarten').children.length;
@@ -69,7 +93,7 @@ layout: default
     const w = weergave || {};
     let n = 0;
     kaarten.forEach(k => {
-      const ok = Weg.has(k.dataset.id) === !!w.weg && (!w.fav || Fav.has(k.dataset.id)) && (!w.borden || w.borden.includes(bordVan(k))) && (!q || k.dataset.tekst.includes(q));
+      const ok = Weg.has(k.dataset.id) === !!w.weg && (!w.fav || Fav.has(k.dataset.id)) && (!w.borden || w.borden.includes(bordVan(k))) && (!q || past(tekstVan(k)));
       k.hidden = !ok; if (ok) n++;
     });
     const geenFav = !!w.fav && !Fav.size;
@@ -90,6 +114,7 @@ layout: default
   }
   window.addEventListener('hashchange', leesHash);
   zoek.addEventListener('input', toon);
+  zoek.addEventListener('focus', laadZoektekst);
   zoek.addEventListener('keydown', e => { if (e.key === 'Enter') zoek.blur(); });
   $('terugnaar').addEventListener('click', e => { e.preventDefault(); zoek.value = ''; history.pushState(null, '', location.pathname); leesHash(); });
 
@@ -164,4 +189,12 @@ layout: default
     if (weergave && weergave.fav) toon();
   });
   leesHash();
+  // na "terug" vanaf een recept: zoekopdracht en plaats in de lijst terugzetten
+  const terugGekomen = (performance.getEntriesByType('navigation')[0] || {}).type === 'back_forward';
+  addEventListener('pagehide', () => { try { sessionStorage.setItem('zoekstand', JSON.stringify({ q: zoek.value, y: scrollY, h: location.hash })); } catch (e) {} });
+  if (terugGekomen) {
+    let stand = null;
+    try { stand = JSON.parse(sessionStorage.getItem('zoekstand')); } catch (e) {}
+    if (stand && stand.h === location.hash) { zoek.value = stand.q || ''; toon(); requestAnimationFrame(() => scrollTo(0, stand.y || 0)); }
+  }
 </script>

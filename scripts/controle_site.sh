@@ -5,7 +5,7 @@
 set -u
 
 BASIS="https://michielpaesen.github.io/recepten/"
-BESTANDEN=("" boodschappen/ weekmenu/ toevoegen/ in-huis/ klantenkaarten/ eigen/
+BESTANDEN=("" boodschappen/ weekmenu/ toevoegen/ in-huis/ klantenkaarten/ eigen/ zoek.json
   assets/style.css assets/db.js assets/lijst.js assets/week.js assets/lijstje.js)
 PAUZE="${PAUZE:-15}"
 

@@ -25,6 +25,9 @@ permalink: /weekmenu/
   <div id="pfilters" class="tags">
     {% for f in site.filters %}<button class="tag" data-tag="{{ f.tags | join: '|' }}">{{ f.naam }}</button>{% endfor %}
   </div>
+  <div class="tags">
+    <button class="tag actief" id="meting" type="button" aria-pressed="true">Enkel met ingrediënten</button>
+  </div>
   <p class="knoppen">
     <button class="knop" id="vul">Vul de lege dagen</button>
     <button class="knop licht" id="alles">Hele week opnieuw</button>
@@ -84,16 +87,18 @@ permalink: /weekmenu/
   let week = uitHash();
 
   // ---- random ----
+  // recepten met enkel een link kunnen niet op het boodschappenlijstje: standaard niet willekeurig kiezen
+  const bruikbaar = r => !$('meting').classList.contains('actief') || r.l.length > 0;
   const opMenu = k => [...Week.dagen(k), ...Week.middag(k)].filter(isRecept);
   const kandidaten = () => {
     const groepen = [...document.querySelectorAll('#pgroepen .actief')].map(b => b.dataset.groep);
     const tags = [...document.querySelectorAll('#pfilters .actief')].flatMap(b => b.dataset.tag.split('|'));
     const recent = new Set();
     for (let n = 1; n <= PAUZE; n++) [-n, n].forEach(w => opMenu(Week.plus(week, w)).forEach(u => recent.add(u)));
-    return hoofd.filter(r => (!groepen.length || groepen.includes(groepVan[r.b])) && (!tags.length || r.g.some(t => tags.includes(t))) && !recent.has(r.u) && !Weg.has(r.u));
+    return hoofd.filter(r => (!groepen.length || groepen.includes(groepVan[r.b])) && (!tags.length || r.g.some(t => tags.includes(t))) && !recent.has(r.u) && !Weg.has(r.u) && bruikbaar(r));
   };
   // middag: uit alle gerechten, zonder labels of pauze
-  const kandidatenMiddag = () => R.filter(r => !Weg.has(r.u));
+  const kandidatenMiddag = () => R.filter(r => !Weg.has(r.u) && bruikbaar(r));
   const schud = lijst => { const a = lijst.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
   // plekken: [{ m: 'avond'|'middag', i }]; zelf ingetypte gerechten worden nooit overschreven
   function vul(plekken, ookTekst) {
@@ -113,7 +118,7 @@ permalink: /weekmenu/
     $('pinfo').textContent = tekort ? 'Er waren niet genoeg gerechten met deze labels die niet al in de weken ervoor of erna op het menu staan.' : '';
     Week.zet(week, dagen, middag);
   }
-  document.querySelectorAll('.picker .tags .tag').forEach(b => b.addEventListener('click', () => { b.classList.toggle('actief'); toonPool(); }));
+  document.querySelectorAll('.picker .tags .tag').forEach(b => b.addEventListener('click', () => { b.classList.toggle('actief'); if (b.id === 'meting') b.setAttribute('aria-pressed', b.classList.contains('actief')); toonPool(); }));
   const toonPool = () => $('pinfo').textContent = kandidaten().length + ' gerechten om uit te kiezen.';
   const alle7 = [0, 1, 2, 3, 4, 5, 6];
   const middagPlekken = () => { const m = Week.middag(week); return alle7.filter(i => m[i] !== null).map(i => ({ m: 'middag', i })); };
@@ -129,8 +134,9 @@ permalink: /weekmenu/
   let kiesPlek = { m: 'avond', i: 0 };
   const zetPlek = (p, v) => { const d = Week.dagen(week), m = Week.middag(week); (p.m === 'avond' ? d : m)[p.i] = v; Week.zet(week, d, m); };
   function toonKeuze() {
-    const q = $('kieszoek').value.toLowerCase().trim();
-    const res = R.filter(r => !Weg.has(r.u) && (!q || r.t.toLowerCase().includes(q))).sort((a, b) => a.t.localeCompare(b.t)).slice(0, 60);
+    const norm = s => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+    const woorden = norm($('kieszoek').value).split(/\s+/).filter(Boolean);
+    const res = R.filter(r => !Weg.has(r.u) && woorden.every(w => norm(r.t).includes(w))).sort((a, b) => a.t.localeCompare(b.t)).slice(0, 60);
     $('kieslijst').innerHTML = res.map(r => '<li><button data-u="' + esc(r.u) + '">' + (r.i ? '<img src="' + esc(r.i) + '" alt="" loading="lazy">' : '<span class="mini">🍽️</span>') + '<span>' + esc(r.t) + '</span></button></li>').join('') || '<li class="uitleg">Niets gevonden.</li>';
   }
   function toonSnel() {

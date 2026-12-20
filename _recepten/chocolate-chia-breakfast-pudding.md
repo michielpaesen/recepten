@@ -14,7 +14,7 @@ toegevoegd: "2000-01-01T00:00:00Z"
 
 ## Ingrediënten
 
-- 1 cup ongezoete sojamelk
+- 240 ml ongezoete sojamelk
 - 3 el hele chiazaadjes
 - 2 medjooldadels
 - 1 el cacaopoeder (Dutch-process)
@@ -22,8 +22,8 @@ toegevoegd: "2000-01-01T00:00:00Z"
 - 1 tl pure vanille-extract
 - ⅛ tl gemalen kaneel
 - ½ banaan
-- ½ cup verse frambozen
-- ¼ cup vegan granola
+- 120 ml verse frambozen
+- 60 ml vegan granola
 
 ## Bereiding
 

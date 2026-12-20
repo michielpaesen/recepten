@@ -14,14 +14,14 @@ toegevoegd: "2017-01-15T19:27:36Z"
 
 ## Ingrediënten
 
-- 1/2 cup (1 stick) boter, op kamertemperatuur
-- 3/4 cup aangedrukte bruine suiker
+- 120 ml (1 stick) boter, op kamertemperatuur
+- 180 ml aangedrukte bruine suiker
 - 1 tl vanille
-- 2 cups bloem
-- 1 blik (14 oz) gezoete gecondenseerde melk
-- 1/2 cup halfpure chocoladedruppels
-- 1/2 cup fijngehakte walnoten of pecannoten
-- 1 pound pure chocolade om te omhullen (candy coating)
+- 480 ml bloem
+- 1 blik (395 g) gezoete gecondenseerde melk
+- 120 ml halfpure chocoladedruppels
+- 120 ml fijngehakte walnoten of pecannoten
+- 455 g pure chocolade om te omhullen (candy coating)
 
 ## Bereiding
 

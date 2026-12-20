@@ -14,9 +14,9 @@ toegevoegd: "2000-01-01T00:00:00Z"
 
 ## Ingrediënten
 
-- 1 cup (125 g) verse frambozen
+- 125 g verse frambozen
 - 2 el honing
-- 2 cups (480 g) Griekse vanilleyoghurt
+- 480 g Griekse vanilleyoghurt
 - rasp en sap van 1 citroen
 
 ## Bereiding

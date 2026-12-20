@@ -14,7 +14,7 @@ toegevoegd: "2018-02-27T13:31:27Z"
 
 ## Ingrediënten
 
-- 12 oz fusilli (gekookt volgens de verpakking; ik gebruikte driekleurige)
+- 340 g fusilli (gekookt volgens de verpakking; ik gebruikte driekleurige)
 - 2 el olijfolie voor de saus + 1 el om de kip te bakken
 - 2 el citroensap
 - 2 el appelciderazijn
@@ -24,11 +24,11 @@ toegevoegd: "2018-02-27T13:31:27Z"
 - 1/2 tl zout (of naar smaak)
 - 1/2 tl peper (of naar smaak)
 - 1/4 tl cayennepeper (optioneel, naar smaak)
-- 1 1/4 pound kipfilet zonder vel en been (in hapklare stukjes, gekruid met zout en peper)
-- 1 cup romatomaten (in blokjes)
-- 1 cup verse basilicumblaadjes (losjes in de maatbeker, in dunne reepjes)
-- 1 cup komkommer (geschild en in blokjes)
-- 1/2 cup geraspte Parmezaanse kaas (of meer naar wens)
+- 565 g kipfilet zonder vel en been (in hapklare stukjes, gekruid met zout en peper)
+- 240 ml romatomaten (in blokjes)
+- 240 ml verse basilicumblaadjes (losjes in de maatbeker, in dunne reepjes)
+- 240 ml komkommer (geschild en in blokjes)
+- 120 ml geraspte Parmezaanse kaas (of meer naar wens)
 
 ## Bereiding
 

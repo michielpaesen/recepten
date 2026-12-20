@@ -14,10 +14,10 @@ toegevoegd: "2000-01-01T00:00:00Z"
 
 ## Ingrediënten
 
-- 2 bekers Yoplait French Vanilla-yoghurt van 6 oz
+- 2 bekers Yoplait French Vanilla-yoghurt van 170 g
 - 1 el chiazaad
-- 1/3 cup frambozen
-- 1/4 cup blauwe bessen
+- 80 ml frambozen
+- 60 ml blauwe bessen
 - 1 kiwi, in plakjes
 - 3 aardbeien, in plakjes
 - 2 el granola

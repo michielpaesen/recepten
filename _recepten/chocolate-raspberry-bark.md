@@ -14,15 +14,15 @@ toegevoegd: "2000-01-01T00:00:00Z"
 
 ## Ingrediënten
 
-- 12 oz pure chocolade
-- 8 oz frambozen (gewassen en gedroogd)
+- 340 g pure chocolade
+- 225 g frambozen (gewassen en gedroogd)
 
 ## Bereiding
 
 1. Leg een vel bakpapier of aluminiumfolie op een plat bord of dienblad.
 2. Wrijf koekjesuitstekers in met olie.
 3. Smelt de chocolade zoals op de verpakking staat.
-4. Giet of schep de chocolade in de koekjesuitstekers (1 - 2 oz per uitsteker); houd wat apart om erover te sprenkelen.
+4. Giet of schep de chocolade in de koekjesuitstekers (30 à 60 g per uitsteker); houd wat apart om erover te sprenkelen.
 5. Duw de frambozen ondersteboven in de chocolade zolang die nog zacht is.
 6. Laat 30 - 60 minuten opstijven in de koelkast, tot je ze uit de uitstekers kan halen.
 7. Sprenkel de rest van de chocolade over de frambozen.

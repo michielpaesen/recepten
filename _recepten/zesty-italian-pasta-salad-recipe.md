@@ -14,19 +14,19 @@ toegevoegd: "2000-01-01T00:00:00Z"
 
 ## Ingrediënten
 
-- 1 lb farfalle, fusilli, schelpjes of penne
+- 455 g farfalle, fusilli, schelpjes of penne
 - 1 pint kerstomaatjes (gehalveerd)
-- 1 blik (6 oz) hele olijven (gehalveerd)
-- 8 oz mini-mozzarellabolletjes
-- 1/4 cup geraspte Parmezaanse kaas
-- 3 oz salami (gedroogd), in drie of vier stukken gesneden
+- 1 blik (170 g) hele olijven (gehalveerd)
+- 225 g mini-mozzarellabolletjes
+- 60 ml geraspte Parmezaanse kaas
+- 85 g salami (gedroogd), in drie of vier stukken gesneden
 - 3 el peterselie (gehakt)
 - 1 kleine sjalot (fijngehakt)
 - 1/2 tl grof zeezout
 - 1/4 tl gemalen zwarte peper
-- 1 cup vinaigrette (je favoriete)
-- 1/4 cup geroosterde rode paprika (in reepjes)
-- 1/4 cup gemarineerde artisjokken (gehakt)
+- 240 ml vinaigrette (je favoriete)
+- 60 ml geroosterde rode paprika (in reepjes)
+- 60 ml gemarineerde artisjokken (gehakt)
 - 4 pepperoncini (zonder zaadjes en steel, in dunne ringetjes)
 
 ## Bereiding

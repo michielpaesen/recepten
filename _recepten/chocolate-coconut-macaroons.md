@@ -13,8 +13,8 @@ toegevoegd: "2017-01-15T18:08:22Z"
 
 ## Ingrediënten
 
-- 1 cup geraspte kokos, ongezoet
-- ½ cup amandelmeel (gemalen amandelen)
+- 240 ml geraspte kokos, ongezoet
+- 120 ml amandelmeel (gemalen amandelen)
 - 4 tot 6 el cacaopoeder, ongezoet (naar smaak)
 - 4 el ahornsiroop
 - 3 tot 4 el kokosolie, gesmolten

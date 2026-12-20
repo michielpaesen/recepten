@@ -14,11 +14,11 @@ toegevoegd: "2000-01-01T00:00:00Z"
 
 ## Ingrediënten
 
-- 1 cup (250 g) gladde pindakaas
-- 1/2 cup (120 g) Griekse vanilleyoghurt
-- 3/4 cup (180 ml) melk
+- 250 g gladde pindakaas
+- 120 g Griekse vanilleyoghurt
+- 180 ml melk
 - 2 el honing (meer naar smaak)
-- 1 cup (175 g) chocolade (gehakt)
+- 175 g chocolade (gehakt)
 - 2 el (30 g) kokosolie
 - 1 el gladde pindakaas
 - gezouten pinda's (gehakt, optioneel)

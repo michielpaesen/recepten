@@ -18,7 +18,7 @@ toegevoegd: "2026-12-05T19:39:07Z"
 - 1 tl Italiaanse kruiden
 - 4 el mascarpone
 - 10 kerstomaatjes, gehalveerd
-- 1/2 cup kippenbouillon (± 120 ml)
+- 120 ml kippenbouillon
 - 3 el tomatenpuree
 - 1 el basilicum, fijngehakt
 - zout, peper, parmezaan en basilicum om af te werken

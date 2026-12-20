@@ -14,11 +14,11 @@ toegevoegd: "2000-01-01T00:00:00Z"
 
 ## Ingrediënten
 
-- ½ cup grove havervlokken
+- 120 ml grove havervlokken
 - 1 schep proteïnepoeder (de mijne is 30 g)
 - ½ el chiazaad
-- ½ cup melk
-- ¼ cup magere Griekse yoghurt
+- 120 ml melk
+- 60 ml magere Griekse yoghurt
 - 1-2 tl ahornsiroop of honing (optioneel, om zoeter te maken)
 
 ## Bereiding

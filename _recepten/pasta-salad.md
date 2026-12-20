@@ -14,20 +14,20 @@ toegevoegd: "2000-01-01T00:00:00Z"
 
 ## Ingrediënten
 
-- 1 pound driekleurige fusilli
+- 455 g driekleurige fusilli
 - 1 rode paprika, in blokjes
 - 1 groene paprika, in blokjes
-- 1/4 pound Genuasalami, in blokjes
-- 1/4 pound pepperoniworst, in blokjes
-- 1 blik (6 oz) zwarte olijven in schijfjes, uitgelekt
-- 1/2 pound Asiago-kaas, in blokjes
-- 1 zakje (0,7 oz) Italiaanse dressingmix
-- 3/4 cup olijfolie
-- 1/2 cup balsamicoazijn
+- 115 g Genuasalami, in blokjes
+- 115 g pepperoniworst, in blokjes
+- 1 blik (170 g) zwarte olijven in schijfjes, uitgelekt
+- 225 g Asiago-kaas, in blokjes
+- 1 zakje (20 g) Italiaanse dressingmix
+- 180 ml olijfolie
+- 120 ml balsamicoazijn
 - 2 el verse kruiden zoals peterselie en/of oregano
 - 1/4 tl tafelzout
 - 1/4 tl gemalen zwarte peper
-- 2 cups druiventomaatjes, gehalveerd
+- 480 ml druiventomaatjes, gehalveerd
 
 ## Bereiding
 

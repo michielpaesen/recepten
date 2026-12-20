@@ -155,7 +155,12 @@
     let inhoud = null;
     const ph = s.match(/\((?:ca\.? |ongeveer |± )?(\d+[.,]?\d*)\s*(g|gr|gram|ml|kg|l|cl)\b[^)]*\)/);
     if (ph) inhoud = getal(ph[1]) * EENHEID[ph[2]][1];
-    s = s.replace(/\(.*?\)/g, ' ').replace(/\s+/g, ' ');
+    for (let vorig; vorig !== s;) { vorig = s; s = s.replace(/\([^()]*\)/g, ' '); } // ook "((optioneel))"
+    s = s.replace(/[()]/g, ' ').replace(/\s+/g, ' ');
+    // "tomaat: 1 stuk" → "1 stuk tomaat"; "topping: basilicum" → "basilicum"
+    s = s.replace(/^ ([^:\d]{1,40}):\s*(\d[\d.,\/]*)\s*(g|gr|gram|kg|ml|cl|dl|l|el|tl|stuks?|plak(?:jes?|ken)?|deel)?\b(.*)$/,
+      (m, naam, getal, eh, rest) => ' ' + getal + ' ' + (eh && eh !== 'deel' ? eh + ' ' : '') + naam.trim() + ' ' + rest.trim() + ' ');
+    s = s.replace(/^ [^:\d]{1,30}:\s+/, ' ');
     // "sap van 1 citroen", "rasp van een halve citroen"
     s = s.replace(/^ (sap|rasp|zeste|schil|het sap|de rasp) (en (sap|rasp) )?van (een |(\d+(?:\.\d+)?) )?(halve )?/, (m, a, b, c, een, getal, half) => ' ' + (half ? '0.5 ' : getal ? getal + ' ' : '1 '));
     s = s.replace(/^ (optioneel|eventueel|hoeveelheid|extra)\s*:?\s*/, ' ');

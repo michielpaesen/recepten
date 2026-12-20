@@ -9,11 +9,35 @@
   let staat = { items: {}, cats: {} };
   try { const x = JSON.parse(localStorage.getItem(LS) || 'null'); if (x && x.items) staat = { items: x.items, cats: x.cats || {} }; } catch (e) {}
   const luisteraars = [];
-  // nieuw toegevoegde items die de server nog niet heeft (bv. zonder bereik); enkel die gaan later opnieuw mee
+  // wijzigingen die de server nog niet heeft (bv. zonder bereik): { sleutel: { t: wanneer, item: nieuwe stand of null = gewist } }
   let wacht = {};
   try { wacht = JSON.parse(localStorage.getItem(LS + '-wacht') || '{}') || {}; } catch (e) {}
   const bewaarWacht = () => { try { localStorage.setItem(LS + '-wacht', JSON.stringify(wacht)); } catch (e) {} };
-  let online = null, fout = false;
+  // formaat van een vorige versie (het item zelf) omzetten
+  Object.entries(wacht).forEach(([k, v]) => { if (v && v.naam) wacht[k] = { t: v.t || Date.now(), item: v }; });
+  let online = null, fout = false, bezig = false, lopend = 0;
+  // laatste keer dat een item veranderde
+  const stempel = it => Math.max(it.t || 0, it.af || 0, it.w || 0);
+  // wachtende wijzigingen toepassen; wat daarna elders veranderd is, wint
+  function verwerk(items, open) {
+    open.forEach(([k, { t, item }]) => {
+      if (items[k] && stempel(items[k]) > t) return;
+      if (item) items[k] = kopie(item); else delete items[k];
+    });
+  }
+  // wat bevestigd is uit de wachtrij halen (tenzij het intussen opnieuw veranderde)
+  function bevestig(open) {
+    open.forEach(([k, v]) => { if (wacht[k] && wacht[k].t === v.t) delete wacht[k]; });
+    bewaarWacht();
+  }
+  function stuurWacht() {
+    const open = Object.entries(wacht);
+    // niet zolang er nog een gewone wijziging onderweg is: die zou anders dubbel tellen
+    if (!online || bezig || lopend || !open.length) return;
+    bezig = true;
+    online(s => verwerk(s.items, open)).then(gelukt => { bezig = false; if (gelukt) bevestig(open); });
+  }
+  addEventListener('online', stuurWacht);
   const melden = () => luisteraars.forEach(f => f());
   const bewaarLokaal = () => { try { localStorage.setItem(LS, JSON.stringify(staat)); } catch (e) {} };
 
@@ -39,7 +63,6 @@
   const catVan = (naam, it) => (it && it.cat) || staat.cats[naam] || B.categorie(naam);
 
   // één item (nieuw of bijtellen) in een items-object zetten
-  const ontbreekt = (s, k, it) => !s[k] || (s[k].af && s[k].af < it.t);
   function bij(items, e, nu) {
     const k = sleutel(e.naam, e.spec);
     const oud = items[k];
@@ -61,17 +84,18 @@
   // wijziging: meteen lokaal, daarna als transactie online (zodat jullie elkaar niet overschrijven)
   function wijzig(fn) {
     const nu = Date.now();
-    const stondOpen = Object.keys(staat.items).filter(k => !staat.items[k].af);
-    fn(staat, nu); snoei(staat.items);
-    // wat nu gewist of afgevinkt is, hoeft niet meer verstuurd te worden
-    stondOpen.forEach(k => { if (!staat.items[k] || staat.items[k].af) delete wacht[k]; });
-    const nieuw = Object.keys(staat.items).filter(k => staat.items[k].t === nu && !staat.items[k].af);
-    nieuw.forEach(k => wacht[k] = kopie(staat.items[k]));
-    bewaarWacht(); bewaarLokaal(); melden();
+    const voor = {};
+    Object.entries(staat.items).forEach(([k, it]) => voor[k] = JSON.stringify(it));
+    fn(staat, nu);
+    // wat veranderde onthouden tot de server het bevestigt (vóór het snoeien: dat is geen keuze van de gebruiker)
+    const sleutels = [...new Set([...Object.keys(voor), ...Object.keys(staat.items)])].filter(k => voor[k] !== JSON.stringify(staat.items[k]));
+    sleutels.forEach(k => { const it = staat.items[k]; if (it) it.w = nu; wacht[k] = { t: nu, item: it ? kopie(it) : null }; });
+    const open = sleutels.map(k => [k, wacht[k]]);
+    snoei(staat.items); bewaarWacht(); bewaarLokaal(); melden();
     if (!online) return Promise.resolve();
-    return online(s => { fn(s, nu); snoei(s.items); }).then(gelukt => {
-      if (gelukt) { nieuw.forEach(k => delete wacht[k]); bewaarWacht(); }
-    });
+    lopend++;
+    return online(s => { fn(s, nu); sleutels.forEach(k => { if (s.items[k]) s.items[k].w = nu; }); snoei(s.items); })
+      .then(gelukt => { lopend--; if (gelukt) { bevestig(open); stuurWacht(); } });
   }
 
   // icoon per product: alleen een emoji als die het product echt toont, anders null (de tegel toont dan de beginletter)
@@ -159,19 +183,16 @@
     let eerste = true;
     fs.onSnapshot(ref, snap => {
       const online_ = { items: (snap.exists() && snap.data().items) || {}, cats: (snap.exists() && snap.data().cats) || {} };
+      // bij de eerste verbinding (of na een mislukte poging) alsnog versturen wat wacht; nooit de hele lokale kopie
+      const nodig = eerste || fout;
       if (eerste) {
         eerste = false;
-        // wat zonder verbinding toegevoegd werd, alsnog online zetten (niet de hele lokale kopie: dan komt gewist terug)
-        const open = Object.entries(wacht);
-        if (open.length && snap.exists()) {
-          online(s => open.forEach(([k, it]) => { if (ontbreekt(s.items, k, it)) s.items[k] = it; }))
-            .then(gelukt => { if (gelukt) { open.forEach(([k]) => delete wacht[k]); bewaarWacht(); } });
-        }
-        else if (!snap.exists() && Object.keys(staat.items).length) { online(s => { Object.assign(s.items, staat.items); Object.assign(s.cats, staat.cats); }); return; }
+        if (!snap.exists() && Object.keys(staat.items).length) { online(s => { Object.assign(s.items, staat.items); Object.assign(s.cats, staat.cats); }); return; }
       }
       // wat de server nog niet heeft, blijft zichtbaar
-      Object.entries(wacht).forEach(([k, it]) => { if (ontbreekt(online_.items, k, it)) online_.items[k] = it; });
+      verwerk(online_.items, Object.entries(wacht));
       staat = online_; bewaarLokaal(); melden();
+      if (nodig) stuurWacht();
     }, e => { console.warn('Gedeeld lijstje niet bereikbaar', e); fout = true; melden(); });
   });
 

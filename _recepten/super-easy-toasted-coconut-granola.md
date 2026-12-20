@@ -13,12 +13,12 @@ toegevoegd: "2000-01-01T00:00:00Z"
 ## Ingrediënten
 
 - 300 g havervlokken
-- 1 cup (140 g) hele amandelen met vel
-- 3/4 cup (210 g) ahornsiroop
+- 140 g hele amandelen met vel
+- 210 g ahornsiroop
 - 2 el kokosolie (koolzaad- of plantaardige olie kan ook)
 - 1 tl vanille-extract
-- 1/2 cup gedroogde geraspte kokos
-- 1/2 cup kokosschilfers
+- 120 ml gedroogde geraspte kokos
+- 120 ml kokosschilfers
 
 ## Bereiding
 

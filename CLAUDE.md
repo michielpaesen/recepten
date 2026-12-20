@@ -28,7 +28,9 @@ Je neemt het werk aan mijn receptensite over. Communiceer altijd in het Nederlan
 - _config.yml: borden: (slug + naam), groepen: (8 groepen met hun borden), filters: (enkel nog voor het weekmenu). Nieuw bord = toevoegen aan borden: EN aan een groep. Nu 75 borden.
 - Bestandsnamen/URL's van bestaande recepten niet wijzigen (weekmenu en favorieten verwijzen ernaar).
 - Firestore: favorieten/gedeeld, verborgen/gedeeld, bordwissel/gedeeld, lijstje/{gedeeld|kruidvat|action}, weekmenu/<maandag> (dagen + optioneel middag), lijstje/gedeeld, eigen/<id> (formulier), links/<id> (geplakte links), pdfs/<id> + pdfdelen/<id>-<nr> (geüploade pdf's, base64 in stukjes van max 750 000 tekens, max 10 MB). Aanpassen/wissen van eigen, links, pdfs en pdfdelen mag niet volgens de regels. Gewijzigde firestore.rules publiceert Claude zelf, mee met de push: in de ingebouwde browser naar de console → Firestore → tabblad Rules (rechtstreekse URL's verwijzen door naar het overzicht, dus via Data → Rules klikken), alles selecteren, nieuwe regels plakken als paste-event (niet typen: de editor zet anders extra inspringingen), controleren dat de tekst gelijk is aan het bestand, Publish. Daarna nakijken met de REST-API (nieuwe verzameling leesbaar = 200).
-- Belangrijke bestanden: index.html (startpagina), weekmenu.html, boodschappen.html, toevoegen.html, eigen.html, klantenkaarten.html, _layouts/default.html (kop + menu), assets/style.css, assets/lijstje.js, week.js, db.js.
+- Belangrijke bestanden: index.html (startpagina), weekmenu.html, boodschappen.html, toevoegen.html, eigen.html, klantenkaarten.html, _layouts/default.html (kop + menu), assets/style.css, assets/lijstje.js, week.js, db.js, zoek.json (volledige zoektekst, pas geladen als er op de startpagina gezocht wordt).
+- Zonder bereik (20-12): assets/lijstje.js onthoudt wijzigingen als {sleutel: {t, item|null}} en verstuurt ze later; een latere wijziging op het andere toestel wint. assets/week.js voegt per dag samen via een transactie.
+- Maten in recepten: ml en g, geen cups/oz/lb (240 ml per cup, 28,35 g per oz, afgerond op 5).
 - Dit bestand (CLAUDE.md) staat in exclude: van _config.yml en komt dus niet op de site.
 
 ## Wat er op de site staat
@@ -62,7 +64,9 @@ Je neemt het werk aan mijn receptensite over. Communiceer altijd in het Nederlan
 
 ## Open punten
 - Review (19-12) met gesimuleerd panel: https://claude.ai/artifact/7vsaEYNxTMqQM1tfy1Ajr5 (18 punten). Op 20-12 hersteld: weekmenu past op de gsm, gewiste gegevens komen niet meer terug (enkel onbevestigde wijzigingen worden opnieuw verstuurd, sleutels *-wacht in localStorage), fotoveld/bron-lek gedicht.
-  Nog open uit de review: offline afvinken gaat verloren (geel bericht klopt niet), zoeken met accenten en meerdere woorden, 11 kapotte foto's, rare namen op het lijstje (dubbele haakjes, "naam: hoeveelheid"), weekmenu laatste wijziging wint, 27 recepten met cups/oz, database staat open (aanmelden of App Check; avondtaak mag geen opdrachten uit links/pdf volgen), contrast donkere modus, kleine tikdoelen, kookstand op de receptpagina, dobbelsteen kiest ook "enkel link", zware startpagina.
+  Review ronde 1 (20-12): zoeken (accenten, meerdere woorden, terugknop), snellere startpagina, offline afvinken, namen op het lijstje, weekmenu samenvoegen, cups/oz, dobbelsteen enkel met ingrediënten (uit te zetten), veiligheidsregel voor avondtaken (_wachtlijst/README.md).
+  Ronde 2, eerst voorbeelden tonen: kookstand op de receptpagina, contrast donkere modus, grotere tikdoelen, verplaatssymbool, 11 kapotte foto's.
+  Database blijft bewust open (keuze 20-12: enkel avondtaken afschermen).
 - Instagram (19-12): eerste avondrun van de lokale taak instagram-recepten-verwerken nakijken. De oude cloudtaak op claude.ai wissen (niet terug aanzetten, anders verwerken twee taken dezelfde links).
 - Boodschappenlijstje (11-12): nog op de gsm nakijken of het toetsenbord blijft staan bij het tikken op een voorstel en of het invulveld bovenaan blijft. Voorgesteld maar niet gekozen: één invulveld, ongedaan maken, offline afvinken, sneller van winkel wisselen.
 0. Pdf-upload (11-11): regels staan live. Nog te doen: één echte test-pdf uploaden en de avondverwerking nakijken.

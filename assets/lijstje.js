@@ -39,6 +39,7 @@
   const catVan = (naam, it) => (it && it.cat) || staat.cats[naam] || B.categorie(naam);
 
   // één item (nieuw of bijtellen) in een items-object zetten
+  const ontbreekt = (s, k, it) => !s[k] || (s[k].af && s[k].af < it.t);
   function bij(items, e, nu) {
     const k = sleutel(e.naam, e.spec);
     const oud = items[k];
@@ -162,13 +163,14 @@
         eerste = false;
         // wat zonder verbinding toegevoegd werd, alsnog online zetten (niet de hele lokale kopie: dan komt gewist terug)
         const open = Object.entries(wacht);
-        const ontbreekt = (s, k, it) => !s[k] || (s[k].af && s[k].af < it.t);
         if (open.length && snap.exists()) {
           online(s => open.forEach(([k, it]) => { if (ontbreekt(s.items, k, it)) s.items[k] = it; }))
             .then(gelukt => { if (gelukt) { open.forEach(([k]) => delete wacht[k]); bewaarWacht(); } });
         }
         else if (!snap.exists() && Object.keys(staat.items).length) { online(s => { Object.assign(s.items, staat.items); Object.assign(s.cats, staat.cats); }); return; }
       }
+      // wat de server nog niet heeft, blijft zichtbaar
+      Object.entries(wacht).forEach(([k, it]) => { if (ontbreekt(online_.items, k, it)) online_.items[k] = it; });
       staat = online_; bewaarLokaal(); melden();
     }, e => { console.warn('Gedeeld lijstje niet bereikbaar', e); fout = true; melden(); });
   });

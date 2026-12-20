@@ -88,7 +88,7 @@ permalink: /toevoegen/
     if (!rec.titel) return toonFout('Geef het recept een naam.'), $('f-titel').focus();
     if (!rec.bord) return toonFout('Kies een bord.'), $('f-bord').focus();
     if (!rec.ingredienten) return toonFout('Vul minstens één ingrediënt in.'), $('f-ing').focus();
-    if (rec.bron && !/^https?:\/\//.test(rec.bron)) return toonFout('De link moet beginnen met https://'), $('f-bron').focus();
+    if (rec.bron && !/^https?:\/\/[^\s"<>]+$/.test(rec.bron)) return toonFout('De link moet beginnen met https:// en mag geen spaties of aanhalingstekens bevatten.'), $('f-bron').focus();
     $('bewaar').disabled = true; $('bewaar').textContent = 'Bezig met bewaren…';
     try {
       const d = await window.dbKlaar;

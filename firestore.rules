@@ -52,7 +52,9 @@ service cloud.firestore {
                     && request.resource.data.porties is string && request.resource.data.porties.size() <= 20
                     && request.resource.data.tijd is string && request.resource.data.tijd.size() <= 40
                     && request.resource.data.bron is string && request.resource.data.bron.size() <= 500
+                    && (request.resource.data.bron == '' || request.resource.data.bron.matches('https?://[^ "<>]+'))
                     && request.resource.data.foto is string && request.resource.data.foto.size() <= 700000
+                    && (request.resource.data.foto == '' || request.resource.data.foto.matches('data:image/(webp|jpeg|png);base64,[A-Za-z0-9+/=]+'))
                     && request.resource.data.gemaakt == request.time;
     }
 

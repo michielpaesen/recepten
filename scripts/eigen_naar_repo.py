@@ -69,7 +69,8 @@ def slug(titel):
 def veilig(t):
     """Geen HTML of Liquid uit het formulier laten uitvoeren (Jekyll verwerkt beide)."""
     return (t.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
-             .replace("{", "&#123;").replace("}", "&#125;"))
+             .replace("{", "&#123;").replace("}", "&#125;")
+             .replace("[", "&#91;").replace("]", "&#93;"))   # geen markdown-links (bv. javascript:)
 
 
 def regels(tekst):
@@ -99,7 +100,7 @@ def main():
             continue
         ber = regels(schoon(v.get("bereiding", ""), 10000))
         bron = v.get("bron", "").strip()
-        bron = bron if re.match(r"^https?://\S+$", bron) else ""
+        bron = bron if re.fullmatch(r"""https?://[^\s"'<>]+""", bron) else ""
         naam = slug(titel)
 
         afbeelding = ""

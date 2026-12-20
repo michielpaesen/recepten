@@ -61,6 +61,8 @@ Je neemt het werk aan mijn receptensite over. Communiceer altijd in het Nederlan
 - Pinterest zonder login geeft max ±50 pins per bord. Alle pins ophalen kan ingelogd via /resource/BoardFeedResource/get/ (Britts account). Op 06-11 zijn alle 1101 pins van de 81 eetborden nagekeken.
 
 ## Open punten
+- Review (19-12) met gesimuleerd panel: https://claude.ai/artifact/7vsaEYNxTMqQM1tfy1Ajr5 (18 punten). Op 20-12 hersteld: weekmenu past op de gsm, gewiste gegevens komen niet meer terug (enkel onbevestigde wijzigingen worden opnieuw verstuurd, sleutels *-wacht in localStorage), fotoveld/bron-lek gedicht.
+  Nog open uit de review: offline afvinken gaat verloren (geel bericht klopt niet), zoeken met accenten en meerdere woorden, 11 kapotte foto's, rare namen op het lijstje (dubbele haakjes, "naam: hoeveelheid"), weekmenu laatste wijziging wint, 27 recepten met cups/oz, database staat open (aanmelden of App Check; avondtaak mag geen opdrachten uit links/pdf volgen), contrast donkere modus, kleine tikdoelen, kookstand op de receptpagina, dobbelsteen kiest ook "enkel link", zware startpagina.
 - Instagram (19-12): eerste avondrun van de lokale taak instagram-recepten-verwerken nakijken. De oude cloudtaak op claude.ai wissen (niet terug aanzetten, anders verwerken twee taken dezelfde links).
 - Boodschappenlijstje (11-12): nog op de gsm nakijken of het toetsenbord blijft staan bij het tikken op een voorstel en of het invulveld bovenaan blijft. Voorgesteld maar niet gekozen: één invulveld, ongedaan maken, offline afvinken, sneller van winkel wisselen.
 0. Pdf-upload (11-11): regels staan live. Nog te doen: één echte test-pdf uploaden en de avondverwerking nakijken.

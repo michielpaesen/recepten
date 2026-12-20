@@ -1,6 +1,21 @@
 // Gedeelde lijsten van recept-URL's (favorieten, verwijderde recepten): via Firebase als die ingesteld is, anders enkel in deze browser.
 (() => {
+  // Wijzigingen die de server nog niet bevestigd heeft (bv. zonder bereik). Enkel die worden later opnieuw
+  // verstuurd: de volledige lokale kopie terugsturen zou weer toevoegen wat op een ander toestel gewist is.
+  function maakWacht(LS) {
+    let w = {};
+    try { w = JSON.parse(localStorage.getItem(LS + '-wacht') || '{}') || {}; } catch (e) {}
+    const bewaar = () => { try { localStorage.setItem(LS + '-wacht', JSON.stringify(w)); } catch (e) {} };
+    return {
+      get alle() { return Object.entries(w); },
+      zet(k, v) { w[k] = v; bewaar(); },
+      klaar(k, v) { if (w[k] === v) { delete w[k]; bewaar(); } }
+    };
+  }
+  window.maakWacht = maakWacht;
+
   function maakLijst(LS, collectie) {
+    const wacht = maakWacht(LS);
     let lokaal = [];
     try { lokaal = JSON.parse(localStorage.getItem(LS) || '[]'); } catch (e) {}
     const lijst = new Set(lokaal);
@@ -15,19 +30,18 @@
       const ref = fs.doc(db, collectie, 'gedeeld');
       online = {
         zet: (id, aan) => fs.setDoc(ref, { lijst: aan ? fs.arrayUnion(id) : fs.arrayRemove(id) }, { merge: true })
+          .then(() => wacht.klaar(id, aan))
           .catch(e => console.warn('Niet online bewaard: ' + LS, e))
       };
       let eerste = true;
       fs.onSnapshot(ref, snap => {
         const gedeeld = (snap.exists() && snap.data().lijst) || [];
-        if (eerste) {
-          eerste = false;
-          // wat enkel in deze browser stond, één keer mee naar de gedeelde lijst
-          const nieuw = lokaal.filter(id => !gedeeld.includes(id));
-          if (nieuw.length) { fs.setDoc(ref, { lijst: fs.arrayUnion(...nieuw) }, { merge: true }).catch(e => console.warn(e)); return; }
-        }
         lijst.clear(); gedeeld.forEach(id => lijst.add(id));
+        // wat de server nog niet heeft, blijft zichtbaar en wordt bij het openen alsnog verstuurd
+        const open = wacht.alle;
+        open.forEach(([id, aan]) => aan ? lijst.add(id) : lijst.delete(id));
         bewaarLokaal(); melden();
+        if (eerste) { eerste = false; open.forEach(([id, aan]) => online.zet(id, aan)); }
       }, e => console.warn('Gedeelde lijst niet bereikbaar: ' + LS, e));
     });
 
@@ -38,7 +52,7 @@
       onChange: f => { luisteraars.push(f); f(); },
       toggle(id, aan = !lijst.has(id)) {
         aan ? lijst.add(id) : lijst.delete(id);
-        bewaarLokaal(); melden();
+        wacht.zet(id, aan); bewaarLokaal(); melden();
         return online ? online.zet(id, aan) : Promise.resolve();
       }
     };
@@ -55,7 +69,10 @@
   const luisteraars = [];
   const melden = () => luisteraars.forEach(f => f());
   const bewaarLokaal = () => { try { localStorage.setItem(LS, JSON.stringify(map)); } catch (e) {} };
+  const wacht = window.maakWacht(LS); // sleutel → bordslug, of null = terug naar het oorspronkelijke bord
   let ref = null, fs = null;
+  const stuur = (k, v) => fs.setDoc(ref, { map: { [k]: v === null ? fs.deleteField() : v } }, { merge: true })
+    .then(() => wacht.klaar(k, v)).catch(e => console.warn('Verplaatsing niet online bewaard', e));
   window.dbKlaar.then(d => {
     if (!d) return;
     fs = d.fs; ref = fs.doc(d.db, 'bordwissel', 'gedeeld');
@@ -64,9 +81,8 @@
       const gedeeld = (snap.exists() && snap.data().map) || {};
       if (eerste) {
         eerste = false;
-        const enkelHier = Object.entries(map).filter(([k, v]) => gedeeld[k] !== v);
-        if (enkelHier.length) fs.setDoc(ref, { map: Object.fromEntries(enkelHier) }, { merge: true }).catch(e => console.warn(e));
-        Object.assign(map, gedeeld);
+        map = { ...gedeeld };
+        wacht.alle.forEach(([k, v]) => { if (v === null) delete map[k]; else map[k] = v; stuur(k, v); });
       } else map = { ...gedeeld };
       bewaarLokaal(); melden();
     }, e => console.warn('Verplaatste recepten niet bereikbaar', e));
@@ -78,12 +94,12 @@
     verplaatst: id => !!map[sleutel(id)],
     onChange: f => { luisteraars.push(f); f(); },
     zet(id, bord) {
-      map[sleutel(id)] = bord; bewaarLokaal(); melden();
-      return ref ? fs.setDoc(ref, { map: { [sleutel(id)]: bord } }, { merge: true }).catch(e => console.warn('Verplaatsing niet online bewaard', e)) : Promise.resolve();
+      map[sleutel(id)] = bord; wacht.zet(sleutel(id), bord); bewaarLokaal(); melden();
+      return ref ? stuur(sleutel(id), bord) : Promise.resolve();
     },
     terug(id) {
-      delete map[sleutel(id)]; bewaarLokaal(); melden();
-      return ref ? fs.setDoc(ref, { map: { [sleutel(id)]: fs.deleteField() } }, { merge: true }).catch(e => console.warn(e)) : Promise.resolve();
+      delete map[sleutel(id)]; wacht.zet(sleutel(id), null); bewaarLokaal(); melden();
+      return ref ? stuur(sleutel(id), null) : Promise.resolve();
     }
   };
 })();

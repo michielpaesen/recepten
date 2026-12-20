@@ -9,6 +9,10 @@
   let staat = { items: {}, cats: {} };
   try { const x = JSON.parse(localStorage.getItem(LS) || 'null'); if (x && x.items) staat = { items: x.items, cats: x.cats || {} }; } catch (e) {}
   const luisteraars = [];
+  // nieuw toegevoegde items die de server nog niet heeft (bv. zonder bereik); enkel die gaan later opnieuw mee
+  let wacht = {};
+  try { wacht = JSON.parse(localStorage.getItem(LS + '-wacht') || '{}') || {}; } catch (e) {}
+  const bewaarWacht = () => { try { localStorage.setItem(LS + '-wacht', JSON.stringify(wacht)); } catch (e) {} };
   let online = null, fout = false;
   const melden = () => luisteraars.forEach(f => f());
   const bewaarLokaal = () => { try { localStorage.setItem(LS, JSON.stringify(staat)); } catch (e) {} };
@@ -56,9 +60,17 @@
   // wijziging: meteen lokaal, daarna als transactie online (zodat jullie elkaar niet overschrijven)
   function wijzig(fn) {
     const nu = Date.now();
-    fn(staat, nu); snoei(staat.items); bewaarLokaal(); melden();
+    const stondOpen = Object.keys(staat.items).filter(k => !staat.items[k].af);
+    fn(staat, nu); snoei(staat.items);
+    // wat nu gewist of afgevinkt is, hoeft niet meer verstuurd te worden
+    stondOpen.forEach(k => { if (!staat.items[k] || staat.items[k].af) delete wacht[k]; });
+    const nieuw = Object.keys(staat.items).filter(k => staat.items[k].t === nu && !staat.items[k].af);
+    nieuw.forEach(k => wacht[k] = kopie(staat.items[k]));
+    bewaarWacht(); bewaarLokaal(); melden();
     if (!online) return Promise.resolve();
-    return online(s => { fn(s, nu); snoei(s.items); });
+    return online(s => { fn(s, nu); snoei(s.items); }).then(gelukt => {
+      if (gelukt) { nieuw.forEach(k => delete wacht[k]); bewaarWacht(); }
+    });
   }
 
   // icoon per product: alleen een emoji als die het product echt toont, anders null (de tegel toont dan de beginletter)
@@ -141,16 +153,20 @@
       const s = { items: (snap.exists() && snap.data().items) || {}, cats: (snap.exists() && snap.data().cats) || {} };
       fn(s);
       tx.set(ref, { items: s.items, cats: s.cats });
-    }).then(() => { if (fout) { fout = false; melden(); } })
-      .catch(e => { console.warn('Lijstje niet online bewaard', e); fout = true; melden(); });
+    }).then(() => { if (fout) { fout = false; melden(); } return true; })
+      .catch(e => { console.warn('Lijstje niet online bewaard', e); fout = true; melden(); return false; });
     let eerste = true;
     fs.onSnapshot(ref, snap => {
       const online_ = { items: (snap.exists() && snap.data().items) || {}, cats: (snap.exists() && snap.data().cats) || {} };
       if (eerste) {
         eerste = false;
-        // wat enkel in deze browser stond (bv. zonder verbinding toegevoegd), één keer mee online
-        const enkelHier = Object.entries(staat.items).filter(([k]) => !online_.items[k]);
-        if (enkelHier.length && snap.exists()) { online(s => enkelHier.forEach(([k, it]) => { if (!s.items[k]) s.items[k] = it; })); }
+        // wat zonder verbinding toegevoegd werd, alsnog online zetten (niet de hele lokale kopie: dan komt gewist terug)
+        const open = Object.entries(wacht);
+        const ontbreekt = (s, k, it) => !s[k] || (s[k].af && s[k].af < it.t);
+        if (open.length && snap.exists()) {
+          online(s => open.forEach(([k, it]) => { if (ontbreekt(s.items, k, it)) s.items[k] = it; }))
+            .then(gelukt => { if (gelukt) { open.forEach(([k]) => delete wacht[k]); bewaarWacht(); } });
+        }
         else if (!snap.exists() && Object.keys(staat.items).length) { online(s => { Object.assign(s.items, staat.items); Object.assign(s.cats, staat.cats); }); return; }
       }
       staat = online_; bewaarLokaal(); melden();

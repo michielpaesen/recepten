@@ -3,7 +3,7 @@ layout: default
 ---
 <article class="recept">
   <p id="isweg" class="melding" hidden>Dit recept is verwijderd en staat niet meer in de lijst. <button class="tag" id="terugzet">↩ Terugzetten</button></p>
-  {% if page.afbeelding %}<img class="hero" src="{{ page.afbeelding }}" alt="{{ page.title }}">{% endif %}
+  {% if page.afbeelding %}<img class="hero" src="{{ page.afbeelding | escape }}" alt="{{ page.title | escape }}">{% endif %}
   <div class="titelrij"><h1>{{ page.title }}</h1><button class="hart groot" data-id="{{ page.url }}" aria-label="Favoriet">♡</button></div>
   <p class="meta">
     {% if page.porties %}<span>👥 {{ page.porties }} porties</span>{% endif %}
@@ -27,7 +27,7 @@ layout: default
 </script>
 {% endif %}
   {% if page.bron %}
-  <p class="bron">Bron: <a href="{{ page.bron }}" target="_blank" rel="noopener">{% if page.bron contains 'pinterest' %}Pinterest{% elsif page.bron contains 'instagram' %}Instagram{% else %}origineel recept{% endif %} ↗</a></p>
+  <p class="bron">Bron: <a href="{{ page.bron | escape }}" target="_blank" rel="noopener">{% if page.bron contains 'pinterest' %}Pinterest{% elsif page.bron contains 'instagram' %}Instagram{% else %}origineel recept{% endif %} ↗</a></p>
   {% endif %}
   <p><button class="knop licht" id="verwijder">🗑️ Verwijder dit recept</button></p>
   <p class="opmenu"><select id="bordsel" aria-label="Bord">{% for g in site.groepen %}<optgroup label="{{ g.naam }}">{% for s in g.borden %}{% assign bb = site.borden | where: 'slug', s | first %}<option value="{{ s }}">{{ bb.naam }}</option>{% endfor %}</optgroup>{% endfor %}</select> <button class="knop licht" id="bordzet">✏️ Verplaats naar dit bord</button> <button class="knop licht" id="bordterug" hidden>↩ Oorspronkelijk bord</button></p>

@@ -1,7 +1,7 @@
 ---
 title: "Taco’s met krokante bloemkool"
 bron: https://www.leukerecepten.nl/recepten/tacos-met-krokante-bloemkool/
-afbeelding: https://www.leukerecepten.nl/app/uploads/2019/03/wraps-bloemkoolnuggets_v2.jpg
+afbeelding: "/recepten/assets/fotos/tacos-met-krokante-bloemkool.jpg"
 porties: 8
 tijd: 60 min
 bord: tacos

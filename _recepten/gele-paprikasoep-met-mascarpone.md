@@ -1,7 +1,7 @@
 ---
 title: "Gele-paprikasoep met mascarpone"
 bron: https://www.lekkervanbijons.be/recepten/gele-paprikasoep-met-mascarpone
-afbeelding: https://www.lekkervanbijons.be/sites/default/files/styles/og_image/public/images/gele_paprikasoep_met_mascarpone_3_0.jpg?itok=RlYzQ65N
+afbeelding: "/recepten/assets/fotos/gele-paprikasoep-met-mascarpone.jpg"
 porties: "4"
 tijd: "100 min"
 bord: soep

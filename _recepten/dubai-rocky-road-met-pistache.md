@@ -1,7 +1,7 @@
 ---
 title: "Dubai rocky road met pistache"
 bron: https://www.leukerecepten.nl/recepten/dubai-rocky-road-met-pistache/
-afbeelding: https://www.leukerecepten.nl/app/uploads/2025/07/rocky-road-dubai-v.jpg
+afbeelding: "/recepten/assets/fotos/dubai-rocky-road-met-pistache.jpg"
 porties: 16
 tijd: 80 min
 bord: baking-zoet

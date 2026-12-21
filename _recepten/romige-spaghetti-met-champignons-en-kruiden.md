@@ -1,7 +1,7 @@
 ---
 title: "Creamy Garlic Herb Mushroom Spaghetti"
 bron: https://pinchofyum.com/creamy-garlic-herb-mushroom-spaghetti
-afbeelding: https://pinchofyum.com/tachyon/mushroom-spaghetti-recipe-1.jpg
+afbeelding: "/recepten/assets/fotos/romige-spaghetti-met-champignons-en-kruiden.jpg"
 porties: 4
 tijd: 30 min
 bord: spaghetti

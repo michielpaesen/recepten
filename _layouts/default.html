@@ -47,5 +47,13 @@
   <main>
     {{ content }}
   </main>
+<script>
+  // een foto die niet laadt (site blokkeert of verdwenen): netjes weghalen i.p.v. een kapot icoon
+  document.addEventListener('error', e => {
+    const img = e.target; if (!img || img.tagName !== 'IMG' || img.dataset.kapot) return; img.dataset.kapot = 1;
+    if (img.closest('.kaart')) { const d = document.createElement('div'); d.className = 'placeholder'; d.textContent = '🍽️'; img.replaceWith(d); }
+    else if (img.classList.contains('hero')) img.remove();
+  }, true);
+</script>
 </body>
 </html>

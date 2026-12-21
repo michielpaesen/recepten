@@ -16,6 +16,7 @@ layout: default
     <button class="knop" id="wmzet">📅 Zet op weekmenu</button>
     <span id="wmok" class="uitleg"></span>
   </div>
+  <p class="opmenu" id="kookrij" hidden><button class="knop" id="kookstart" type="button">👩‍🍳 Kookstand</button> <span class="uitleg">Grote letters, één stap tegelijk, scherm blijft aan.</span></p>
   <p class="opmenu" id="oplijst" hidden><button class="knop licht" id="naarlijstje">🛒 Op boodschappenlijstje</button> <span id="lijstok" class="uitleg"></span></p>
   {{ content }}
 {% assign delen = content | split: '<h2' %}{% assign ing = '' %}{% assign ber = '' %}{% for d in delen %}{% if d contains 'ngrediënten</h2>' %}{% assign ing = d %}{% endif %}{% if d contains 'ereiding</h2>' %}{% assign ber = d %}{% endif %}{% endfor %}
@@ -30,9 +31,15 @@ layout: default
   <p class="bron">Bron: <a href="{{ page.bron | escape }}" target="_blank" rel="noopener">{% if page.bron contains 'pinterest' %}Pinterest{% elsif page.bron contains 'instagram' %}Instagram{% else %}origineel recept{% endif %} ↗</a></p>
   {% endif %}
   <p><button class="knop licht" id="verwijder">🗑️ Verwijder dit recept</button></p>
-  <p class="opmenu"><select id="bordsel" aria-label="Bord">{% for g in site.groepen %}<optgroup label="{{ g.naam }}">{% for s in g.borden %}{% assign bb = site.borden | where: 'slug', s | first %}<option value="{{ s }}">{{ bb.naam }}</option>{% endfor %}</optgroup>{% endfor %}</select> <button class="knop licht" id="bordzet">✏️ Verplaats naar dit bord</button> <button class="knop licht" id="bordterug" hidden>↩ Oorspronkelijk bord</button></p>
+  <p class="opmenu"><select id="bordsel" aria-label="Bord">{% for g in site.groepen %}<optgroup label="{{ g.naam }}">{% for s in g.borden %}{% assign bb = site.borden | where: 'slug', s | first %}<option value="{{ s }}">{{ bb.naam }}</option>{% endfor %}</optgroup>{% endfor %}</select> <button class="knop licht" id="bordzet">⇄ Verplaats naar dit bord</button> <button class="knop licht" id="bordterug" hidden>↩ Oorspronkelijk bord</button></p>
   <p id="terugrij"></p>
 </article>
+<div class="kook" id="kook" role="dialog" aria-modal="true" aria-label="Kookstand" hidden>
+  <div class="kook-kop"><strong id="kooktitel"></strong><button type="button" id="kooksluit" aria-label="Sluiten">✕</button></div>
+  <div class="kook-tabs" role="tablist"><button type="button" role="tab" id="tabstap" aria-selected="true">Stappen</button><button type="button" role="tab" id="tabing" aria-selected="false">Ingrediënten</button></div>
+  <div class="kook-inhoud" id="kookinhoud" aria-live="polite"></div>
+  <div class="kook-nav" id="kooknav"><button type="button" id="kookvorige">← Vorige</button><button type="button" class="hoofd" id="kookvolgende">Volgende →</button></div>
+</div>
 <script src="{{ '/assets/boodschappen.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
 <script src="{{ '/assets/lijstje.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
 <script>
@@ -47,6 +54,39 @@ layout: default
         document.getElementById('lijstok').innerHTML = n + ' op je lijstje · <a href="{{ '/boodschappen/' | relative_url }}">Bekijk</a>';
       }));
     }
+  })();
+  (() => {
+    // kookstand: ingrediënten en stappen van deze pagina, groot en één voor één
+    const lijst = naam => { const kop = [...document.querySelectorAll('.recept h2')].find(h => h.textContent.includes(naam)); const uit = []; for (let el = kop && kop.nextElementSibling; el && el.tagName !== 'H2'; el = el.nextElementSibling) (el.tagName === 'LI' ? [el] : [...(el.querySelectorAll ? el.querySelectorAll('li') : [])]).forEach(li => uit.push(li.textContent.trim())); return uit; };
+    const ing = lijst('ngrediënten'), stappen = lijst('ereiding');
+    if (!stappen.length) return;
+    const $ = id => document.getElementById(id), kook = $('kook'), inh = $('kookinhoud');
+    $('kookrij').hidden = false; $('kooktitel').textContent = {{ page.title | jsonify }};
+    let i = 0, tab = 'stap', slot = null; const klaar = new Set();
+    const teken = () => {
+      $('tabstap').setAttribute('aria-selected', tab === 'stap'); $('tabing').setAttribute('aria-selected', tab === 'ing');
+      $('kooknav').hidden = tab !== 'stap';
+      inh.replaceChildren();
+      if (tab === 'stap') {
+        const t = document.createElement('p'); t.className = 'kook-teller'; t.textContent = 'Stap ' + (i + 1) + ' van ' + stappen.length;
+        const p = document.createElement('p'); p.className = 'kook-stap'; p.textContent = stappen[i].replace(/^\d+[.)]\s*/, '');
+        inh.append(t, p); inh.scrollTop = 0;
+        $('kookvorige').disabled = i === 0; $('kookvolgende').disabled = i === stappen.length - 1;
+        $('kookvolgende').textContent = i === stappen.length - 1 ? 'Klaar' : 'Volgende →';
+      } else {
+        const ul = document.createElement('ul'); ul.className = 'kook-lijst';
+        ing.forEach((x, n) => { const li = document.createElement('li'); li.textContent = x; li.className = klaar.has(n) ? 'klaar' : ''; li.addEventListener('click', () => { klaar.has(n) ? klaar.delete(n) : klaar.add(n); li.classList.toggle('klaar'); }); ul.append(li); });
+        inh.append(ul);
+      }
+    };
+    const open = async () => { kook.hidden = false; document.body.style.overflow = 'hidden'; teken(); try { slot = await navigator.wakeLock.request('screen'); slot.addEventListener('release', () => { slot = null; }); } catch (e) {} $('kooksluit').focus(); };
+    const dicht = () => { kook.hidden = true; document.body.style.overflow = ''; if (slot) { slot.release().catch(() => {}); slot = null; } $('kookstart').focus(); };
+    $('kookstart').addEventListener('click', open); $('kooksluit').addEventListener('click', dicht);
+    $('tabstap').addEventListener('click', () => { tab = 'stap'; teken(); }); $('tabing').addEventListener('click', () => { tab = 'ing'; teken(); });
+    $('kookvorige').addEventListener('click', () => { if (i > 0) { i--; teken(); } });
+    $('kookvolgende').addEventListener('click', () => { if (i < stappen.length - 1) { i++; teken(); } else dicht(); });
+    addEventListener('keydown', e => { if (kook.hidden) return; if (e.key === 'Escape') dicht(); else if (tab === 'stap' && e.key === 'ArrowRight') $('kookvolgende').click(); else if (tab === 'stap' && e.key === 'ArrowLeft') $('kookvorige').click(); });
+    document.addEventListener('visibilitychange', () => { if (!kook.hidden && document.visibilityState === 'visible' && !slot) navigator.wakeLock && navigator.wakeLock.request('screen').then(s => slot = s).catch(() => {}); });
   })();
   (() => {
     // bord van dit recept (kan door Michiel verplaatst zijn, zie Bord in lijst.js)

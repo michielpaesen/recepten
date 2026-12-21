@@ -1,7 +1,7 @@
 ---
 title: "Fajita bowl"
 bron: https://www.leukerecepten.nl/recepten/fajita-bowl/
-afbeelding: https://www.leukerecepten.nl/app/uploads/2026/08/fajita-bowl-v.jpg
+afbeelding: "/recepten/assets/fotos/fajita-bowl.jpg"
 porties: 4
 tijd: 30 min
 bord: poke-bowl

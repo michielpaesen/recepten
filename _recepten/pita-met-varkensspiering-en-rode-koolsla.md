@@ -1,7 +1,7 @@
 ---
 title: "Pita met varkensspiering en rode koolsla"
 bron: https://www.lekkervanbijons.be/recepten/pita-met-varkensspiering-en-rode-koolsla
-afbeelding: https://www.lekkervanbijons.be/sites/default/files/styles/og_image/public/images/Pita%20met%20varkensspiering%20en%20rode%20koolsla%2002.jpg?itok=j7OV73Th
+afbeelding: "/recepten/assets/fotos/pita-met-varkensspiering-en-rode-koolsla.jpg"
 porties: 4
 tijd: 45 min
 bord: pita

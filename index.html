@@ -139,7 +139,7 @@ layout: default
     $('nieuwkaarten').replaceChildren(...nieuw.map(k => { const c = k.cloneNode(true); c.querySelectorAll('.hart, .terug, .verplaats').forEach(x => x.remove()); return c; }));
   }
   // aantallen op de tegels (zonder verwijderde recepten)
-  kaarten.forEach(k => k.insertAdjacentHTML('beforeend', '<button class="terug" data-id="' + k.dataset.id + '">↩ Terugzetten</button><button class="verplaats" data-id="' + k.dataset.id + '" aria-label="Verplaats naar ander bord" title="Verplaats naar ander bord">✏️</button>'));
+  kaarten.forEach(k => k.insertAdjacentHTML('beforeend', '<button class="terug" data-id="' + k.dataset.id + '">↩ Terugzetten</button><button class="verplaats" data-id="' + k.dataset.id + '" aria-label="Verplaats naar ander bord" title="Verplaats naar ander bord">⇄</button>'));
   document.querySelectorAll('.terug').forEach(t => t.addEventListener('click', () => Weg.toggle(t.dataset.id, false)));
   function tel() {
     const per = {};
@@ -162,7 +162,7 @@ layout: default
       const r = doc.data(); if (DEFINITIEF.has(doc.id) || !r.titel) return;
       const url = '{{ "/eigen/" | relative_url }}#' + doc.id;
       $('kaarten').insertAdjacentHTML('afterbegin', '<li class="kaart" data-id="' + esc(url) + '" data-bord="' + esc(r.bord) + '" data-tekst="' + esc((r.titel + ' ' + r.ingredienten + ' ' + r.bereiding).toLowerCase()) + '"><a href="' + esc(url) + '">'
-        + (r.foto ? '<img src="' + esc(r.foto) + '" alt="">' : '<div class="placeholder">🍽️</div>') + '<span class="kaart-titel">' + esc(r.titel) + '</span></a><button class="verplaats" data-id="' + esc(url) + '" aria-label="Verplaats naar ander bord" title="Verplaats naar ander bord">✏️</button></li>');
+        + (r.foto ? '<img src="' + esc(r.foto) + '" alt="">' : '<div class="placeholder">🍽️</div>') + '<span class="kaart-titel">' + esc(r.titel) + '</span></a><button class="verplaats" data-id="' + esc(url) + '" aria-label="Verplaats naar ander bord" title="Verplaats naar ander bord">⇄</button></li>');
       kaarten.unshift($('kaarten').firstElementChild);
     });
     tel();

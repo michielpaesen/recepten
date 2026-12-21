@@ -65,8 +65,8 @@ Je neemt het werk aan mijn receptensite over. Communiceer altijd in het Nederlan
 ## Open punten
 - Review (19-12) met gesimuleerd panel: https://claude.ai/artifact/7vsaEYNxTMqQM1tfy1Ajr5 (18 punten). Op 20-12 hersteld: weekmenu past op de gsm, gewiste gegevens komen niet meer terug (enkel onbevestigde wijzigingen worden opnieuw verstuurd, sleutels *-wacht in localStorage), fotoveld/bron-lek gedicht.
   Review ronde 1 (20-12): zoeken (accenten, meerdere woorden, terugknop), snellere startpagina, offline afvinken, namen op het lijstje, weekmenu samenvoegen, cups/oz, dobbelsteen enkel met ingrediënten (uit te zetten), veiligheidsregel voor avondtaken (_wachtlijst/README.md).
-  Ronde 2, eerst voorbeelden tonen: kookstand op de receptpagina, contrast donkere modus, grotere tikdoelen, verplaatssymbool, 11 kapotte foto's.
-  Database blijft bewust open (keuze 20-12: enkel avondtaken afschermen).
+  Review ronde 2 (21-12): kookstand op de receptpagina (knop 👩‍🍳, stappen één voor één, scherm blijft aan), contrast donkere modus, tikdoelen 44 px, verplaatssymbool ⇄, 7 kapotte foto's lokaal in assets/fotos/ (5 blijven kapot: solo.be 404 x2, delhaize, loontjekookt, i2.wp.com; die worden nu netjes verborgen).
+  Database blijft bewust open (keuze 20-12: enkel avondtaken afschermen). Review is hiermee afgewerkt.
 - Instagram (19-12): eerste avondrun van de lokale taak instagram-recepten-verwerken nakijken. De oude cloudtaak op claude.ai wissen (niet terug aanzetten, anders verwerken twee taken dezelfde links).
 - Boodschappenlijstje (11-12): nog op de gsm nakijken of het toetsenbord blijft staan bij het tikken op een voorstel en of het invulveld bovenaan blijft. Voorgesteld maar niet gekozen: één invulveld, ongedaan maken, offline afvinken, sneller van winkel wisselen.
 0. Pdf-upload (11-11): regels staan live. Nog te doen: één echte test-pdf uploaden en de avondverwerking nakijken.

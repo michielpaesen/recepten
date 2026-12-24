@@ -121,6 +121,13 @@
   "status": "klaar",
   "url": "https://pin.it/2XiCl2cMn"
  },
+ "l8Bmgtq7SWnZAB9Snr69": {
+  "fout": "HTTP Error 400: Bad Request",
+  "pogingen": 1,
+  "reden": "de site was niet bereikbaar",
+  "status": "mislukt",
+  "url": "https://www.facebook.com/share/r/1fEFWKjA62/"
+ },
  "tkY515CHbv2uKq9rKHUy": {
   "code": "DgK5cUmR2Cv",
   "opgehaald": "2026-11-29T23:59:39+00:00",

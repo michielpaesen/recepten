@@ -67,7 +67,7 @@
  },
  "TOdkfPCYToAHXMF9UccX": {
   "fout": "HTTP Error 400: Bad Request",
-  "pogingen": 1,
+  "pogingen": 2,
   "reden": "de site was niet bereikbaar",
   "status": "mislukt",
   "url": "https://www.facebook.com/share/r/1CGso1Xzqh/"
@@ -130,8 +130,8 @@
  },
  "l8Bmgtq7SWnZAB9Snr69": {
   "fout": "HTTP Error 400: Bad Request",
-  "pogingen": 2,
-  "reden": "de site was niet bereikbaar",
+  "pogingen": 3,
+  "reden": "de site blokkeert het ophalen; Claude probeert het nog op een andere manier",
   "status": "mislukt",
   "url": "https://www.facebook.com/share/r/1fEFWKjA62/"
  },

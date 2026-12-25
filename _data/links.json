@@ -65,6 +65,13 @@
   "status": "klaar",
   "url": "https://pin.it/6DJ14w6ie"
  },
+ "TOdkfPCYToAHXMF9UccX": {
+  "fout": "HTTP Error 400: Bad Request",
+  "pogingen": 1,
+  "reden": "de site was niet bereikbaar",
+  "status": "mislukt",
+  "url": "https://www.facebook.com/share/r/1CGso1Xzqh/"
+ },
  "UvvBmQJBWUMS47slfKxg": {
   "opgehaald": "2026-11-28T11:37:07+00:00",
   "recept": "/recepten/recepten/griekse-gevulde-puntpaprika-met-orzo-getakaas-olijf-en-kerstomaat/",
@@ -123,7 +130,7 @@
  },
  "l8Bmgtq7SWnZAB9Snr69": {
   "fout": "HTTP Error 400: Bad Request",
-  "pogingen": 1,
+  "pogingen": 2,
   "reden": "de site was niet bereikbaar",
   "status": "mislukt",
   "url": "https://www.facebook.com/share/r/1fEFWKjA62/"
